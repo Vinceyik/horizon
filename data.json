@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T11:19:15+08:00",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T18:42:42+08:00",
+  "date": "2026-12-01",
   "language": "zh-Hant",
-  "totalFetched": 136,
-  "selected": 6,
+  "totalFetched": 253,
+  "selected": 11,
   "groups": [
     {
       "id": "fashion",
@@ -13,84 +13,109 @@
       "note": null,
       "items": [
         {
-          "title": "《愛·誘·罪》翡翠綠吊帶裙版本登上佳士得拍場，估價 13.2 萬至 15.8 萬美元",
-          "originalTitle": "The Story Behind Keira Knightley’s Emerald-Green Slip Dress From ‘Atonement’",
-          "url": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
-          "source": "Vogue",
+          "title": "佳士得、蘇富比與富藝斯紐約拍賣：七件精選拍品與估價",
+          "originalTitle": "Auctions: Seven Picks From Christie's, Sotheby's, and Phillips' New York Auctions",
+          "url": "https://www.hodinkee.com/articles/seven-picks-from-christies-sothebys-and-phillips-new-york-auction",
+          "source": "Hodinkee",
           "score": 8.0,
-          "blurb": "脆弱戲服當年做了多個版本，其中之一將於佳士得拍賣。",
-          "summary": "佳士得將於 12 月 9 日拍賣《愛·誘·罪》（Atonement）中 Keira Knightley 所穿翡翠綠吊帶裙的一個版本，為「Love & Lust: A Literary Guide」拍賣會拍品之一，估價 13.2 萬至 15.8 萬美元（10 萬至 12 萬英鎊）。服裝設計師 Jacqueline Durran 表示，導演 Joe Wright 當年只要求圖書館一幕有一條「令人記得」的綠裙，她以三層不同布料疊出顏色，再請染匠把色調重現於絲料上；裙襬要「有動感」，背部剪裁偏低。由於絲料脆弱，團隊製作多個版本，Knightley 於 2009 年把收藏的一條作慈善拍賣，成交 35,000 美元。該裙其後多次被引用，包括 Tory Burch 在 Vogue World 2025: Hollywood 重做，款式先見於其 resort 2026 系列；Nensi Dojaka 亦為 Alexa Chung 重新演繹。",
+          "blurb": "年底紐約三場拍賣精選七件，附估價與近期成交對照。",
+          "summary": "Hodinkee 的年底拍賣前瞻選出七件在紐約上拍的腕錶，分屬佳士得（12 月 4 日）、富藝斯（12 月 5 至 6 日）與蘇富比（12 月 7 日）三場。掛頭牌的是佳士得一件 Patek Philippe ref. 3452/1 單錶冠雙時區腕錶，由 Louis Cottier 設計，1961 年製，白金錶殼配 Jean-Pierre Ecoffey 人字紋白金與黃金鏈帶，錶徑 39mm，該型號共造七枚、每枚錶盤各異，兩枚藏於品牌博物館，估價 80 萬至 160 萬美元。其餘精選包括蘇富比一件 1926 年 Audemars Piguet 為 Gubelin 製的 Coussin Tortue「Phase au Centre」，白金與綠金錶殼、中央月相，估價 10 萬至 20 萬美元；以及富藝斯一件曾於 1915 年天文臺競賽得第三名的 Patek Philippe「Extra」級懷錶，後裝入皮革腕帶供美國海軍魚雷艇領航員導航用，估價 1.5 萬至 3 萬美元。文章亦引近期成交作背景：11 月 19 日 Bonhams 巴黎一件 Journe Souscription Resonance No. 7 以 10,062,600 歐元成交，為該行紀錄。作者觀察買家焦點回到早期與稀有作品，並指富藝斯紐約單場有 24 件 Journe，將是市場的一次大考驗。",
           "dataPoints": [
-            "估價: 13.2 萬至 15.8 萬美元（10 萬至 12 萬英鎊）",
-            "拍賣日期: 12 月 9 日（佳士得 Love & Lust: A Literary Guide）",
-            "前次成交: 35,000 美元（2009 年 Knightley 慈善拍賣）"
+            "Patek Philippe 3452/1 估價: 80 萬至 160 萬美元（佳士得，1961 年，39mm）",
+            "Patek Philippe 3452/1 產量: 7 枚（每枚錶盤各異，2 枚在品牌博物館）",
+            "Audemars Piguet × Gubelin「Phase au Centre」估價: 10 萬至 20 萬美元（蘇富比，1926 年）",
+            "Akrivia AK-02 估價: 50 萬至 100 萬美元（富藝斯，2024 年製）",
+            "Audemars Piguet「Super VZ」起拍價: 2 萬美元（蘇富比）",
+            "Patek Philippe 魚雷艇領航員懷錶估價: 1.5 萬至 3 萬美元（富藝斯）",
+            "Rolex Daytona ref. 6239「Double Swiss Underline」估價: 7 萬至 14 萬美元（富藝斯）",
+            "Jerry Seinfeld 藏 Daytona 估價: 10 萬至 20 萬美元（1968 年 Daytona 24 小時賽冠軍 Victor Elford）",
+            "Journe Souscription Resonance No. 7 成交: 10,062,600 歐元（Bonhams 巴黎，11 月 19 日，該行紀錄）",
+            "Journe 2001 Resonance 成交: 893,600 歐元（與上者同一買家）",
+            "Patek Philippe 2499 首系列成交: 約 436 萬美元（富藝斯）",
+            "Patek Philippe 1518 粉紅金成交: 320 萬美元（富藝斯）",
+            "Patek Philippe 2481 掐絲琺瑯成交: 較上一枚高約 70 萬美元（上一枚含傭 170 萬美元）",
+            "Theo Auffret 陀飛輪成交: 155.5 萬美元",
+            "Journe 早期 Tourbillon Souverain 成交: 360 萬美元",
+            "富藝斯紐約 Journe 拍品: 24 件"
           ],
-          "publishedAt": "2026-11-29T11:54:10Z"
+          "publishedAt": "2026-11-30T16:00:00Z"
         },
         {
-          "title": "CIGA Design 羊年生肖調節器陀飛輪：品牌首款調節器陀飛輪，定價 2,699 美元",
-          "originalTitle": "CIGA Design Unveils The Zodiac Year Of The Goat Regulator Tourbillon",
-          "url": "https://www.fratellowatches.com/ciga-design-unveils-the-zodiac-year-of-the-goat-regulator-tourbillon/",
-          "source": "Fratello Watches",
+          "title": "Simon Brette 與 Anita Porchet 的 Chronomètre Artisans「Sound in the Mist」鉑金慈善拍品",
+          "originalTitle": "Introducing: Simon Brette And Anita Porchet's Chronomètre Artisans \"Sound in the Mist,\" Offered For Charity At Time For Art",
+          "url": "https://www.hodinkee.com/articles/simon-brette-and-anita-porchets-chronometre-artisans-sound-in-the-mist-offered-for-charity-at-time-f",
+          "source": "Hodinkee",
           "score": 8.0,
-          "blurb": "CIGA 首款陀飛輪，改用三輪調節器顯示，限量 365 枚。",
-          "summary": "CIGA Design 為 2027 年農曆羊年推出 Zodiac「Year of the Goat」調節器陀飛輪，是品牌首款調節器陀飛輪，也是首款自家設計的陀飛輪。錶殼為 43mm Grade 2 鈦金屬配深色碳塗層，前後藍寶石水晶，防水 5 atm；錶盤用綠色虹彩珍珠母貝，上綴三隻 24K 鎏金山羊浮雕，浮雕細節細至 0.05mm，圖案取材自宣德帝 1429 年《三陽開泰》。顯示採三輪佈局：中央箭形指針在兩個旋轉圓盤上指示時、分，上方細秒軌框住外露陀飛輪，下層兩盤塗瑞士 Super-LumiNova。手上鍊 CD-18-GR 機芯有 26 顆寶石、21,600vph（3Hz）、38 小時動力儲備，黑色塗層鏤空夾板可從藍寶石底蓋看到。限量 365 枚，定價 2,699 美元 / 2,799 歐元，於品牌官網發售；原文只說這是為 2027 年農曆年而設，未列具體開售日期（原文為付費優先位置文章）。",
+          "blurb": "鉑金版首次公開，配 Porchet 灰黑琺瑯面盤，供收藏家競投。",
+          "summary": "Simon Brette 與 Anita Porchet 合作製作僅此一枚的 Chronomètre Artisans「Sound in the Mist」，將於 Phillips New York 的 Time For Art 慈善拍賣推出。這是首枚公開亮相的鉑金版 Chronomètre Artisans，錶殼側面的燕尾接合位鑲有一顆黑色尖晶石，機芯夾板同為黑色，指針填充灰色夜光物料。Porchet 以大明火琺瑯製作黑與漸變灰面盤，黑色琺瑯線以筆尖施加，外圈亦為琺瑯。Brette 表示，Porchet 主動經 Swiss Institute 聯絡他促成合作，並稱由於她計劃退休，這可能是二人合作的最後一枚。拍賣估價由 60,000 美元起，收益全數用於 Swiss Institute 項目。",
           "dataPoints": [
-            "售價: 2,699 美元（另標 2,799 歐元）",
-            "限量: 365 枚",
-            "錶殼直徑: 43mm（Grade 2 鈦金屬，深色碳塗層）",
-            "動力儲備: 38 小時（手上鍊 CD-18-GR）",
-            "振頻: 21,600vph / 3Hz",
-            "寶石數: 26 顆",
-            "防水: 5 atm",
-            "浮雕細節: 0.05mm（三隻 24K 鎏金山羊）",
-            "推出時點: 2027 年農曆年（原文發佈 2026 年 11 月 29 日）"
+            "估價: 60,000 美元起（Time For Art 慈善拍賣）",
+            "數量: 1 枚（one-off）"
           ],
-          "publishedAt": "2026-11-29T23:01:14Z"
+          "publishedAt": "2026-11-30T14:00:00Z"
         },
         {
-          "title": "Oscar Ouyang 推出自家網店，同步擴展女裝",
-          "originalTitle": "Oscar Ouyang Is Dressing Himself—and a New Generation of Dandies",
-          "url": "https://www.vogue.com/article/oscar-ouyang-is-dressing-himself-and-a-new-generation-of-dandies",
-          "source": "Vogue",
-          "score": 7.0,
-          "blurb": "首發以個人衣櫃為本的秋季單品，直接發售給男女裝顧客。",
-          "summary": "設計師 Oscar Ouyang 開設自家網店，籌備六個月，首發為 2026 秋季系列選品，全部單品他本人都擁有，他形容選品「相當 Oscar 衣櫃」。系列包括法式袖口欖球 polo、附臨時腰封的運動褲及古董金屬動物玩具印花睡衣，延續他把物料與結構的講究混入玩味的做法。品牌目前於 Dover Street Market 及 Selfridges 有售；他與 Pull&Bear 的聯名已推出，他稱在牛津街看到品牌標誌感覺超現實。他亦在 2027 春季系列擴展女裝，涵蓋 duchesse satin 短裙、緞帶派對裙及天鵝圖案針織。他把新店定位為線上畫廊及實驗零售空間，稱可更直接回應顧客，不受實體店節奏限制，並以常設基本款配合實驗性單品；來源未提供售價及具體開售日期。",
-          "dataPoints": [],
-          "publishedAt": "2026-11-29T16:56:48Z"
+          "title": "Alain Silberstein 回歸：40 套三款鈦金屬腕錶套裝",
+          "originalTitle": "Introducing – Alain Silberstein’s Brand Is Back with a Set of Three Anniversary Pieces",
+          "url": "https://monochrome-watches.com/introducing-alain-silberstein-haute-horlogerie-brand-comeback-anniversary-set-souscription-skirkel-arty-kawaii-retro-jumper-pikto-secret-tourbillon-price/",
+          "source": "Monochrome Watches",
+          "score": 8.0,
+          "blurb": "品牌以三款鈦金屬腕錶套裝回歸，限量 40 套供訂購。",
+          "summary": "Alain Silberstein Haute Horlogerie 回歸，推出 40 套週年紀念套裝，內含 Skirkel Arty、Kawaii Retro-Jumper 與 Pikto Secret Tourbillon 三款鈦金屬腕錶。三款均為機械機芯：Skirkel Arty 用 AS12（基於 Chronode C102，4Hz，60 小時動力儲存），Kawaii Retro-Jumper 用 Télôs AS23A 微型自動陀，Pikto Secret Tourbillon 用 Télôs AS22A 自動陀飛輪，後兩者動力儲存均為四日。套裝只作整組發售，限量 40 套，品牌網站及零售商以認購方式接受預訂。定價為 84,000 瑞士法郎（含稅），首批交付預計 2027 年 2 月。品牌由 Alain Silberstein 與 Cédric Laroche 共同創立、Laroche 領導；Alain 已於 2026 年 11 月 25 日逝世，終年 76 歲，品牌計劃參展 Watches & Wonders 2027。",
+          "dataPoints": [
+            "套裝價格: 84,000 瑞士法郎（含稅）",
+            "限量: 40 套（每套三款，紀念 40 週年）",
+            "Skirkel Arty 錶徑: 38 x 38 毫米（厚 11 毫米）",
+            "Kawaii Retro-Jumper 錶徑: 41 毫米（厚 10.7 毫米；連盒形藍寶石鏡 14 毫米）",
+            "Pikto Secret Tourbillon 錶徑: 42 毫米（厚 12.8 毫米）",
+            "Skirkel Arty 動力儲存: 60 小時（4Hz）",
+            "Kawaii Retro-Jumper 動力儲存: 4 日（Télôs AS23A 微型自動陀）",
+            "Pikto Secret Tourbillon 動力儲存: 4 日（Télôs AS22A 自動陀飛輪）",
+            "首批交付: 2027 年 2 月"
+          ],
+          "publishedAt": "2026-12-01T10:03:56Z"
         },
         {
-          "title": "Fratello 對比 Casio CMK-100 與 Citizen NJ0180：兩款鈦金屬自動錶價差 €30",
-          "originalTitle": "Sunday Morning Showdown: Casio CMK-100 Vs. Citizen NJ0180",
-          "url": "https://www.fratellowatches.com/sunday-morning-showdown-casio-cmk-100-vs-citizen-nj0180/",
-          "source": "Fratello Watches",
-          "score": 7.0,
-          "blurb": "Casio 首款掛名自動錶，38mm 鈦殼，較 Citizen 便宜 €30。",
-          "summary": "Fratello Watches 的 Sunday Morning Showdown 欄目把 Casio CMK-100 與 Citizen NJ0180 放在一起比較，兩款都是鈦金屬錶殼配鈦金屬鏈帶的自動上鏈腕錶。Casio CMK-100TD-1AER 定價 €399，錶徑 38mm，是首款掛上 Casio 品牌名義的自動腕錶，走現代探險錶風格，共三款變化，據文章所述採用 Miyota 機芯。Citizen NJ0180 定價 €429，錶徑 40.5mm，採一體式鏈帶、4 至 5 時位置小秒盤及帶刮痕質感的錶盤，屬 Super Titanium 系列，另有定價 €499、配更新機芯及 12 邊形錶圈的 Zenshin 60 Automatic 同時在售。文章屬兩位作者的觀點對壘而非實測：Casio 一方尚未有上手評測，兩款錶的機芯型號與推出日期均未提供。作者之一認為 Casio 以 38mm 尺寸、較低售價及簡潔佈局取勝，另一方則指 Citizen 在修飾工藝、錶盤細節與佩戴規格上更成熟。",
+          "title": "Beaubleu 為 Ecce 與 Figura 加入七款新錶盤，預訂價 EUR 1,090 起",
+          "originalTitle": "Introducing – The Beaubleu Ecce & Figura Vol.2, A New Palette for the Brand’s Signature Designs",
+          "url": "https://monochrome-watches.com/beaubleu-ecce-figura-volume-2-new-dials-for-permanent-collection-moka-mezzo-cherry-emerald-empire-consort-pearl-introducing-price/",
+          "source": "Monochrome Watches",
+          "score": 8.0,
+          "blurb": "兩個系列換上七款新配色，錶殼與機芯沿用舊款。",
+          "summary": "Beaubleu 為常設系列 Ecce 與 Figura 推出 Vol.2，合共七款新錶盤配色：Ecce 新增 Pearl 與 Consort，Figura 新增 Moka、Mezzo、Cherry、Emerald 及 Empire。圓形指針仍是兩個系列的共同設計語言，錶殼與機芯規格維持不變。Ecce 採用 39mm 316L 不鏽鋼圓形錶殼，厚 9.5mm，防水 50 米；Figura 為 30 x 39mm 圓角矩形錶殼，厚 8.6mm，防水 30 米。七款共用 Miyota 9015 自動機芯，振頻 28,800 次/小時，動力儲備 42 小時。預訂現已開放，價格由 EUR 1,090 起（含增值稅），首批交付預計為 2027 年 1 月下旬。",
           "dataPoints": [
-            "定價: €399（Casio CMK-100TD-1AER，鈦金屬鏈帶）",
-            "定價: €429（Citizen NJ0180，一體式鈦金屬鏈帶）",
-            "定價: €499（Citizen Zenshin 60 Automatic，另一系列）",
-            "錶徑: 38mm（Casio CMK-100）",
-            "錶徑: 40.5mm（Citizen NJ0180）",
-            "錶耳至錶耳長度: 46mm（Citizen NJ0180）",
-            "厚度: 11mm（Citizen NJ0180）",
-            "重量: 99g（Citizen NJ0180）"
+            "新錶盤: 7 款（Ecce 2 款、Figura 5 款）",
+            "預訂價: EUR 1,090 起（含增值稅）",
+            "Ecce 錶殼: 39mm 直徑、9.5mm 厚（316L 不鏽鋼）",
+            "Figura 錶殼: 30 x 39mm、8.6mm 厚",
+            "機芯: Miyota 9015 自動（28,800 次/小時）",
+            "動力儲備: 42 小時",
+            "防水: Ecce 50 米、Figura 30 米",
+            "首批交付: 2027 年 1 月下旬"
           ],
-          "publishedAt": "2026-11-29T06:00:34Z"
+          "publishedAt": "2026-12-01T08:00:17Z"
         },
         {
-          "title": "Victoria Beckham 2027 早秋系列：沙洗絲質長褲與腳踝拉鏈窄腳褲",
-          "originalTitle": "Victoria Beckham Pre-Fall 2027",
-          "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/victoria-beckham",
-          "source": "Vogue",
-          "score": 6.0,
-          "blurb": "新季加入腳踝拉鏈窄腳褲與亞麻布料，主打回購客。",
-          "summary": "Victoria Beckham 2027 早秋系列以一條沙洗絲質象牙色長褲配飛行員外套開場，品牌稱這種布料令實用剪裁保持流動、輕身，適合在系列上架的 5 月至 10 月分層穿著。系列延續其簽名西裝剪裁，並加入輕度解構的乾濕褸變奏、飛行員外套、派克大衣與杏色牛仔工裝褲，以亞麻布料作為與盛夏系列的分野。新款窄腳褲在腳踝位置加設拉鏈，Beckham 稱之為今季其中一項改動。她表示自己不喜歡過於女性化的剪裁，但重視整體的輕盈感，並提到參考 Cindy Sherman 對角色與裝扮的處理。品牌稱紐約專門店今年開幕後反應理想，帶動系列擴張，來年會繼續在不同地區物色店舖位置。系列未公佈定價及確切上架日期。",
+          "title": "Arnold & Son Time Pyramid 42.5 瑪瑙版：紅金與鉑金各限八枚",
+          "originalTitle": "First Look – The Arnold & Son Time Pyramid 42.5 Agate Editions; Transparency Is Key",
+          "url": "https://monochrome-watches.com/arnold-and-son-time-pyramid-42-5-agate-editions-stone-dials-review-price/",
+          "source": "Monochrome Watches",
+          "score": 8.0,
+          "blurb": "現有 42.5mm 型號新增瑪瑙時環與底蓋石盤，紅金及鉑金各限八枚。",
+          "summary": "Arnold & Son 為 Time Pyramid 42.5 推出紅瑪瑙與藍瑪瑙兩個版本，懸浮時標環以厚 0.4mm 的天然瑪瑙製成，可透出下方機芯零件。18K 5N 紅金款配紅瑪瑙，定價 CHF 49,700；950 鉑金款配藍瑪瑙，定價 CHF 60,500，兩者均含 VAT。每種金屬各限量八枚，消息於 2026 年 11 月 30 日公佈。錶殼直徑 42.5mm、厚 10.72mm，搭載手動上鏈 Calibre A&S1615，雙發條盒提供 90 小時動力儲存。品牌稱底蓋下另有一片厚 0.8mm 的瑪瑙圓盤，作為機芯的彩色背景。",
           "dataPoints": [
-            "上架期: 5 月至 10 月（品牌未公佈具體日期）"
+            "定價: CHF 49,700（18K 5N 紅金，含 VAT）",
+            "定價: CHF 60,500（950 鉑金，含 VAT）",
+            "限量: 每種金屬各 8 枚",
+            "錶殼直徑: 42.5mm（2023 年版由原版 44.6mm 縮減）",
+            "錶殼厚度: 10.72mm（含拱形藍寶石鏡面）",
+            "瑪瑙時環厚度: 0.4mm",
+            "底蓋瑪瑙圓盤厚度: 0.8mm",
+            "動力儲存: 90 小時（雙發條盒）",
+            "振頻: 21,600 次/小時",
+            "防水: 30 米"
           ],
-          "publishedAt": "2026-11-30T03:11:04Z"
+          "publishedAt": "2026-11-30T17:00:05Z"
         }
       ]
     },
@@ -98,9 +123,55 @@
       "id": "ai",
       "name": "AI 前沿",
       "overview": "",
-      "status": "empty",
-      "note": "今日無新內容",
-      "items": []
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "Granite Docling V2：兩個小型開源視覺語言模型，整頁文件轉結構化輸出",
+          "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "source": "Hugging Face Blog",
+          "score": 9.0,
+          "blurb": "開源可商用，一頁文件直出結構化 Markdown、JSON。",
+          "summary": "Granite Docling V2 是 IBM Docling 團隊推出的兩個開源視覺語言模型（2B 與 500M），直接讀取整頁文件，一次輸出保留標題、段落、表格、公式、圖片與閱讀順序的結構化結果。輸出採用 IBM 聯同 NVIDIA、Red Hat、ABBYY、HumanSignal 發起的開放格式 DocLang，經 Docling 便可轉成 Markdown、HTML 或 JSON，供搜尋、RAG（檢索增強生成）及 agent 流程使用，亦可只要求抽取表格或公式。使用上可透過 Hugging Face Transformers、vLLM、MLX-VLM（Apple 晶片）或 Docling 自行執行，另有 Playground 可直接試用。兩個模型以 Apache 2.0 授權免費下載，商用亦可；但 2B Flash 與 500M Flash 只在 IBM watsonx 的 Docling 提供。主要限制是準確度與速度數字（例如 500M 的 18.49 頁／秒、2B 在十個基準中最準）均屬 IBM 自行公佈，未見獨立驗證，實際效果要按自己的文件測試。",
+          "dataPoints": [
+            "模型大小: 2B 與 500M 兩個版本（前代 Granite Docling 為 258M）",
+            "授權: Apache 2.0，可免費下載自建",
+            "轉換速度: 500M 版本 18.49 頁／秒（單張 GPU，IBM 官方數據，未經第三方驗證）",
+            "評測範圍: 10 個文件轉換基準（IBM 稱 2B 版本最準，屬廠商自述）",
+            "輸出格式: DocLang，經 Docling 轉為 Markdown、HTML 或 JSON",
+            "執行方式: Hugging Face Transformers、vLLM、MLX-VLM（Apple 晶片）、Docling"
+          ],
+          "publishedAt": "2026-11-30T15:10:01Z"
+        },
+        {
+          "title": "Cloudflare Clairic System One 文件抽取模型開放權重",
+          "originalTitle": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "url": "https://blog.cloudflare.com/open-clairic/",
+          "source": "hackernews",
+          "score": 7.0,
+          "blurb": "開放權重，可自行部署或經 API 抽取單據欄位。",
+          "summary": "Cloudflare 把 Clairic System One 文件抽取模型的權重公開，任何人可以下載；這類模型的工作是把發票、收據等文件直接轉成結構化資料，不必自己拼 OCR 加規則。用法有兩條路：直接呼叫 Cloudflare 的 API，或下載權重在本機或自建伺服器上跑。價錢方面，有留言引述官方公告稱每百萬輸入 token 收 US$0.24，換算約每 1000 頁 US$0.49，並指比 Mistral OCR 4.1 的每 1000 頁 US$4 便宜約八倍（此比較出自留言的換算，未經獨立驗證）。限制是現有資料看不到免費額度、註冊方式或獨立基準測試，準確度評價目前只來自早期試用者的主觀比較。",
+          "dataPoints": [
+            "API 定價: 每百萬輸入 token US$0.24（留言引述公告）",
+            "每頁成本: 約 US$0.49 / 1000 頁（1080×1920 px 圖像計為 2,042 輸入 token）",
+            "對比 Mistral OCR 4.1: US$4 / 1000 頁（同一留言的換算，非獨立驗證）",
+            "授權: 開放權重，可下載自行部署"
+          ],
+          "publishedAt": "2026-12-01T03:08:58Z"
+        },
+        {
+          "title": "《A Visual Guide to Agent Harnesses》：用圖解拆開 agent harness 的結構",
+          "originalTitle": "A Visual Guide to Agent Harnesses",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "source": "hackernews",
+          "score": 6.0,
+          "blurb": "圖解 agent harness 架構，方便你組裝同排查 agent。",
+          "summary": "這是 Maarten Grootendorst 在其電子報發表的視覺化長文，用圖解拆解 agent harness（包住大模型的工具呼叫迴圈、上下文與記憶等外殼）由哪幾層組成。讀完之後，你會得到一個心智模型，知道一個 agent 是怎樣組裝起來，方便你自己組裝或排查問題。使用方式是在瀏覽器直接閱讀，毋須安裝任何東西；它是一篇網上文章，本身不涉及 API 收費或訂閱用量。文中沒有新模型、新工具，也沒有可下載的程式碼或範本，所以它屬於「看完就明白」的觀念材料，不是今個星期可以採用的小工具。Hacker News 討論中有開發者指出，harness 的選擇會實質影響同一個 LLM 的表現；這屬社羣意見，文章本身仍是概念解說。",
+          "dataPoints": [],
+          "publishedAt": "2026-11-30T16:45:17Z"
+        }
+      ]
     },
     {
       "id": "natgas",
@@ -110,27 +181,51 @@
       "note": null,
       "items": [
         {
-          "title": "卡塔爾 11 月 LNG 日均出口 1.4 船，按月增 25%，仍僅及戰前一半",
-          "originalTitle": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-          "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+          "title": "El Niño 暖冬預報壓價：1 月天然氣期貨跌 4.6% 至 3.491 美元/MMBtu",
+          "originalTitle": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+          "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
           "source": "OilPrice.com",
-          "score": 9.0,
-          "blurb": "卡塔爾11月LNG日均1.4船，按月增25%，僅及戰前一半",
-          "summary": "卡塔爾 11 月 LNG 日均出口回升至 1.4 船，較 10 月日均高 25%，但僅約為戰前裝載量的一半。霍爾木茲海峽月度 LNG 出口回升至 31 船，高於 9 月的 23 船，為 2 月以來最多，但中東整體出口仍遠低於戰前。世界銀行數據顯示，卡塔爾與阿聯酋第三季 LNG 裝載量減少多達 35 bcm，中東以外生產商僅補上約四分之三。卡塔爾能源（QatarEnergy）自 4 月宣佈的不可抗力仍然生效，波蘭 Orlen 已終止每年 100 萬噸的長期合約。歐洲基準天然氣價格報約 88 歐元/MWh，低於 10 月底的近 104 歐元，但遠高於 2 月 27 日、即美以打擊伊朗前的 32 歐元。",
+          "score": 7.0,
+          "blurb": "1 月天然氣期貨跌 4.6% 至 3.491 美元",
+          "summary": "1 月交割美國天然氣期貨單日跌 4.6% 至 3.491 美元/MMBtu，延續 11 月中約 3.70 美元水平的回落。壓力來自 El Niño 型態：彭博引述私人氣象機構 Commodity Weather Group，預測 12 月 3 日至 11 日美國東半部氣溫高於平均，抑制取暖需求。BOK Financial Securities 交易高級副總裁 Dennis Kissler 表示，偏暖天氣將令國內天然氣庫存至少到 12 月上半月維持高於季節平均水平；報道未提供庫存、產量或管流數據。氣象學家 Ben Noll 指出，El Niño 期間 12 月通常偏暖，Hudson Valley 最高氣溫將高於 12 月初典型的華氏 40 度出頭至中段水平，並指除山區西部外，全美多地本季降雪低於平均。氣象學家 Mark Margavage 則在 X 提醒，下一輪主要寒潮可能臨近。",
           "dataPoints": [
-            "卡塔爾 LNG 出口: 11 月日均 1.4 船（較 10 月日均 +25%，約為戰前一半）",
-            "霍爾木茲海峽 LNG 出口: 31 船（9 月 23 船，2 月以來最高）",
-            "卡塔爾及阿聯酋 LNG 裝載量: 減少多達 35 bcm（第三季，World Bank）",
-            "中東以外供應補足: 約四分之三（World Bank）",
-            "美國 LNG 市場份額: 30%（全球最大出口國）",
-            "QatarEnergy 不可抗力: 4 月宣佈，仍然生效",
-            "Orlen 合約: 每年 100 萬噸（已終止）",
-            "歐洲基準天然氣價格: 約 88 歐元/MWh（10 月底近 104，2 月 27 日為 32）",
-            "亞洲 LNG 價格: 自 2 月以來上漲逾一倍（World Bank）",
-            "亞洲天然氣需求: 上半年下降 1%（World Bank）",
-            "美國數據中心電力需求: 年初至今增近 30%（佔美國總電力需求增長逾三分之一，Goldman Sachs）"
+            "1 月天然氣期貨: 3.491 美元/MMBtu（單日 -4.6%）",
+            "11 月中價位: 約 3.70 美元/MMBtu（本輪跌勢起點）",
+            "氣溫預報: 美國東半部 12 月 3 日至 11 日高於平均（Commodity Weather Group，彭博引述）",
+            "庫存展望: 至少到 12 月上半月高於季節平均水平（BOK Financial Securities 看法，未附數值）"
           ],
-          "publishedAt": "2026-11-29T22:00:00Z"
+          "publishedAt": "2026-12-01T00:00:00Z"
+        },
+        {
+          "title": "Targa 以 133 億美元收購 Kinetik，Permian 處理能力增約 25% 至約 14 Bcf/d",
+          "originalTitle": "Targa to Buy Kinetik for $13.3B, Boosting Permian Natural Gas Processing 25%",
+          "url": "https://naturalgasintel.com/news/targa-to-buy-kinetik-for-133b-boosting-permian-natural-gas-processing-25/",
+          "source": "Natural Gas Intelligence",
+          "score": 6.0,
+          "blurb": "133 億美元收購 Kinetik，Permian 處理能力增約 25% 至 14 Bcf/d",
+          "summary": "Targa Resources 同意以 133 億美元現金加股票收購 Kinetik Holdings，交易將使其 Permian 盆地天然氣處理能力增加約 25%，至約 14 Bcf/d。增幅來自收購既有資產，並非新建產能。來源未披露交易完成時間、監管審批條件，亦未交代 Kinetik 現有處理量基數或交易對現貨氣流量的即時影響。",
+          "dataPoints": [
+            "交易作價: 133 億美元（現金加股票）",
+            "Permian 天然氣處理能力: 約 14 Bcf/d（交易後，較現水平增約 25%）",
+            "處理能力增幅: 約 25%（來源未披露現時基數）"
+          ],
+          "publishedAt": "2026-11-30T18:15:00Z"
+        },
+        {
+          "title": "Vaca Muerta 12 Mt/y LNG 項目達最終投資決定",
+          "originalTitle": "Argentina Takes Aim at Global LNG Heavyweights With Landmark Vaca Muerta Investment",
+          "url": "https://naturalgasintel.com/news/argentina-takes-aim-at-global-lng-heavyweights-with-landmark-vaca-muerta-investment/",
+          "source": "Natural Gas Intelligence",
+          "score": 6.0,
+          "blurb": "阿根廷 12 Mt/y LNG 項目落實最終投資決定",
+          "summary": "阿根廷 Vaca Muerta 頁巖氣旗艦液化出口項目於週一達最終投資決定（FID），設計產能 12 Mt/y。該項目以 Vaca Muerta 頁巖氣為資源基礎，是阿根廷同類大型 LNG 出口的首個具體產能承諾。來源未披露投產時間表、資本開支規模，亦未提供以 Bcf/d 計的氣量或任何同比、市場預期基準，故無法量化相對全球其他 LNG 供應方的增量的時點與幅度。就現有資料，只能確認該 12 Mt/y 產能已由規劃階段轉為落實。",
+          "dataPoints": [
+            "設計產能: 12 Mt/y（Vaca Muerta 頁巖氣項目）",
+            "里程碑: 最終投資決定（FID，週一）",
+            "投產時間表: 來源未披露",
+            "氣量（Bcf/d）: 來源未披露"
+          ],
+          "publishedAt": "2026-11-30T16:34:00Z"
         }
       ]
     }
@@ -234,8 +329,8 @@
     }
   ],
   "usage": {
-    "input": 157046,
-    "output": 82797,
-    "total": 239843
+    "input": 301420,
+    "output": 146077,
+    "total": 447497
   }
 }
