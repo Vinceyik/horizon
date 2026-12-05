@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T19:10:32+08:00",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T11:34:44+08:00",
+  "date": "2026-12-05",
   "language": "zh-Hant",
-  "totalFetched": 226,
-  "selected": 14,
+  "totalFetched": 223,
+  "selected": 11,
   "groups": [
     {
       "id": "fashion",
@@ -13,110 +13,101 @@
       "note": null,
       "items": [
         {
-          "title": "Rado Captain Cook Discover 系列：取消旋轉錶圈的全陶瓷日常運動錶，EUR 4,100 起",
+          "title": "Dior 2027 早秋都柏林展 參照 Sybil Connolly 鉤織與蕾絲",
+          "originalTitle": "How Jonathan Anderson’s Dior Paid Tribute to an Oft-Forgotten, Pioneering Irish Couturier",
+          "url": "https://www.vogue.com/article/jonathan-anderson-dior-dublin-show-sybil-connolly",
+          "source": "Vogue",
+          "score": 8.0,
+          "blurb": "Anderson 把愛爾蘭鉤織、蕾絲與亞麻工藝放入 Dior 早秋系列。",
+          "summary": "Dior 在都柏林三一學院圖書館 Long Room 發表 2027 早秋系列，Jonathan Anderson 以 Sybil Connolly 的愛爾蘭鉤織、Carrickmacross 蕾絲與亞麻褶襇為參照。Look 60 的象牙色鉤織花朵外套、Look 57 的苔綠色橫向褶襇連身裙、Look 42 的黑色透視蕾絲大衣，分別呼應 Connolly 的鉤織晚裝、Irish Moss 與 1966 年 Illusion 大衣。Anderson 與 Limerick 的 Hunt Museum 合作，該館保管 Connolly 檔案，展前活動亦展出檔案服裝。他另找來愛爾蘭蕾絲工匠及在 County Derry Upperlands 磨坊傳授亞麻 beetling 工藝的 Willie Smyth，把相關工藝放入系列。系列屬 2027 早秋，報道日期為 2026 年 12 月 4 日；Dior 向圖書館捐款支持修復，未公佈金額。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-04T19:20:46Z"
+        },
+        {
+          "title": "紐約拍賣預覽：Cottier 雙時區 Patek 與 DiMaggio Cartier 上拍",
+          "originalTitle": "I Tried on Over $8 Million’s Worth of Watches This Week. These Are the Best Ones I Saw",
+          "url": "https://www.gq.com/story/best-watches-new-york-auctions-december-2026",
+          "source": "GQ",
+          "score": 8.0,
+          "blurb": "紐約拍賣預覽列出多枚型號、來源與估價，供錶迷參考。",
+          "summary": "GQ 於 2026 年 12 月 4 日刊出紐約拍賣預覽，整理 Christie’s、Phillips 及 Sotheby’s 在該週末上拍的錶款，屬預展報道而非成交紀錄。焦點包括 Louis Cottier 設計的 Patek Philippe 雙時區，Christie’s 稱此前從未公開記錄，高估價 160 萬美元；Sotheby’s 的 Joe DiMaggio 黃金 Cartier 高估價 8 萬美元。Phillips 的 Patek Philippe ref. 2499 估價逾 300 萬美元，是該行今年最高估價；F.P. Journe Chronomètre à Résonance「Pre-Souscription」玫瑰金版高估價 120 萬美元。Christie’s 另有 2008 年推出的 Patek Philippe ref. 5207 三問、萬年曆及陀飛輪，高估價 140 萬美元，以及 Audemars Piguet 確認僅製 20 枚的 ref. 5504 三重日曆，高估價 16 萬美元。",
+          "dataPoints": [
+            "Patek Philippe ref. 2499 估價: 逾 300 萬美元（Phillips 今年最高估價）",
+            "Patek Philippe Louis Cottier 雙時區 高估價: 160 萬美元（同型號共 7 枚）",
+            "Patek Philippe ref. 5207 高估價: 140 萬美元（2008 年推出）",
+            "F.P. Journe Chronomètre à Résonance Pre-Souscription 高估價: 120 萬美元（另有 20 枚 souscription）",
+            "Audemars Piguet ref. 5504 高估價: 16 萬美元（產量 20 枚）",
+            "Cartier Model A「King Farouk I」鐘 估價: 逾 50 萬美元（曾屬埃及國王 Farouk I）",
+            "Sotheby’s Joe DiMaggio Cartier 高估價: 8 萬美元（1940 年代）",
+            "Vic Elford Rolex Daytona ref. 6239 高估價: 20 萬美元（首枚 Daytona 24 小時賽冠軍錶）",
+            "Jaeger-LeCoultre Serpent 高估價: 8 萬美元（1970 年 Tiffany 委託）",
+            "Cartier London Tank 高估價: 4 萬美元（1989 年製）",
+            "Patek Philippe ref. 3463 高估價: 10 萬美元",
+            "James Caan Rolex Daytona ref. 6265 高估價: 8 萬美元"
+          ],
+          "publishedAt": "2026-12-04T17:00:22Z"
+        },
+        {
+          "title": "Holthinrichs 與 Sartory-Billard 合作推出 New Deco 限量腕錶，定價 8,900 美元",
+          "originalTitle": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
+          "url": "https://monochrome-watches.com/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price/",
+          "source": "Monochrome Watches",
+          "score": 8.0,
+          "blurb": "兩品牌聯手推出兩款錶盤，各限量 40 枚，只經美國零售商發售。",
+          "summary": "荷蘭 Holthinrichs 與法國 Sartory-Billard 合作，並聯同美國零售商 Exquisite Timepieces 推出 New Deco 限量腕錶，分 Grand Cru 與 Paauw 兩個版本。錶殼沿用 Holthinrichs 的 Signature Ornament 造型，以 CNC 切削五級鈦金屬製成（品牌強調沒有用 3D 打印），直徑 38.5 毫米、厚 9.8 毫米、錶耳距 46 毫米，防水 50 米，線條取自新藝術風格。錶盤以重複的扇形圖案構成裝飾藝術幾何；Grand Cru 為酒紅色配玫瑰金色指針，Paauw 名稱取自孔雀的荷蘭語舊拼法，用深藍綠色錶盤配銀色細節。機芯為自動上鏈 Sellita SW300，動力儲備 42 小時，配 Sartory-Billard 凹槽紋定製自動陀，可透過藍寶石底蓋看到。每款限量 40 枚，只經 Exquisite Timepieces 發售，定價 8,900 美元，隨錶附兩條皮帶（深棕色公雞腳皮革與灰色山羊皮）及 Sartory-Billard 開發的鈦金屬錶扣。",
+          "dataPoints": [
+            "價格: 8,900 美元（每枚，Grand Cru 與 Paauw 同價）",
+            "限量: 每款 40 枚（兩個版本合共 80 枚）",
+            "錶徑: 38.5 毫米",
+            "厚度: 9.8 毫米",
+            "錶耳距: 46 毫米",
+            "防水: 50 米",
+            "動力儲備: 42 小時（Sellita SW300 自動機芯）"
+          ],
+          "publishedAt": "2026-12-04T15:01:30Z"
+        },
+        {
+          "title": "Rado 發表 Captain Cook Discover 系列：40.7 毫米高科技陶瓷自動腕錶，五款選擇",
           "originalTitle": "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado’s Icon",
           "url": "https://monochrome-watches.com/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price/",
           "source": "Monochrome Watches",
           "score": 8.0,
-          "blurb": "新作取消旋轉錶圈，改以全陶瓷錶殼及錶鏈，定位日常運動錶。",
-          "summary": "Rado 為 Captain Cook 系列新增 Discover 系列，共五款，最大改動是取消旋轉錶圈，換成平滑的高科技陶瓷錶圈，錶殼直徑 40.7mm、厚 12.3mm、錶耳距 47.1mm。錶殼、錶圈、錶冠、錶鏈及摺疊扣蓋均以高科技陶瓷製作，備有白、黑兩色；兩款基本款配雷射鵰刻波浪紋黑麪，另外三款黑陶瓷型號分別配綠、藍、紅漸變錶盤。搭載 Calibre R763（即 Swatch Group 的 Powermatic 80），振頻 3Hz，動力儲存 80 小時，配 Nivachron 遊絲，防水 150 米，鈦金屬底蓋配藍寶石水晶。定價為 EUR 4,100、USD 4,250 或 CHF 3,550；品牌稱五款均屬恆常系列，並已於品牌及零售商發售（文章發佈日為 2026 年 12 月 4 日）。",
+          "blurb": "取消旋轉錶圈、簡化面盤，定位日常佩戴。",
+          "summary": "Rado 推出 Captain Cook Discover 系列，五個型號的錶殼、錶圈、錶冠、鏈帶以至摺扣蓋均採用高科技陶瓷，定價為 EUR 4,100、USD 4,250 或 CHF 3,550；文章表示，該系列現已於品牌及零售商發售，並屬常設系列。與近年 Captain Cook 型號最明顯的分別，是取消旋轉錶圈，改用橫跨錶殼邊緣的斜面光滑陶瓷錶圈，錶殼直徑 40.7 毫米、厚 12.3 毫米、錶耳距 47.1 毫米，防水 150 米。機芯為 Rado Calibre R763（即 Swatch Group 的 Powermatic 80），以 ETA 2824 平臺為基礎，振頻 3Hz、動力儲存 80 小時，配 Nivachron 抗磁遊絲，鈦金屬底蓋配藍寶石水晶。面盤方面，黑陶瓷及白陶瓷兩款用激光雕刻波浪紋黑麪，其餘三款黑陶瓷配綠、藍、紅漸變面盤，6 時位置設日期。品牌將此係列定位為日常佩戴的 sporty-chic 款式，以較收斂的設計區別於同系列的高調型號。",
           "dataPoints": [
-            "直徑: 40.7mm（厚 12.3mm，錶耳距 47.1mm）",
+            "錶殼直徑: 40.7 毫米",
+            "厚度: 12.3 毫米",
+            "錶耳距: 47.1 毫米",
             "防水: 150 米",
-            "動力儲存: 80 小時（Calibre R763，振頻 3Hz）",
-            "款式數目: 5 款（白、黑陶瓷基本款各一，黑陶瓷漸變面三款）",
-            "定價: EUR 4,100 / USD 4,250 / CHF 3,550",
-            "發售日期: 2026 年 12 月 4 日或之前（品牌及零售商有售）"
+            "動力儲存: 80 小時（振頻 3Hz）",
+            "定價: EUR 4,100／USD 4,250／CHF 3,550",
+            "型號數目: 5 款",
+            "供應情況: 文章發表時（2026 年 12 月 4 日）已於品牌及零售商發售"
           ],
           "publishedAt": "2026-12-04T08:00:52Z"
         },
         {
-          "title": "Neode N01 Slate Grey：石板灰 925 銀錶盤，鈦金屬錶殼，定價 CHF 29,200",
-          "originalTitle": "Introducing – The Ultra-Sleek Neode N01 now available in Slate Grey",
-          "url": "https://monochrome-watches.com/neode-n01-slate-grey-edition-permanent-collection-independent-watchmaking-introducing-price/",
-          "source": "Monochrome Watches",
-          "score": 8.0,
-          "blurb": "首款長駐系列成員，改用石板灰銀盤，年產 33 枚。",
-          "summary": "Neode 為 N01 推出 Slate Grey 版本，是品牌首個長駐系列的頭炮，瑞士定價 CHF 29,200（未稅），首批預計 2027 年第四季交付，品牌稱年產能 33 枚。錶殼為 39.5mm 的 Grade 5 鈦金屬，由 Voutilainen & Cattin 製造，厚 9.9mm（不計前後藍寶石鏡面為 7.9mm），防水 50 米。925 銀錶盤由 F.P. Journe 旗下的 Les Cadraniers de Genève 製作，中央與時標環採手工 grenage 飾面，凹陷的小秒環為 azuré 紋理，11 至 1 時之間的陰影縫內藏青綠色動力儲備顯示。機芯沿用與 Jean-François Mojon 及 Chronode 合作改良的 Chronode C101，手上鏈、雙發條鼓、8 日（192 小時）動力儲備，並以 V 形 Grade 5 鈦金屬擺輪夾板為視覺重心。相較 9 月推出、25 枚定價 CHF 26,400 並已售罄的 First Edition，今次換上深色錶盤並轉為常設生產。品牌創辦人 Marius-Daniel Dumitrascu 為建築師出身，Neode 公開列出各部件供應商，並不自稱自製機芯。",
-          "dataPoints": [
-            "定價: CHF 29,200（未稅；First Edition 為 CHF 26,400）",
-            "錶殼直徑: 39.5mm（Grade 5 鈦金屬）",
-            "厚度: 9.9mm（不計前後鏡面為 7.9mm）",
-            "錶耳距: 45.5mm",
-            "動力儲備: 192 小時（8 日，雙發條鼓）",
-            "振頻: 21,600 次／小時（3Hz）",
-            "年產量: 33 枚（First Edition 為 25 枚）",
-            "防水: 50 米",
-            "首批交付: 2027 年第四季"
-          ],
-          "publishedAt": "2026-12-03T18:05:44Z"
-        },
-        {
-          "title": "Armin Strom Tribute² Palladium：10 枚限量、38mm、CHF 27,000",
-          "originalTitle": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
-          "url": "https://monochrome-watches.com/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs/",
-          "source": "Monochrome Watches",
-          "score": 8.0,
-          "blurb": "主夾板改為手工雕刻鍍鈀，限量十枚供收藏者。",
-          "summary": "Armin Strom 公佈 Tribute² Palladium，為 Tribute² 系列第三款，限量 10 枚，定價 CHF 27,000，與前作同價。新作的分別在主夾板：品牌稱每個凹位由人手雕刻，再鍍鈀，形成銀色深淺紋理。38mm 不鏽鋼錶殼厚 9.38mm，灰色煙燻偏心錶盤配玫瑰金指針及四個時標。機芯沿用手上鏈 Calibre AMW21，振頻 25,200vph，動力儲備 100 小時，採 motor barrel 結構。配黑色 Epsom 皮帶及不鏽鋼摺疊扣。",
-          "dataPoints": [
-            "限量: 10 枚",
-            "價格: CHF 27,000（與前作同價）",
-            "錶徑: 38 毫米",
-            "厚度: 9.38 毫米",
-            "動力儲備: 100 小時",
-            "振頻: 25,200 vph"
-          ],
-          "publishedAt": "2026-12-03T16:01:20Z"
-        },
-        {
-          "title": "江詩丹頓發表 Les Cabinotiers Acanthus Leaves 唯一雙面大複雜腕錶",
-          "originalTitle": "Introducing – A Double-Sided Masterpiece, Vacheron Constantin Unveils the Unique Acanthus Leaves",
-          "url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
-          "source": "Monochrome Watches",
-          "score": 8.0,
-          "blurb": "新 2755 GC15 機芯驅動 15 項功能，雙面顯示，供單一藏家。",
-          "summary": "江詩丹頓 Les Cabinotiers 發表 Acanthus Leaves，一枚 47 毫米白金雙面大複雜腕錶，只此一枚，具 15 項天文、曆法及報時複雜功能。錶殼全以手工雕刻茛苕葉，浮雕深 0.3 至 0.4 毫米，雕刻工序近三個月，紋飾延伸至錶耳、錶冠、按鈕及摺疊扣。正面藍色乳光錶盤設陀飛輪、萬年曆、動力儲存、時間方程、日出日落及時間；背面顯示北半球星空、恆星時、月齡與月相、季節、黃道十二宮，並有兩音簧三問報時。新機芯 Calibre 2755 GC15 由 2005 年 Calibre 2750 演變而來，手上鏈，836 個零件、厚 12.15 毫米、18,000 次/小時、58 小時動力儲存，獲日內瓦印記。作品於 2026 年 12 月 3 日公佈，售價待詢。",
-          "dataPoints": [
-            "作品數量: 1 枚（獨一作品）",
-            "錶殼直徑: 47 毫米",
-            "複雜功能: 15 項",
-            "機芯零件: 836 件（Calibre 2755 GC15）",
-            "機芯厚度: 12.15 毫米",
-            "振頻: 18,000 次/小時",
-            "動力儲存: 58 小時",
-            "雕刻工時: 近 3 個月",
-            "浮雕深度: 0.3–0.4 毫米",
-            "公佈日期: 2026 年 12 月 3 日"
-          ],
-          "publishedAt": "2026-12-03T12:09:00Z"
-        },
-        {
-          "title": "Grand Seiko Spring Drive U.F.A.「Lake Suwa」SLGB013 與 SLGB015：40mm 與 37mm 上手",
-          "originalTitle": "Hands-On: The Grand Seiko Spring Drive U.F.A. “Lake Suwa” SLGB013 And SLGB015",
-          "url": "https://www.fratellowatches.com/grand-seiko-slgb013-and-slgb015-lake-suwa-u-f-a-watches/",
+          "title": "Vostra ALT-8080 數碼錶推出：US$119 半透明生物樹脂錶殼",
+          "originalTitle": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
+          "url": "https://www.fratellowatches.com/introducing-the-vostra-alt-8080/",
           "source": "Fratello Watches",
           "score": 8.0,
-          "blurb": "為 Evolution 9 用家加入2mm微調錶扣，厚度減0.1mm。",
-          "summary": "Grand Seiko 為 Evolution 9 系列新增 Spring Drive U.F.A.「Lake Suwa」SLGB013 與 SLGB015，分別為 40mm 與 37mm，深藍色紋理錶盤取自 Lake Suwa 湖面。兩款均採 Ever-Brilliant Steel 錶殼及錶鏈，搭載 caliber 9RB2 Spring Drive U.F.A. 機芯，品牌聲稱年差 ±20 秒、動力儲備約 72 小時，防磁 4,800 A/m。改動集中在細節：錶鏈新增三段式 2mm 微調錶扣，錶殼厚度較前代減 0.1mm。兩個型號定價相同，為 10,400 歐元／10,200 美元／9,000 英鎊。這篇上手文章標明為合作文章，作者在 18cm 手腕上偏好 37mm，並認為 40mm 較運動、37mm 較正裝。",
+          "blurb": "半透明生物樹脂錶殼配 FSTN 顯示，針對日常佩戴者。",
+          "summary": "Vostra 推出 ALT-8080 數碼錶，以半透明生物基樹脂錶殼為特點，定價 US$119，於 2026 年 12 月 4 日發售。錶殼由蓖麻油衍生的生物基樹脂製成，提供 Mist、Smoke、Purple 三種半透明色。42mm 錶殼配 41mm 錶圈、49.5mm 上下錶耳距、13mm 厚，重 59.8 克，防水 100 米。內置 RZE 開發的 RZE-8080 模組，Vostra 版本改用 FSTN 顯示，功能包括時間、日期、兩地時間、多組鬧鐘、計時碼錶及倒數計時。RZE 稱模組提供終身保養，並計劃向 ALT-8080 用家提供未來模組更新。",
           "dataPoints": [
-            "價格: 10,400 歐元（SLGB013 與 SLGB015 同價）",
-            "價格: 10,200 美元（SLGB013 與 SLGB015 同價）",
-            "價格: 9,000 英鎊（SLGB013 與 SLGB015 同價）",
-            "直徑: 40mm（SLGB013）",
-            "直徑: 37mm（SLGB015）",
-            "厚度: 11.7mm（SLGB013）",
-            "厚度: 11.4mm（SLGB015）",
-            "錶耳至錶耳: 47.2mm（SLGB013）",
-            "錶耳至錶耳: 44.3mm（SLGB015）",
-            "年差: ±20 秒（品牌聲稱，caliber 9RB2）",
-            "動力儲備: 72 小時（品牌聲稱）",
-            "寶石數: 34（caliber 9RB2）",
-            "防磁: 4,800 A/m",
-            "錶扣微調: 2mm（三段式）",
-            "厚度減幅: 0.1mm（較前代）"
+            "定價: US$119",
+            "發售日期: 2026 年 12 月 4 日",
+            "錶殼直徑: 42mm",
+            "錶圈直徑: 41mm",
+            "上下錶耳距: 49.5mm",
+            "厚度: 13mm",
+            "重量: 59.8 克",
+            "防水: 100 米",
+            "錶耳寬度: 20mm",
+            "電池: CR2032",
+            "電池壽命: 超過 3 年（品牌稱）"
           ],
-          "publishedAt": "2026-12-04T06:00:21Z"
+          "publishedAt": "2026-12-04T15:00:42Z"
         }
       ]
     },
@@ -128,110 +119,47 @@
       "note": null,
       "items": [
         {
-          "title": "Qwen4-35B-A3B 開源釋出：Apache-2.0 多模態 MoE，100 萬 token 上下文",
-          "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "url": "https://huggingface.co/blog/qwen4",
-          "source": "Hugging Face Blog",
-          "score": 9.0,
-          "blurb": "免費開源，100 萬上下文，本地跑到多模態",
-          "summary": "Qwen4-35B-A3B 是阿里 Qwen 團隊放到 Hugging Face 的開源模型，Apache-2.0 授權，權重可免費下載。它是原生多模態的混合專家（MoE）模型，直接讀文字、圖像和影片，輸出文字，上下文視窗達 100 萬 token，適合本地 agent 和長文件檢索。用法有三條路：用 transformers 幾行 Python 載入、用 llama.cpp／Llama App 或 MLX 在本地跑量化版，或經 vLLM、SGLang、Inference Providers 等託管服務呼叫。價錢上權重免費，但自己跑要 GPU 或統一記憶體，託管則按服務商收費，帖文沒有列出任何官方定價或免費額度。最大限制是「on-device」說得漂亮，實際約 35B 主參數（連 PLE 約 56B），本地要用量化版和相當記憶體；文中亦只把基準成績指向模型卡，沒有給出獨立驗證的數字。",
-          "dataPoints": [
-            "主參數：約 35B，每個 token 激活約 3.8B（MoE，256 個 routed experts；另加約 20.5B PLE，合計約 56B）",
-            "上下文長度：100 萬 token（原生）",
-            "授權：Apache-2.0，權重免費下載（帖文未列託管價格）",
-            "量化版本：BF16、FP8、OMLX、GGUF（Q4_K_M、Q6_K、Q8_0）",
-            "推理加速：MTP 投機解碼用 3 個 draft token，Apple M5 配 Q4 量化生成速度 +22%（官方測試）",
-            "推理強度：reasoning_effort 四級 xhigh／high／low／off，預設 high",
-            "首日支援：transformers、llama.cpp／Llama App、vLLM、SGLang、MLX、TRL、Inference Providers、Inference Endpoints",
-            "發布日期：2026-12-04",
-            "社羣引用分數：Artificial Analysis AA Intelligence Index v5.0.2 得 25（同表 Mistral Large 4 為 26、Qwen3.8-Flash-Next 為 28，屬社羣引述而非官方公佈）"
-          ],
-          "publishedAt": "2026-12-04T00:00:00Z"
-        },
-        {
-          "title": "MiniMax-M4：開放權重、原生多模態的混合專家模型",
-          "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-          "source": "hackernews",
-          "score": 8.0,
-          "blurb": "開放權重兼多模態，可經 OpenRouter 直接試用",
-          "summary": "MiniMax-M4 是 MiniMax 新發布的開放權重模型，原生多模態（可直接處理文字與圖像等不同輸入），採用混合專家（MoE）架構，即每次推理只動用部分參數，以節省算力。開發者可以經 OpenRouter 呼叫，或者自行下載權重自託管。經 OpenRouter 使用時，如果不指定推理等級，預設會用最高的 Max；可選 low、medium、high、xhigh、max，有開發者實測各級生成的圖都「相當不錯」。官方博客聲稱，M4 部署在華為 950DT 上、以 100 TPS 輸出時，吞吐量是 Kimi K3.1 跑在 NVIDIA GB300 上的 3 倍，但這是廠方數字，未經獨立驗證。價錢與免費額度在現有資料中沒有交代，須自行向 OpenRouter 或官方渠道查；最大未知數是實際 coding 表現——有開發者指 M2、M3 過度針對基準測試調優，真實使用不及 Kimi K2.7 與 K3，建議先自行小規模試用再決定。",
-          "dataPoints": [
-            "輸出速度：100 TPS（廠方博客數字，華為 950DT 部署）",
-            "吞吐對比：廠方稱是 Kimi K3.1 跑 NVIDIA GB300 的 3 倍（同一 100 TPS 輸出條件）",
-            "硬件差距：950DT 的 HBM 容量為 GB300 的 50%、算力為 13%（廠方博客，用以襯託上述吞吐差距）",
-            "推理等級：OpenRouter 預設 Max（可選 low、medium、high、xhigh、max）"
-          ],
-          "publishedAt": "2026-12-03T15:52:34Z"
-        },
-        {
-          "title": "Superlogical 的 Rex 終端機全面開放，主打終端機內的 AI 編程流程",
-          "originalTitle": "Rex is now available to everyone",
-          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "title": "Weavon：9.3 MB 的 Rust 版 Pandoc 替代品，聲稱兼容 99.93% 並可直接輸出 PDF",
+          "originalTitle": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
           "source": "hackernews",
           "score": 7.0,
-          "blurb": "終端機內直接指揮多個 AI 代理，仲有 iOS 接手",
-          "summary": "Rex 是 Superlogical 推出的終端機（terminal）應用，官方宣佈已全面開放（generally available）給所有用家。它把 AI 編程代理（AI coding agent）納入終端機工作流程，用家可在同一個介面同時處理多個代理，不必再自行拼湊多個 Ghostty 視窗與 tmux。使用方式是桌面終端機應用程式，配合 iOS 客戶端及遠端／伺服器連線，可在手機或另一部電腦接手同一個工作階段。官方公告及 Hacker News 討論均未交代定價、免費額度或註冊流程，有興趣的用家需自行到 superlogical.com/rex 查詢。主要限制是閉源：有留言者指出，要信任一間公司處理終端機內所有輸入（包括密碼與金鑰）屬明顯風險；共同創辦人只在留言中零散提及 Windows、Linux、Android 客戶端的情況，該段內容並不完整。",
+          "blurb": "9.3 MB 單一執行檔換走 Pandoc，出 PDF 免裝 TeX。",
+          "summary": "Weavon 是一個用 Rust 寫成的文件轉換工具，定位是 Pandoc 3.13 的「drop-in」（直接替換）替代品：同一個指令、同樣的格式清單，但只有一個 9.3 MB 的執行檔，而 Pandoc 本身是 195 MB。它支援 52 種輸入格式、77 種輸出格式，並內建純 Rust 的 PDF 引擎，輸出 PDF 不再需要安裝數 GB 的 TeX Live。用法有三種：在 weavon.org/playground 用瀏覽器試、用一行 `curl -fsSL https://weavon.org/install.sh | sh` 裝 CLI，或在 agent 流程中經內建的 MCP／LSP server、Python 與 Node 綁定呼叫。專案在 GitHub 免費提供，官網未提及收費；主要限制是那個 99.93% 相容度與 15–50 倍加速全部出自作者自報、未經獨立驗證，而且目前只提供 macOS ARM64 二進位，其他平臺的可用性未明。社羣討論集中在它刻意避開 GPL 的授權與倫理問題，而非準確度。",
           "dataPoints": [
-            "全面開放日期: 2026-12-03（官方公告刊出日）",
-            "已確認客戶端: iOS（用家留言提及）；Windows 及 Linux 伺服器為 1.0 公開版本（共同創辦人於 HN 表示，留言截斷）",
-            "定價與免費額度: 公告及討論均未公佈"
+            "二進位大小: 9.3 MB（Pandoc 3.13 為 195 MB）",
+            "格式支援: 52 種輸入、77 種輸出（對應 Pandoc 3.13 格式清單）",
+            "相容度: 65,937 個基準測試中 65,891 個相符，即 99.93%（作者自報）",
+            "速度: 1 MB 文件上快 15.3 至 49.7 倍（Apple Silicon，作者自報）",
+            "峯值記憶體: 低 5.6 至 19.2 倍（作者自報）",
+            "平臺: 目前二進位僅 macOS ARM64",
+            "安裝: 一行 curl 安裝腳本，或直接用瀏覽器 playground",
+            "版本: v0.2.0，新增內嵌 PDF 引擎、DOCX／PPTX 無損往返、WASM 濾鏡、LSP 與 MCP server"
           ],
-          "publishedAt": "2026-12-03T17:20:53Z"
+          "publishedAt": "2026-12-04T16:03:19Z"
         },
         {
-          "title": "Molmo 3：艾倫人工智能研究所開放權重視覺語言模型加入 3D 定位與原生分割",
-          "originalTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Ash：Multiverse 把 π0.5 壓到 1.5B，跑得動 8GB 邊緣板",
+          "originalTitle": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "source": "Hugging Face Blog",
-          "score": 7.0,
-          "blurb": "開放權重，4B 可本地跑，附分割與 3D 定位",
-          "summary": "Molmo 3 是艾倫人工智能研究所（AllenAI）推出的開放權重視覺語言模型家族，有 4B 與 8B 兩個版本，權重、訓練代碼與訓練數據一併公開。它把多項空間能力收進同一個模型：用點標出物件位置、直接輸出分割遮罩、估計深度與表面法向，以及辨認同一點在不同鏡頭畫面中的位置（包括被遮擋時）。用法是從 Hugging Face 下載權重自行推論，官方同時提供示範（Demo）與互動講解；4B 版本細到可以在本地機器跑到。費用上權重免費下載，但來源沒有交代授權條款，也沒有列出託管推論供應商或收費，商用前要自行核實。主要限制是所有性能比較都是廠方自報，文章亦以研究為框架（大部分篇幅講訓練配方與數據建構），並非針對一般寫程式工作流程。",
-          "dataPoints": [
-            "模型規模: 4B 與 8B 兩個開放權重版本（權重、代碼、數據同時公開）",
-            "發布日期: 2026-12-03",
-            "訓練樣本: 2,232 萬個不重複例子（兩階段訓練合計，廠方數字）",
-            "Depth-Eval 點深度: 83.0，即誤差在參考深度 1.25 倍以內的比率（Molmo 3 8B；Gemini 4 Argon 62.0，廠方自報）",
-            "RefDepth-Eval: 79.9 F1（Molmo 3 4B；Gemini 4 Argon 64.1）",
-            "Distance-Eval 兩點距離: 76.0（8B）、77.3（4B）；Gemini 4 Argon 58.3、GPT-6 Astra 55.2",
-            "Normal-Eval 表面法向: 74.7%（8B 可答點；專門模型 Metric3D v2 72.4%）",
-            "NYUv2 表面法向: 67.8% 預測在 11.25° 以內（8B；Gemini 4 Argon 55.9%）",
-            "2D MVP-Eval 多視角指向: 83.0（8B；GPT-6 Astra 68.2、Gemini 4 Argon 63.7）",
-            "3D MVP-Eval: 66.6（8B；GPT-6 Astra 12.3）",
-            "DoPoints 標註規模: 552 名標註者、24,000 個物件渲染、75,000 個標註點（廠方數據）"
-          ],
-          "publishedAt": "2026-12-03T15:55:32Z"
-        },
-        {
-          "title": "Prelude 9B：Apache 2.0 全開源歐洲模型，權重、訓練資料與日誌一併公開",
-          "originalTitle": "Prelude 9B open European model",
-          "url": "https://openeurollm.eu/blog/prelude-announcement",
-          "source": "hackernews",
           "score": 6.0,
-          "blurb": "免費下載，權重、訓練資料、訓練碼全部開源。",
-          "summary": "Prelude 9B 是一個 9B 參數的歐洲大型語言模型，權重、訓練資料、訓練與資料前處理程式碼、各階段檢查點（checkpoint，即訓練中途存下的模型快照）以及 W&B 訓練日誌，全部以 Apache 2.0 釋出。你可以下載權重，在自己的電腦或伺服器上本地執行，也可以用它公開的程式碼與資料重跑一次訓練。使用方式是自行下載部署，官方目前只提供基礎模型（base model），可直接對話的 instruct 版本仍在待發。費用全免：Apache 2.0 容許商用與修改，沒有按 token 收費的 API。主要限制是它現階段不是即插即用的寫程式助手，亦未有編程專項表現的實測證據，想納入日常工作流程的人要等 instruct 版本或自行微調。",
+          "blurb": "機械人模型縮至 1.5B，8GB 邊緣板都跑得動",
+          "summary": "Ash 是 Multiverse Computing 用自家 CompactifAI 壓縮技術，把 Physical Intelligence 的開源機械人模型 π0.5（3.62B 參數）縮細而成的兩個版本：通用型 Ash-Droid（1.51B）與模擬桌面專門型 Ash-Libero（1.46B），體積比原版細約六成。它讓機械人的視覺-語言-動作模型（輸入相機影像加文字指令，輸出機械臂動作）可以直接在機身上運行，毋須依賴雲端；原版在 NVIDIA Jetson Orin Nano Super（8GB）上以全精度運行會記憶體不足，Ash 兩個版本都跑得動，每步決策約需 230 毫秒。用法是取得模型權重檔案（約 3 GB），在自家硬件上用 PyTorch 或 TensorRT 執行，原文未提及託管 API。原文沒有交代授權條款或收費，只說模型在 Hugging Face 部落格公佈。主要限制是文中所有成功率與延遲數字均由廠商自行量度，並非獨立評測；而且它是機械人控制模型，沒有機械人硬件的一般開發者難以直接用得着。",
           "dataPoints": [
-            "參數量：9B（單一模型規模）",
-            "授權：Apache 2.0（可商用、可修改）",
-            "發佈日期：2026-12-03",
-            "釋出內容：基礎模型權重、anneal 前後檢查點、中間檢查點、訓練資料、訓練設定與程式碼、W&B 訓練日誌、評估結果",
-            "Instruct 版本：待發佈",
-            "下一款型號：32B（社羣提及，訓練進度公開可查）"
+            "參數：Ash-Droid 1.51B、Ash-Libero 1.46B（原版 π0.5 為 3.62B）",
+            "權重檔案：3.02 GB／2.92 GB（原版 7.47 GB）",
+            "Jetson Orin Nano Super 8GB 延遲：230 ms／221 ms（原版全精度記憶體不足，跑不到）",
+            "Raspberry Pi 5 8GB INT8 延遲：7.1 秒（原版 16.9 秒）",
+            "RTX 5080 延遲（TensorRT）：25.7 ms／24.2 ms（原版 53.6／50.7 ms）",
+            "H200 延遲（TensorRT）：17.1 ms／15.6 ms（原版 30.2／26.1 ms）",
+            "H200 峯值記憶體：3.6 GB／3.7 GB（原版 7.3 GB）",
+            "Jetson 功耗：每步決策約 5 焦耳（整板約 21 W，廠商量度）",
+            "MolmoSpaces 成功率：Ash-Droid 30.8%（原版 π0.5 DROID 20.5%，廠商自行測試）",
+            "RoboLab 成功率：Ash-Droid 41.8%（原版 30.6%，廠商自行測試）",
+            "LIBERO-PRO 成功率：Ash-Libero 58.1%（原版 53.7%，廠商自行測試）"
           ],
-          "publishedAt": "2026-12-03T17:32:51Z"
-        },
-        {
-          "title": "Black Forest Labs 推出 Flux 3.1 Image 文字生成圖片模型，另設快速版",
-          "originalTitle": "Flux 3.1 Image",
-          "url": "https://bfl.ai/blog/flux-3-1",
-          "source": "hackernews",
-          "score": 6.0,
-          "blurb": "文字生成圖片模型更新，另設快速版，售價未明。",
-          "summary": "Flux 3.1 Image 是 Black Forest Labs 新推出的文字生成圖片模型：輸入文字提示，輸出圖像，並同時提供一個運算更快的版本。對開發者而言，它可用來生成產品圖、概念圖，或 3D 建模流程中的參考素材——有留言就指它可能取代自己在 3D pipeline 中使用的 Nano Banana。使用途徑方面，今次取得的資料沒有交代是透過 API、網頁介面還是其他方式開放，也沒有售價或免費額度，要用之前需向官方查證。限制主要有兩點：社羣對樣本質素評價分歧，有人認為畫面平淡、甚至較上一代退步；亦有人觀察到快速版只快約 15%，認為升級誘因不大。另有留言期望新版本能修正上一代在生成上的問題（解剖變形、幻覺）。",
-          "dataPoints": [
-            "快速版速度提升: 約 15%（社羣留言觀察，非官方規格；官方頁面內容未取得）"
-          ],
-          "publishedAt": "2026-12-03T18:30:20Z"
+          "publishedAt": "2026-12-04T15:30:06Z"
         }
       ]
     },
@@ -243,51 +171,89 @@
       "note": null,
       "items": [
         {
-          "title": "EIA 確認庫存減 24 BCF，低於五年均值 40 BCF",
-          "originalTitle": "EIA Confirms Seasonally Light Storage Pull With More on the Way",
-          "url": "https://naturalgasintel.com/news/eia-confirms-seasonally-light-storage-pull-with-more-on-the-way/",
-          "source": "Natural Gas Intelligence",
-          "score": 8.0,
-          "blurb": "庫存減 24 BCF，較五年均值少減 16",
-          "summary": "截至11月27日當週，EIA 公佈天然氣地下庫存淨減 24 Bcf，較五年同期均值減 40 Bcf 少減 16 Bcf，抽氣力度屬季節性偏輕。結果略偏利好，稍勝市場共識；來源未提供共識的具體數值。來源亦未提及天氣、產量、LNG 進料或管道維修等驅動因素。",
-          "dataPoints": [
-            "庫存變動: -24 BCF（截至11月27日當週）",
-            "五年同期均值: -40 BCF",
-            "與五年均值差距: 少減 16 BCF",
-            "市場共識: 來源僅稱略勝預期，未提供數值"
-          ],
-          "publishedAt": "2026-12-03T16:12:12Z"
-        },
-        {
-          "title": "歐盟儲氣降至 63%，較去年同期 74% 低 11 個百分點",
-          "originalTitle": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html",
+          "title": "Cheniere 拍板 Sabine Pass 6.5–7.0 mtpa 新列，公司總液化產能升至 66–70 mtpa",
+          "originalTitle": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+          "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
           "source": "OilPrice.com",
           "score": 8.0,
-          "blurb": "歐盟儲氣 63%，較去年同期 74% 低 11 個百分點",
-          "summary": "據 Gas Infrastructure Europe（GIE）數據，截至 12 月 3 日歐盟儲氣庫僅 63% 滿，低於去年 12 月初的 74%，一年之間下降 11 個百分點。年內補庫高峯為 10 月 27 日的 76%，即約五週多內回落接近 12 個百分點，文章稱這是十年來最快的消耗速度。GIE 另一組數據顯示，淨提取量自 11 月 20 日起明顯加快，並持續高於五年均值。驅動因素是西北歐多國氣溫低於正常及風力不足，風電發電被削減，電力系統轉向天然氣應付寒冷天氣下上升的需求。供應偏緊令現貨 LNG 貨盤對亞洲的溢價上升，有助歐洲目前吸走大部分美國貨源；國際能源署（IEA）署長 Fatih Birol 對 BBC 表示，若歐洲遭遇嚴冬「可能會有困難」，他不認為會出現短缺，但價格可能高於現水平。",
+          "blurb": "新列 7 mtpa 獲 FID，總產能 66–70 mtpa",
+          "summary": "Cheniere 週一就路易斯安那 Sabine Pass 擴建首階段作出最終投資決定，該階段為單一 6.5–7.0 mtpa 液化列，將終端產能推高至約 36–38 mtpa，計及仍在建設的 Corpus Christi 機組後，公司總液化能力達約 66–70 mtpa。Bechtel 已按總價交鑰匙合約獲放行，上週完成的 32.5 億美元定期貸款覆蓋約一半建設成本，其餘由 Cheniere Partners 現金流支付。監管機構不足兩週前已批出全數三列、共 20 mtpa 的 Sabine Pass 擴建，故該列之後尚有兩列已獲許可的產能排隊，另有最多 24 mtpa 的分階段 Corpus Christi 擴建仍待監管批准及融資。同日 Enel 把兩份 2014 年 Corpus Christi 供應合約延長十年，延長期數量由 2.25 mtpa 提高至約 3.75 mtpa，並簽訂 2027 年起追加量。Cheniere 現預期 2030 年前可用現金逾 300 億美元，高於原先的 250 億美元，其中逾 200 億美元尚待投放。",
           "dataPoints": [
-            "歐盟儲氣水平: 63%（12 月 3 日；去年同期 74%）",
-            "年內峯值: 76%（10 月 27 日，GIE）",
-            "較峯值回落: 約 12 個百分點（五週多內）",
-            "淨提取量: 自 11 月 20 日起高於五年均值（GIE）",
-            "提取速度: 十年來最快（GIE 數據）"
+            "Sabine Pass 擴建首階段: 6.5–7.0 mtpa（單列，週一 FID）",
+            "Sabine Pass 終端產能: 約 36–38 mtpa（計入新列）",
+            "Cheniere 總液化產能: 約 66–70 mtpa（含在建 Corpus Christi）",
+            "已獲監管批准擴建: 20 mtpa（三列，不足兩週前獲批）",
+            "定期貸款: 32.5 億美元（覆蓋約一半建設成本）",
+            "Enel 合約延期: 延長十年，數量 2.25 → 約 3.75 mtpa（2027 年起追加）",
+            "2030 年前可用現金: 逾 300 億美元（原先 250 億）",
+            "BP 委內瑞拉 Western Plataforma Deltana: 約 3,000 平方公里（8 月以來第二個區塊）",
+            "Loran 氣田: 4 tcf 可採天然氣（BP 任作業者，三方各持 33.3%）",
+            "Manatee（特立尼達一側）: 首氣預計明年（Shell 開發）",
+            "Delfin LNG 陸上設施期限: 2030 年 9 月 28 日（FERC 延長三年）；滿建 13.2 mtpa",
+            "Eni Jangkrik NE Upside-1: 700 BCF 原地氣量（Ganal／West Ganal 合計或達約 1.5 TCF）"
           ],
-          "publishedAt": "2026-12-04T10:30:00Z"
+          "publishedAt": "2026-12-04T12:30:00Z"
         },
         {
-          "title": "美國對墨西哥管道天然氣出口回升至逾 6 Bcf/d，南加州流量帶動",
-          "originalTitle": "US Natural Gas Pipeline Exports to Mexico Rebound Above 6 Bcf/d",
-          "url": "https://naturalgasintel.com/news/us-natural-gas-pipeline-exports-to-mexico-rebound-above-6-bcfd/",
+          "title": "美國 LNG 進料氣本週均值約 20.9 Bcf/d，報道預期至 12 月中近 20.8 Bcf/d",
+          "originalTitle": "US LNG Feedgas Expected to Hold Near 20.8 Bcf/d Through Mid-December",
+          "url": "https://naturalgasintel.com/news/us-lng-feedgas-expected-to-hold-near-208-bcfd-through-mid-december/",
           "source": "Natural Gas Intelligence",
-          "score": 7.0,
-          "blurb": "對墨管道出口回升至逾 6 Bcf/d，南加州流量帶動",
-          "summary": "美國輸往墨西哥的管道天然氣出口於週四回升至逾 6 Bcf/d，此前本週早段曾跌破 6 Bcf/d 水平。報道將今次回升歸因於南加州方向的流量急升。來源僅以「跌破門檻」描述本週早段低位，未提供確實的前一日或上週同日數值，因此無法量化今次反彈幅度。",
+          "score": 6.0,
+          "blurb": "LNG 進料氣均值 20.9 Bcf/d，無前期比較",
+          "summary": "美國 LNG 進料氣需求本週日均約 20.9 Bcf/d，每日介乎 20.7 至 21.0 Bcf/d，數據來自 Entropic Analytics 的《US Daily Supply & Demand Report》。報道標題預期至 12 月中將維持約 20.8 Bcf/d。來源未提供上週比較、按年變化或市場預期基準，亦未給出每日變動。",
           "dataPoints": [
-            "對墨西哥管道出口: 逾 6 Bcf/d（週四，本週早段曾跌破 6 Bcf/d）",
-            "主要驅動: 南加州管道流量上升（來源未提供具體數值）"
+            "LNG 進料氣需求: 約 20.9 Bcf/d（本週日均，Entropic Analytics）",
+            "每日區間: 20.7–21.0 Bcf/d（本週每日）",
+            "12 月中預期: 約 20.8 Bcf/d（報道標題預期）"
           ],
-          "publishedAt": "2026-12-03T19:12:00Z"
+          "publishedAt": "2026-12-04T18:22:00Z"
+        },
+        {
+          "title": "布蘭特周瀉 5 美元至 90；Henry Hub 3.659 美元創十個月高",
+          "originalTitle": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+          "source": "OilPrice.com",
+          "score": 6.0,
+          "blurb": "布蘭特周瀉 5 美元至 90，Henry Hub 創十個月高。",
+          "summary": "ICE 布蘭特本週勢將瀉 5 美元/桶至 90 美元，跌幅主因美國原油及成品油庫存上升、中國需求轉弱，加上連周獲利平倉後交投淡靜，蓋過中東風險溢價。中東方面，伊朗每日聲稱有 2-3 宗油輪遇襲，但荷姆茲海峽過境量未變；伊朗武裝部隊總長 Ali Abdollahi 警告，若本國設施受襲，將打擊波斯灣能源基礎設施（包括油氣碼頭），即使海峽不封閉亦會威脅海灣出口。美國方面，Henry Hub 期氣本週升至 3.659 美元/MMBtu 的十個月高位，本月至今 LNG 進料氣平均 19.9 Bcf/d，加上氣溫預期回歸季節正常，支撐需求前景。其他供應面：委內瑞拉 11 月出口 969,000 b/d，按月減 10% 至九個月低；Phillips 66 位於新澤西的 259,000 b/d Bayway 煉廠因入港船隻洩漏而降至最低負荷，同期美國東岸煉廠利用率達 95.3% 的近四年高位。原文未提供 Henry Hub 前一交易日或上年同期價格，亦無庫存及產量變動數據。",
+          "dataPoints": [
+            "ICE 布蘭特: 90 美元/桶（本週跌 5 美元）",
+            "Henry Hub: 3.659 美元/MMBtu（十個月高位）",
+            "LNG 進料氣: 19.9 Bcf/d（本月至今平均）",
+            "委內瑞拉原油出口: 969,000 b/d（11 月，按月 -10%，九個月低）",
+            "委內瑞拉對印度出口: 320,000 b/d（11 月）",
+            "委內瑞拉對歐洲出口: 46,000 b/d（11 月）",
+            "Bayway 煉廠: 259,000 b/d（洩漏後維持最低負荷）",
+            "美國東岸煉廠利用率: 95.3%（上週，近四年高）",
+            "BP Deepwater Horizon 信託: 61 億美元（其中 51 億美元投入美國國債）",
+            "俄羅斯 11 月燃料補貼: 4,059 億盧布／49 億美元（年初至今 245 億美元）",
+            "肯亞 Lokichar 項目: 初期 20,000 b/d（目標 50,000 b/d，投資 60 億美元）",
+            "巴拿馬運河 Neopanamax 喫水: 50 呎降至 49 呎（12 月 27 日起，日通航 34 艘）"
+          ],
+          "publishedAt": "2026-12-04T16:44:00Z"
+        },
+        {
+          "title": "德國第三季可再生能源佔比創 65.4% 新高，燃氣發電按年降 6.7%",
+          "originalTitle": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
+          "source": "OilPrice.com",
+          "score": 6.0,
+          "blurb": "可再生能源佔比 65.4%，按年升 1.0 個百分點",
+          "summary": "德國聯邦統計局數據顯示，2026 年第三季可再生能源佔總發電量 65.4%，創紀錄新高，較 2025 年同期的 64.4% 升 1.0 個百分點；可再生能源發電量按年增 12.2%。風電發電量按年增 16.6%、太陽能增 19.9%，風電以 28.3% 佔比續居最大電源，太陽能佔 26.4%（去年同期 24.4%）。燃氣發電量按年減 6.7%，佔比由 11.8% 降至 10%，統計局歸因於中東危機推高基準天然氣價格；燃煤發電量則按年增 15.8%，佔比 21.3%。風電佔比高企令無風時日前電價抽升，本週德國日前電價倍升至 558 歐元/MWh（約 602 美元）。天然氣方面，來源未提供絕對發電量或 BCF 數據。",
+          "dataPoints": [
+            "可再生能源佔比: 65.4%（2025 年第三季 64.4%）",
+            "可再生能源發電量: +12.2%（按年）",
+            "風電佔比: 28.3%（發電量按年 +16.6%）",
+            "太陽能佔比: 26.4%（去年同期 24.4%；發電量按年 +19.9%）",
+            "燃氣發電量: -6.7%（按年）",
+            "燃氣發電佔比: 10%（去年同期 11.8%）",
+            "燃煤發電量: +15.8%（按年）",
+            "燃煤發電佔比: 21.3%",
+            "德國日前電價: 558 歐元/MWh（約 602 美元，本週倍升）",
+            "2030 年可再生能源目標: 80%（風電每年新增裝機 10 GW）"
+          ],
+          "publishedAt": "2026-12-04T16:30:00Z"
         }
       ]
     }
@@ -391,8 +357,8 @@
     }
   ],
   "usage": {
-    "input": 270738,
-    "output": 133319,
-    "total": 404057
+    "input": 272975,
+    "output": 129313,
+    "total": 402288
   }
 }
