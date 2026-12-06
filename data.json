@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T11:34:44+08:00",
-  "date": "2026-12-05",
+  "generatedAt": "2026-12-06T11:09:14+08:00",
+  "date": "2026-12-06",
   "language": "zh-Hant",
-  "totalFetched": 223,
-  "selected": 11,
+  "totalFetched": 151,
+  "selected": 8,
   "groups": [
     {
       "id": "fashion",
@@ -13,101 +13,96 @@
       "note": null,
       "items": [
         {
-          "title": "Dior 2027 早秋都柏林展 參照 Sybil Connolly 鉤織與蕾絲",
-          "originalTitle": "How Jonathan Anderson’s Dior Paid Tribute to an Oft-Forgotten, Pioneering Irish Couturier",
-          "url": "https://www.vogue.com/article/jonathan-anderson-dior-dublin-show-sybil-connolly",
-          "source": "Vogue",
-          "score": 8.0,
-          "blurb": "Anderson 把愛爾蘭鉤織、蕾絲與亞麻工藝放入 Dior 早秋系列。",
-          "summary": "Dior 在都柏林三一學院圖書館 Long Room 發表 2027 早秋系列，Jonathan Anderson 以 Sybil Connolly 的愛爾蘭鉤織、Carrickmacross 蕾絲與亞麻褶襇為參照。Look 60 的象牙色鉤織花朵外套、Look 57 的苔綠色橫向褶襇連身裙、Look 42 的黑色透視蕾絲大衣，分別呼應 Connolly 的鉤織晚裝、Irish Moss 與 1966 年 Illusion 大衣。Anderson 與 Limerick 的 Hunt Museum 合作，該館保管 Connolly 檔案，展前活動亦展出檔案服裝。他另找來愛爾蘭蕾絲工匠及在 County Derry Upperlands 磨坊傳授亞麻 beetling 工藝的 Willie Smyth，把相關工藝放入系列。系列屬 2027 早秋，報道日期為 2026 年 12 月 4 日；Dior 向圖書館捐款支持修復，未公佈金額。",
-          "dataPoints": [],
-          "publishedAt": "2026-12-04T19:20:46Z"
-        },
-        {
-          "title": "紐約拍賣預覽：Cottier 雙時區 Patek 與 DiMaggio Cartier 上拍",
-          "originalTitle": "I Tried on Over $8 Million’s Worth of Watches This Week. These Are the Best Ones I Saw",
-          "url": "https://www.gq.com/story/best-watches-new-york-auctions-december-2026",
-          "source": "GQ",
-          "score": 8.0,
-          "blurb": "紐約拍賣預覽列出多枚型號、來源與估價，供錶迷參考。",
-          "summary": "GQ 於 2026 年 12 月 4 日刊出紐約拍賣預覽，整理 Christie’s、Phillips 及 Sotheby’s 在該週末上拍的錶款，屬預展報道而非成交紀錄。焦點包括 Louis Cottier 設計的 Patek Philippe 雙時區，Christie’s 稱此前從未公開記錄，高估價 160 萬美元；Sotheby’s 的 Joe DiMaggio 黃金 Cartier 高估價 8 萬美元。Phillips 的 Patek Philippe ref. 2499 估價逾 300 萬美元，是該行今年最高估價；F.P. Journe Chronomètre à Résonance「Pre-Souscription」玫瑰金版高估價 120 萬美元。Christie’s 另有 2008 年推出的 Patek Philippe ref. 5207 三問、萬年曆及陀飛輪，高估價 140 萬美元，以及 Audemars Piguet 確認僅製 20 枚的 ref. 5504 三重日曆，高估價 16 萬美元。",
-          "dataPoints": [
-            "Patek Philippe ref. 2499 估價: 逾 300 萬美元（Phillips 今年最高估價）",
-            "Patek Philippe Louis Cottier 雙時區 高估價: 160 萬美元（同型號共 7 枚）",
-            "Patek Philippe ref. 5207 高估價: 140 萬美元（2008 年推出）",
-            "F.P. Journe Chronomètre à Résonance Pre-Souscription 高估價: 120 萬美元（另有 20 枚 souscription）",
-            "Audemars Piguet ref. 5504 高估價: 16 萬美元（產量 20 枚）",
-            "Cartier Model A「King Farouk I」鐘 估價: 逾 50 萬美元（曾屬埃及國王 Farouk I）",
-            "Sotheby’s Joe DiMaggio Cartier 高估價: 8 萬美元（1940 年代）",
-            "Vic Elford Rolex Daytona ref. 6239 高估價: 20 萬美元（首枚 Daytona 24 小時賽冠軍錶）",
-            "Jaeger-LeCoultre Serpent 高估價: 8 萬美元（1970 年 Tiffany 委託）",
-            "Cartier London Tank 高估價: 4 萬美元（1989 年製）",
-            "Patek Philippe ref. 3463 高估價: 10 萬美元",
-            "James Caan Rolex Daytona ref. 6265 高估價: 8 萬美元"
-          ],
-          "publishedAt": "2026-12-04T17:00:22Z"
-        },
-        {
-          "title": "Holthinrichs 與 Sartory-Billard 合作推出 New Deco 限量腕錶，定價 8,900 美元",
-          "originalTitle": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
-          "url": "https://monochrome-watches.com/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price/",
-          "source": "Monochrome Watches",
-          "score": 8.0,
-          "blurb": "兩品牌聯手推出兩款錶盤，各限量 40 枚，只經美國零售商發售。",
-          "summary": "荷蘭 Holthinrichs 與法國 Sartory-Billard 合作，並聯同美國零售商 Exquisite Timepieces 推出 New Deco 限量腕錶，分 Grand Cru 與 Paauw 兩個版本。錶殼沿用 Holthinrichs 的 Signature Ornament 造型，以 CNC 切削五級鈦金屬製成（品牌強調沒有用 3D 打印），直徑 38.5 毫米、厚 9.8 毫米、錶耳距 46 毫米，防水 50 米，線條取自新藝術風格。錶盤以重複的扇形圖案構成裝飾藝術幾何；Grand Cru 為酒紅色配玫瑰金色指針，Paauw 名稱取自孔雀的荷蘭語舊拼法，用深藍綠色錶盤配銀色細節。機芯為自動上鏈 Sellita SW300，動力儲備 42 小時，配 Sartory-Billard 凹槽紋定製自動陀，可透過藍寶石底蓋看到。每款限量 40 枚，只經 Exquisite Timepieces 發售，定價 8,900 美元，隨錶附兩條皮帶（深棕色公雞腳皮革與灰色山羊皮）及 Sartory-Billard 開發的鈦金屬錶扣。",
-          "dataPoints": [
-            "價格: 8,900 美元（每枚，Grand Cru 與 Paauw 同價）",
-            "限量: 每款 40 枚（兩個版本合共 80 枚）",
-            "錶徑: 38.5 毫米",
-            "厚度: 9.8 毫米",
-            "錶耳距: 46 毫米",
-            "防水: 50 米",
-            "動力儲備: 42 小時（Sellita SW300 自動機芯）"
-          ],
-          "publishedAt": "2026-12-04T15:01:30Z"
-        },
-        {
-          "title": "Rado 發表 Captain Cook Discover 系列：40.7 毫米高科技陶瓷自動腕錶，五款選擇",
-          "originalTitle": "First Look – The New Captain Cook Discover Collection, a Sleek Take on Rado’s Icon",
-          "url": "https://monochrome-watches.com/rado-captain-cook-discover-collection-high-tech-ceramic-automatic-review-price/",
-          "source": "Monochrome Watches",
-          "score": 8.0,
-          "blurb": "取消旋轉錶圈、簡化面盤，定位日常佩戴。",
-          "summary": "Rado 推出 Captain Cook Discover 系列，五個型號的錶殼、錶圈、錶冠、鏈帶以至摺扣蓋均採用高科技陶瓷，定價為 EUR 4,100、USD 4,250 或 CHF 3,550；文章表示，該系列現已於品牌及零售商發售，並屬常設系列。與近年 Captain Cook 型號最明顯的分別，是取消旋轉錶圈，改用橫跨錶殼邊緣的斜面光滑陶瓷錶圈，錶殼直徑 40.7 毫米、厚 12.3 毫米、錶耳距 47.1 毫米，防水 150 米。機芯為 Rado Calibre R763（即 Swatch Group 的 Powermatic 80），以 ETA 2824 平臺為基礎，振頻 3Hz、動力儲存 80 小時，配 Nivachron 抗磁遊絲，鈦金屬底蓋配藍寶石水晶。面盤方面，黑陶瓷及白陶瓷兩款用激光雕刻波浪紋黑麪，其餘三款黑陶瓷配綠、藍、紅漸變面盤，6 時位置設日期。品牌將此係列定位為日常佩戴的 sporty-chic 款式，以較收斂的設計區別於同系列的高調型號。",
-          "dataPoints": [
-            "錶殼直徑: 40.7 毫米",
-            "厚度: 12.3 毫米",
-            "錶耳距: 47.1 毫米",
-            "防水: 150 米",
-            "動力儲存: 80 小時（振頻 3Hz）",
-            "定價: EUR 4,100／USD 4,250／CHF 3,550",
-            "型號數目: 5 款",
-            "供應情況: 文章發表時（2026 年 12 月 4 日）已於品牌及零售商發售"
-          ],
-          "publishedAt": "2026-12-04T08:00:52Z"
-        },
-        {
-          "title": "Vostra ALT-8080 數碼錶推出：US$119 半透明生物樹脂錶殼",
-          "originalTitle": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
-          "url": "https://www.fratellowatches.com/introducing-the-vostra-alt-8080/",
+          "title": "Furlan Marri Community Design Lab 腕錶：38mm 不鏽鋼、社羣投票設計",
+          "originalTitle": "The Furlan Marri Community Design Lab Watch: How Can 15,000 People Be Wrong?",
+          "url": "https://www.fratellowatches.com/furlan-marri-community-design-lab/",
           "source": "Fratello Watches",
           "score": 8.0,
-          "blurb": "半透明生物樹脂錶殼配 FSTN 顯示，針對日常佩戴者。",
-          "summary": "Vostra 推出 ALT-8080 數碼錶，以半透明生物基樹脂錶殼為特點，定價 US$119，於 2026 年 12 月 4 日發售。錶殼由蓖麻油衍生的生物基樹脂製成，提供 Mist、Smoke、Purple 三種半透明色。42mm 錶殼配 41mm 錶圈、49.5mm 上下錶耳距、13mm 厚，重 59.8 克，防水 100 米。內置 RZE 開發的 RZE-8080 模組，Vostra 版本改用 FSTN 顯示，功能包括時間、日期、兩地時間、多組鬧鐘、計時碼錶及倒數計時。RZE 稱模組提供終身保養，並計劃向 ALT-8080 用家提供未來模組更新。",
+          "blurb": "錶殼、錶盤與機芯選項由社羣三輪投票決定，公眾可預訂。",
+          "summary": "Furlan Marri 推出 Community Design Lab 腕錶，設計經三輪社羣投票決定，採用天藍色中央錶盤配海軍藍外圈。錶殼為 38mm 316L 不鏽鋼七件式結構，厚 10.5mm、錶耳距 46mm，防水 100 米。內置 La Joux-Perret G101 自動機芯，動力儲備 68 小時。預訂於 2026 年 12 月 1 日開放、12 月 11 日 15:00 CET 結束，公眾價為 1,702 美元／1,450 瑞士法郎（未稅），投票參與者價為 1,400 美元／1,160 瑞士法郎（未稅）。品牌表示不設產量上限，只限定預訂時間。",
           "dataPoints": [
-            "定價: US$119",
-            "發售日期: 2026 年 12 月 4 日",
-            "錶殼直徑: 42mm",
-            "錶圈直徑: 41mm",
-            "上下錶耳距: 49.5mm",
-            "厚度: 13mm",
-            "重量: 59.8 克",
-            "防水: 100 米",
-            "錶耳寬度: 20mm",
-            "電池: CR2032",
-            "電池壽命: 超過 3 年（品牌稱）"
+            "直徑: 38mm",
+            "錶耳距: 46mm",
+            "厚度: 10.5mm",
+            "防水: 100米",
+            "錶殼部件: 7件（316L不鏽鋼）",
+            "動力儲備: 68小時（La Joux-Perret G101）",
+            "預訂價: 1,702美元／1,450瑞士法郎（未稅）",
+            "投票參與者價: 1,400美元／1,160瑞士法郎（未稅）",
+            "預訂期: 2026年12月1日至12月11日15:00 CET"
           ],
-          "publishedAt": "2026-12-04T15:00:42Z"
+          "publishedAt": "2026-12-05T10:00:20Z"
+        },
+        {
+          "title": "Nike Air Max 90 新增 Safari 紋理配色，145 美元於零售商上架",
+          "originalTitle": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
+          "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632/",
+          "source": "WWD",
+          "score": 7.0,
+          "blurb": "Safari 紋理與夜光外底移至 Air Max 90，Nike 官網仍未上架。",
+          "summary": "Nike Air Max 90 推出 Phantom/Barley Volt/White 配色，鞋身網布與合成物料呈白、米白與灰色，並在拼片上加入 safari 紋理，橡膠外底帶夜光效果。同主題的 Air Foamposite One 同步推出，但 Air Max 90 未見 Foamposite 上的仿木乃伊帆布與裂紋皮革處理。Swoosh、鞋舌與後跟標誌用上淺 Barley Volt 色，該部分不帶夜光。鞋款定價 145 美元，款式編號 IX5026-030，Nike 官方網店尚未上架，Foot Locker 等零售商已有售。報道指發售時機及產品描述均未提及萬聖節，可能反映原定 10 月推出但延後，惟此說法未經品牌確認。",
+          "dataPoints": [
+            "售價: 145 美元（Foot Locker 等零售商有售）",
+            "款式編號: IX5026-030",
+            "上架時間: 2026 年 12 月 5 日報道時已於零售商發售（Nike 官方網店未上架）"
+          ],
+          "publishedAt": "2026-12-05T18:51:08Z"
+        },
+        {
+          "title": "Air Jordan 7 Retro「Bordeaux」據報 2027 年假期復刻，預期售價 215 美元",
+          "originalTitle": "Michael Jordan’s Original Air Jordan 7 Is Coming Back for the First Time in More Than a Decade",
+          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-7-retro-bordeaux-2027-release-date-1239482599/",
+          "source": "WWD",
+          "score": 7.0,
+          "blurb": "原版配色相隔 12 年再推出，指向錯過歷次復刻的買家。",
+          "summary": "據球鞋帳號 @zsneakerheadz 與 Sneaker Files 報道，Air Jordan 7 Retro「Bordeaux」將於 2027 年假期檔期復刻，預期零售價 215 美元，並經 Nike SNKRS 應用程式及指定 Jordan Brand 零售商發售。官方配色組合為 Black/Bordeaux/Light Graphite/Midnight Fog，酒紅色調散落於抽象圖案鞋舌與外底，其餘位置夾雜藍、綠、黃等色。此配色原於 1992 年推出，Jordan 在該年 NBA 全明星賽穿上，亦出現在 Michael Jackson 1992 年〈Jam〉音樂錄影帶；2011 年首次復刻，2015 年再版，2018 年另推限量低筒版本。今次消息未經品牌確認，貨號與實物圖均未公佈；2015 年版貨號為 304775-034。",
+          "dataPoints": [
+            "預期零售價: 215 美元（據報，未經品牌確認）",
+            "發售時間: 2027 年假期檔期（據報）",
+            "原版首發: 1992 年",
+            "首次復刻: 2011 年",
+            "第二次復刻: 2015 年",
+            "低筒版本: 2018 年（限量）",
+            "2015 年版貨號: 304775-034（今次貨號未確認）"
+          ],
+          "publishedAt": "2026-12-05T16:40:01Z"
+        },
+        {
+          "title": "Dior 2027 早秋系列都柏林發表，聚焦 Donegal 粗花呢與愛爾蘭蕾絲",
+          "originalTitle": "Art, Craft and Intellect: Jonathan Anderson Spotlights Irish Culture, Tradition in Dior Pre-Fall 2027 Show",
+          "url": "https://wwd.com/fashion-news/fashion-features/jonathan-anderson-irish-culture-dior-pre-fall-2027-dublin-1239482493/",
+          "source": "WWD",
+          "score": 7.0,
+          "blurb": "Anderson 為 Dior 早秋新作用上愛爾蘭粗花呢與手工蕾絲。",
+          "summary": "Dior 在都柏林三一學院老圖書館發表 2027 早秋系列，Jonathan Anderson 稱之為「愛爾蘭工藝的慶祝」。系列用上 Magee 的 Donegal 粗花呢、William Clark & Sons 的 beetled 亞麻，以及 Guild of Irish Lacemakers 19 名成員花逾 800 小時、以 420 個圖案拼成的鉤織蕾絲。這些物料見於 Bar 外套、奶白色長裙與乾濕褸；Anderson 亦把 Maureen Gallace 畫作的形狀與顏色用於木片鑲嵌配皮革的 Lady Dior 手袋。Magee 的 Patrick Temple 稱 Donegal 粗花呢源自紗線中的彩色雜質，Anderson 則指這種布料越來越稀有；報道未提供售價或正式發售日期。",
+          "dataPoints": [
+            "鉤織蕾絲圖案: 420 個（19 名 Guild of Irish Lacemakers 成員製作）",
+            "鉤織蕾絲製作時數: 逾 800 小時（19 名成員合計）"
+          ],
+          "publishedAt": "2026-12-05T11:36:36Z"
+        },
+        {
+          "title": "《Not For Sale》：Paul Altieri 的 134 枚復古 Rolex 集結成 368 頁專書，定價 300 美元",
+          "originalTitle": "Not For Sale: Inside Paul Altieri’s 134-Watch Vintage Rolex Collection",
+          "url": "https://www.fratellowatches.com/not-for-sale-inside-paul-altieris-134-watch-vintage-rolex-collection/",
+          "source": "Fratello Watches",
+          "score": 7.0,
+          "blurb": "Altieri 把 134 枚私人珍藏結集成書，公開購入價與來源。",
+          "summary": "《Not For Sale》是 Bob's Watches 行政總裁 Paul Altieri 的 368 頁硬皮書，收錄 134 枚他留在手上的復古 Rolex，2026 年 11 月 16 日經 Bob's Watches 獨家發售，定價 300 美元。書由 Gilt Press 出版、意大利 Faenza Printing 印製，按型號分 12 章，由 1940 年代計時錶排到 Daytona「John Player Special」。每枚錶附編號、年份、暱稱與來源故事，部分重現原廠單據、報紙剪報與底蓋刻字。書中估價最高的是 Dato-Compax 6236「Jean-Claude Killy」，Altieri 估值約 25 萬美元；他另以 17.5 萬美元購入 Submariner 6200「King Sub」，書中估計該型號約生產 300 枚。Fratello 的書評認為攝影與章節短文紮實，但指出書中並無產量紀錄或市場分析，屬個人收藏紀錄而非資料庫。",
+          "dataPoints": [
+            "頁數: 368 頁",
+            "收錄腕錶: 134 枚（分 12 章）",
+            "售價: 300 美元（Bob's Watches 獨家發售）",
+            "出版日期: 2026 年 11 月 16 日",
+            "估值: 約 25 萬美元（Dato-Compax 6236，Altieri 估值）",
+            "購入價: 17.5 萬美元（Submariner 6200「King Sub」）",
+            "產量估計: 約 300 枚（Submariner 6200，書中數字）",
+            "存世估計: 150 至 300 枚（Sea-Dweller 1665「Double Red」，書中數字）",
+            "原購買價: 440 美元（GMT-Master 1675，1977 年基地 Exchange 單據）",
+            "原購買價: 300 美元（Sea-Dweller 1665，獲減 25 美元，先付 125 美元、餘 150 美元分期）",
+            "章節數量: Submariner 52 枚、GMT-Master 20 枚、Daytona 21 枚"
+          ],
+          "publishedAt": "2026-12-05T06:00:17Z"
         }
       ]
     },
@@ -119,47 +114,15 @@
       "note": null,
       "items": [
         {
-          "title": "Weavon：9.3 MB 的 Rust 版 Pandoc 替代品，聲稱兼容 99.93% 並可直接輸出 PDF",
-          "originalTitle": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-          "url": "https://github.com/weavon/weavon",
+          "title": "Mistral Vibe：主打大型程式碼庫的編程代理",
+          "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
           "source": "hackernews",
           "score": 7.0,
-          "blurb": "9.3 MB 單一執行檔換走 Pandoc，出 PDF 免裝 TeX。",
-          "summary": "Weavon 是一個用 Rust 寫成的文件轉換工具，定位是 Pandoc 3.13 的「drop-in」（直接替換）替代品：同一個指令、同樣的格式清單，但只有一個 9.3 MB 的執行檔，而 Pandoc 本身是 195 MB。它支援 52 種輸入格式、77 種輸出格式，並內建純 Rust 的 PDF 引擎，輸出 PDF 不再需要安裝數 GB 的 TeX Live。用法有三種：在 weavon.org/playground 用瀏覽器試、用一行 `curl -fsSL https://weavon.org/install.sh | sh` 裝 CLI，或在 agent 流程中經內建的 MCP／LSP server、Python 與 Node 綁定呼叫。專案在 GitHub 免費提供，官網未提及收費；主要限制是那個 99.93% 相容度與 15–50 倍加速全部出自作者自報、未經獨立驗證，而且目前只提供 macOS ARM64 二進位，其他平臺的可用性未明。社羣討論集中在它刻意避開 GPL 的授權與倫理問題，而非準確度。",
-          "dataPoints": [
-            "二進位大小: 9.3 MB（Pandoc 3.13 為 195 MB）",
-            "格式支援: 52 種輸入、77 種輸出（對應 Pandoc 3.13 格式清單）",
-            "相容度: 65,937 個基準測試中 65,891 個相符，即 99.93%（作者自報）",
-            "速度: 1 MB 文件上快 15.3 至 49.7 倍（Apple Silicon，作者自報）",
-            "峯值記憶體: 低 5.6 至 19.2 倍（作者自報）",
-            "平臺: 目前二進位僅 macOS ARM64",
-            "安裝: 一行 curl 安裝腳本，或直接用瀏覽器 playground",
-            "版本: v0.2.0，新增內嵌 PDF 引擎、DOCX／PPTX 無損往返、WASM 濾鏡、LSP 與 MCP server"
-          ],
-          "publishedAt": "2026-12-04T16:03:19Z"
-        },
-        {
-          "title": "Ash：Multiverse 把 π0.5 壓到 1.5B，跑得動 8GB 邊緣板",
-          "originalTitle": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "score": 6.0,
-          "blurb": "機械人模型縮至 1.5B，8GB 邊緣板都跑得動",
-          "summary": "Ash 是 Multiverse Computing 用自家 CompactifAI 壓縮技術，把 Physical Intelligence 的開源機械人模型 π0.5（3.62B 參數）縮細而成的兩個版本：通用型 Ash-Droid（1.51B）與模擬桌面專門型 Ash-Libero（1.46B），體積比原版細約六成。它讓機械人的視覺-語言-動作模型（輸入相機影像加文字指令，輸出機械臂動作）可以直接在機身上運行，毋須依賴雲端；原版在 NVIDIA Jetson Orin Nano Super（8GB）上以全精度運行會記憶體不足，Ash 兩個版本都跑得動，每步決策約需 230 毫秒。用法是取得模型權重檔案（約 3 GB），在自家硬件上用 PyTorch 或 TensorRT 執行，原文未提及託管 API。原文沒有交代授權條款或收費，只說模型在 Hugging Face 部落格公佈。主要限制是文中所有成功率與延遲數字均由廠商自行量度，並非獨立評測；而且它是機械人控制模型，沒有機械人硬件的一般開發者難以直接用得着。",
-          "dataPoints": [
-            "參數：Ash-Droid 1.51B、Ash-Libero 1.46B（原版 π0.5 為 3.62B）",
-            "權重檔案：3.02 GB／2.92 GB（原版 7.47 GB）",
-            "Jetson Orin Nano Super 8GB 延遲：230 ms／221 ms（原版全精度記憶體不足，跑不到）",
-            "Raspberry Pi 5 8GB INT8 延遲：7.1 秒（原版 16.9 秒）",
-            "RTX 5080 延遲（TensorRT）：25.7 ms／24.2 ms（原版 53.6／50.7 ms）",
-            "H200 延遲（TensorRT）：17.1 ms／15.6 ms（原版 30.2／26.1 ms）",
-            "H200 峯值記憶體：3.6 GB／3.7 GB（原版 7.3 GB）",
-            "Jetson 功耗：每步決策約 5 焦耳（整板約 21 W，廠商量度）",
-            "MolmoSpaces 成功率：Ash-Droid 30.8%（原版 π0.5 DROID 20.5%，廠商自行測試）",
-            "RoboLab 成功率：Ash-Droid 41.8%（原版 30.6%，廠商自行測試）",
-            "LIBERO-PRO 成功率：Ash-Libero 58.1%（原版 53.7%，廠商自行測試）"
-          ],
-          "publishedAt": "2026-12-04T15:30:06Z"
+          "blurb": "Mistral 推大型程式碼庫編程代理，可掛入 VS Code",
+          "summary": "Mistral Vibe 是 Mistral 推出的編程代理（coding agent，即會自行讀取檔案、改動程式碼並執行任務的 AI 工具），產品定位針對大型程式碼庫。據一位討論區留言者表示，他過去一週在 VS Code 內以 Vibe 擴充套件執行與 Claude Code 相同的任務，並指 Mistral 同時在其歐洲伺服器上提供自家模型，以及 GLM 與 DeepSeek。同一留言者亦引述產品頁的常見問題：「Le Chat is now Vibe」，即原有的 Le Chat 對話、設定與方案一併轉移過去，因此有人質疑這是否只是把既有產品重新包裝。使用方式方面，目前可確認的入口是 VS Code 擴充套件；但這批資料沒有 API、CLI 或獨立桌面程式的說明。價格與免費額度同樣未見於現有資料：一位留言者稱自己按 API 用量付費，並配合 opencode 使用，成本會高於 Claude 的月費訂閱，但並無具體數字。主要限制是：在缺乏官方定價、免費層與安裝步驟的情況下，這一週仍難以判斷它是否值得從現有工具遷移過去。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-05T15:38:36Z"
         }
       ]
     },
@@ -171,89 +134,49 @@
       "note": null,
       "items": [
         {
-          "title": "Cheniere 拍板 Sabine Pass 6.5–7.0 mtpa 新列，公司總液化產能升至 66–70 mtpa",
-          "originalTitle": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
-          "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+          "title": "Gazprom 遠東管道 98.5% 完工，對華合同氣量上看 56 bcm/y",
+          "originalTitle": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
           "source": "OilPrice.com",
-          "score": 8.0,
-          "blurb": "新列 7 mtpa 獲 FID，總產能 66–70 mtpa",
-          "summary": "Cheniere 週一就路易斯安那 Sabine Pass 擴建首階段作出最終投資決定，該階段為單一 6.5–7.0 mtpa 液化列，將終端產能推高至約 36–38 mtpa，計及仍在建設的 Corpus Christi 機組後，公司總液化能力達約 66–70 mtpa。Bechtel 已按總價交鑰匙合約獲放行，上週完成的 32.5 億美元定期貸款覆蓋約一半建設成本，其餘由 Cheniere Partners 現金流支付。監管機構不足兩週前已批出全數三列、共 20 mtpa 的 Sabine Pass 擴建，故該列之後尚有兩列已獲許可的產能排隊，另有最多 24 mtpa 的分階段 Corpus Christi 擴建仍待監管批准及融資。同日 Enel 把兩份 2014 年 Corpus Christi 供應合約延長十年，延長期數量由 2.25 mtpa 提高至約 3.75 mtpa，並簽訂 2027 年起追加量。Cheniere 現預期 2030 年前可用現金逾 300 億美元，高於原先的 250 億美元，其中逾 200 億美元尚待投放。",
+          "score": 9.0,
+          "blurb": "對華合同氣量 56 bcm/y，較 2025 年交付 38.8 bcm 高 44%",
+          "summary": "Gazprom 12 月 1 日表示，全長 828 公里的別洛戈爾斯克—哈巴羅夫斯克管道已完工 98.5%、兩端接通，預計 2027 年 1 月投產，與歐盟全面禁止俄羅斯 LNG 同月生效。該遠東線最終年輸氣能力為 12 bcm；加上 2026 年 10 月與 CNPC 協議把「西伯利亞力量」由 38 bcm/y 提高至 44 bcm/y，滿額合同對華氣量達 56 bcm/y，較 2025 年實際交付的 38.8 bcm 高 44%。歐盟 2027 年 1 月 1 日禁俄 LNG 後，將於 9 月 30 日淘汰長期管道合同進口（部分國家延至 11 月 1 日），土耳其與塞爾維亞成為俄羅斯在歐洲僅餘的主要管道出口。中國 2025 年 LNG 進口同比減 15%，2026 年預計再減 6%；同期俄羅斯對華交付量今年料接近 1,000 萬噸，其中北極航道運輸預計增 43%、約佔三分之一。",
           "dataPoints": [
-            "Sabine Pass 擴建首階段: 6.5–7.0 mtpa（單列，週一 FID）",
-            "Sabine Pass 終端產能: 約 36–38 mtpa（計入新列）",
-            "Cheniere 總液化產能: 約 66–70 mtpa（含在建 Corpus Christi）",
-            "已獲監管批准擴建: 20 mtpa（三列，不足兩週前獲批）",
-            "定期貸款: 32.5 億美元（覆蓋約一半建設成本）",
-            "Enel 合約延期: 延長十年，數量 2.25 → 約 3.75 mtpa（2027 年起追加）",
-            "2030 年前可用現金: 逾 300 億美元（原先 250 億）",
-            "BP 委內瑞拉 Western Plataforma Deltana: 約 3,000 平方公里（8 月以來第二個區塊）",
-            "Loran 氣田: 4 tcf 可採天然氣（BP 任作業者，三方各持 33.3%）",
-            "Manatee（特立尼達一側）: 首氣預計明年（Shell 開發）",
-            "Delfin LNG 陸上設施期限: 2030 年 9 月 28 日（FERC 延長三年）；滿建 13.2 mtpa",
-            "Eni Jangkrik NE Upside-1: 700 BCF 原地氣量（Ganal／West Ganal 合計或達約 1.5 TCF）"
+            "別洛戈爾斯克—哈巴羅夫斯克管道：828 公里，完工 98.5%（12 月 1 日公佈，兩端已接通）",
+            "遠東線設計輸氣能力：12 bcm/y",
+            "西伯利亞力量輸氣能力：38 → 44 bcm/y（2026 年 10 月 Gazprom 與 CNPC 協議）",
+            "對華滿額合同氣量：56 bcm/y（較 2025 年實際交付 38.8 bcm 高 44%）",
+            "歐盟俄 LNG 禁令：2027 年 1 月 1 日生效；長期管道合同 2027 年 9 月 30 日淘汰（可延至 11 月 1 日）",
+            "薩哈林線輸氣能力：現有 6 bcm/y，加裝壓縮機後潛在 36.5 bcm/y",
+            "Yuzhno-Kirinskoye：儲量 815 bcm，目標產量 21 bcm/y",
+            "Kirinskoye：儲量 163 bcm，目前供氣約 5 bcm/y",
+            "Chayandinskoye／Kovyktinskoye 設計產量：25／27 bcm/y",
+            "中國 LNG 進口：2025 年 -15%（同比），2026 年預計 -6%",
+            "俄羅斯對華交付：今年料近 1,000 萬噸；北極航道運輸 +43%，約佔三分之一",
+            "西伯利亞力量-2（Power of Baikal）：擬議 50 bcm/y，未簽約"
           ],
-          "publishedAt": "2026-12-04T12:30:00Z"
+          "publishedAt": "2026-12-06T00:00:00Z"
         },
         {
-          "title": "美國 LNG 進料氣本週均值約 20.9 Bcf/d，報道預期至 12 月中近 20.8 Bcf/d",
-          "originalTitle": "US LNG Feedgas Expected to Hold Near 20.8 Bcf/d Through Mid-December",
-          "url": "https://naturalgasintel.com/news/us-lng-feedgas-expected-to-hold-near-208-bcfd-through-mid-december/",
-          "source": "Natural Gas Intelligence",
-          "score": 6.0,
-          "blurb": "LNG 進料氣均值 20.9 Bcf/d，無前期比較",
-          "summary": "美國 LNG 進料氣需求本週日均約 20.9 Bcf/d，每日介乎 20.7 至 21.0 Bcf/d，數據來自 Entropic Analytics 的《US Daily Supply & Demand Report》。報道標題預期至 12 月中將維持約 20.8 Bcf/d。來源未提供上週比較、按年變化或市場預期基準，亦未給出每日變動。",
-          "dataPoints": [
-            "LNG 進料氣需求: 約 20.9 Bcf/d（本週日均，Entropic Analytics）",
-            "每日區間: 20.7–21.0 Bcf/d（本週每日）",
-            "12 月中預期: 約 20.8 Bcf/d（報道標題預期）"
-          ],
-          "publishedAt": "2026-12-04T18:22:00Z"
-        },
-        {
-          "title": "布蘭特周瀉 5 美元至 90；Henry Hub 3.659 美元創十個月高",
-          "originalTitle": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+          "title": "伊朗冬季天然氣缺口料達每日 4.3 億立方米，往年約 3 億",
+          "originalTitle": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+          "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
           "source": "OilPrice.com",
-          "score": 6.0,
-          "blurb": "布蘭特周瀉 5 美元至 90，Henry Hub 創十個月高。",
-          "summary": "ICE 布蘭特本週勢將瀉 5 美元/桶至 90 美元，跌幅主因美國原油及成品油庫存上升、中國需求轉弱，加上連周獲利平倉後交投淡靜，蓋過中東風險溢價。中東方面，伊朗每日聲稱有 2-3 宗油輪遇襲，但荷姆茲海峽過境量未變；伊朗武裝部隊總長 Ali Abdollahi 警告，若本國設施受襲，將打擊波斯灣能源基礎設施（包括油氣碼頭），即使海峽不封閉亦會威脅海灣出口。美國方面，Henry Hub 期氣本週升至 3.659 美元/MMBtu 的十個月高位，本月至今 LNG 進料氣平均 19.9 Bcf/d，加上氣溫預期回歸季節正常，支撐需求前景。其他供應面：委內瑞拉 11 月出口 969,000 b/d，按月減 10% 至九個月低；Phillips 66 位於新澤西的 259,000 b/d Bayway 煉廠因入港船隻洩漏而降至最低負荷，同期美國東岸煉廠利用率達 95.3% 的近四年高位。原文未提供 Henry Hub 前一交易日或上年同期價格，亦無庫存及產量變動數據。",
+          "score": 9.0,
+          "blurb": "冬季天然氣缺口最高達每日 4.3 億立方米，往年約 3 億",
+          "summary": "伊朗政府發言人 Mohajerani 於 11 月表示，今個冬季天然氣缺口最高可達每日 4.3 億立方米，高於往年約 3 億立方米。伊朗國家天然氣公司（NIGC）董事總經理 Tavakoli 指，戰事中四座處理廠受損，處理能力減少每日 2.3 億立方米，其中僅約 1.06 億立方米已恢復。能源部長 Aliabadi 於 8 月稱，戰事開始以來電廠累計損失 4,200 MW 發電能力。NIGC 警告 31 個省份中有 11 個冬季可能出現供應中斷，德黑蘭配電公司已在首都實施每日兩小時停電，智能電錶高用量客戶若在收到警告後 15 分鐘內未減用電，可被遙距斷電。伊朗約 86% 電力來自天然氣；代理石油部長 Bovard 預計 12 月初新增每日 3,200 萬至 3,400 萬立方米產能，政府同時以把家庭用氣削減每日 1 億立方米為目標。",
           "dataPoints": [
-            "ICE 布蘭特: 90 美元/桶（本週跌 5 美元）",
-            "Henry Hub: 3.659 美元/MMBtu（十個月高位）",
-            "LNG 進料氣: 19.9 Bcf/d（本月至今平均）",
-            "委內瑞拉原油出口: 969,000 b/d（11 月，按月 -10%，九個月低）",
-            "委內瑞拉對印度出口: 320,000 b/d（11 月）",
-            "委內瑞拉對歐洲出口: 46,000 b/d（11 月）",
-            "Bayway 煉廠: 259,000 b/d（洩漏後維持最低負荷）",
-            "美國東岸煉廠利用率: 95.3%（上週，近四年高）",
-            "BP Deepwater Horizon 信託: 61 億美元（其中 51 億美元投入美國國債）",
-            "俄羅斯 11 月燃料補貼: 4,059 億盧布／49 億美元（年初至今 245 億美元）",
-            "肯亞 Lokichar 項目: 初期 20,000 b/d（目標 50,000 b/d，投資 60 億美元）",
-            "巴拿馬運河 Neopanamax 喫水: 50 呎降至 49 呎（12 月 27 日起，日通航 34 艘）"
+            "冬季天然氣缺口預測: 最高每日 4.3 億立方米（往年約每日 3 億立方米）",
+            "處理能力損失: 每日 2.3 億立方米（已恢復約每日 1.06 億立方米）",
+            "電廠發電能力損失: 4,200 MW（自戰事開始）",
+            "受影響省份: 31 省中 11 省（冬季或現供應中斷）",
+            "電力結構: 天然氣約 86%（燃油約 7%、水電 5%、核電 2%）",
+            "德黑蘭停電: 每日兩小時（配電公司實施）",
+            "通脹: 按年逾 85%（裏亞爾約 300 萬兌 1 美元）",
+            "新增產能計劃: 每日 3,200 萬至 3,400 萬立方米（12 月初）",
+            "家庭用氣削減目標: 每日 1 億立方米"
           ],
-          "publishedAt": "2026-12-04T16:44:00Z"
-        },
-        {
-          "title": "德國第三季可再生能源佔比創 65.4% 新高，燃氣發電按年降 6.7%",
-          "originalTitle": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
-          "source": "OilPrice.com",
-          "score": 6.0,
-          "blurb": "可再生能源佔比 65.4%，按年升 1.0 個百分點",
-          "summary": "德國聯邦統計局數據顯示，2026 年第三季可再生能源佔總發電量 65.4%，創紀錄新高，較 2025 年同期的 64.4% 升 1.0 個百分點；可再生能源發電量按年增 12.2%。風電發電量按年增 16.6%、太陽能增 19.9%，風電以 28.3% 佔比續居最大電源，太陽能佔 26.4%（去年同期 24.4%）。燃氣發電量按年減 6.7%，佔比由 11.8% 降至 10%，統計局歸因於中東危機推高基準天然氣價格；燃煤發電量則按年增 15.8%，佔比 21.3%。風電佔比高企令無風時日前電價抽升，本週德國日前電價倍升至 558 歐元/MWh（約 602 美元）。天然氣方面，來源未提供絕對發電量或 BCF 數據。",
-          "dataPoints": [
-            "可再生能源佔比: 65.4%（2025 年第三季 64.4%）",
-            "可再生能源發電量: +12.2%（按年）",
-            "風電佔比: 28.3%（發電量按年 +16.6%）",
-            "太陽能佔比: 26.4%（去年同期 24.4%；發電量按年 +19.9%）",
-            "燃氣發電量: -6.7%（按年）",
-            "燃氣發電佔比: 10%（去年同期 11.8%）",
-            "燃煤發電量: +15.8%（按年）",
-            "燃煤發電佔比: 21.3%",
-            "德國日前電價: 558 歐元/MWh（約 602 美元，本週倍升）",
-            "2030 年可再生能源目標: 80%（風電每年新增裝機 10 GW）"
-          ],
-          "publishedAt": "2026-12-04T16:30:00Z"
+          "publishedAt": "2026-12-05T20:00:00Z"
         }
       ]
     }
@@ -357,8 +280,8 @@
     }
   ],
   "usage": {
-    "input": 272975,
-    "output": 129313,
-    "total": 402288
+    "input": 183930,
+    "output": 98364,
+    "total": 282294
   }
 }
