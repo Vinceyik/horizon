@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T11:09:14+08:00",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T11:12:52+08:00",
+  "date": "2026-12-07",
   "language": "zh-Hant",
-  "totalFetched": 151,
+  "totalFetched": 127,
   "selected": 8,
   "groups": [
     {
@@ -13,96 +13,95 @@
       "note": null,
       "items": [
         {
-          "title": "Furlan Marri Community Design Lab 腕錶：38mm 不鏽鋼、社羣投票設計",
-          "originalTitle": "The Furlan Marri Community Design Lab Watch: How Can 15,000 People Be Wrong?",
-          "url": "https://www.fratellowatches.com/furlan-marri-community-design-lab/",
-          "source": "Fratello Watches",
-          "score": 8.0,
-          "blurb": "錶殼、錶盤與機芯選項由社羣三輪投票決定，公眾可預訂。",
-          "summary": "Furlan Marri 推出 Community Design Lab 腕錶，設計經三輪社羣投票決定，採用天藍色中央錶盤配海軍藍外圈。錶殼為 38mm 316L 不鏽鋼七件式結構，厚 10.5mm、錶耳距 46mm，防水 100 米。內置 La Joux-Perret G101 自動機芯，動力儲備 68 小時。預訂於 2026 年 12 月 1 日開放、12 月 11 日 15:00 CET 結束，公眾價為 1,702 美元／1,450 瑞士法郎（未稅），投票參與者價為 1,400 美元／1,160 瑞士法郎（未稅）。品牌表示不設產量上限，只限定預訂時間。",
-          "dataPoints": [
-            "直徑: 38mm",
-            "錶耳距: 46mm",
-            "厚度: 10.5mm",
-            "防水: 100米",
-            "錶殼部件: 7件（316L不鏽鋼）",
-            "動力儲備: 68小時（La Joux-Perret G101）",
-            "預訂價: 1,702美元／1,450瑞士法郎（未稅）",
-            "投票參與者價: 1,400美元／1,160瑞士法郎（未稅）",
-            "預訂期: 2026年12月1日至12月11日15:00 CET"
-          ],
-          "publishedAt": "2026-12-05T10:00:20Z"
-        },
-        {
-          "title": "Nike Air Max 90 新增 Safari 紋理配色，145 美元於零售商上架",
-          "originalTitle": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
-          "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632/",
+          "title": "Nike 公佈兩款《鐵拳》Air Max 1 聯乘鞋款",
+          "originalTitle": "Nike’s Original Air Max Sneaker Is Getting New Limited-Edition ‘Tekken’ Collaborations",
+          "url": "https://wwd.com/footwear-news/sneaker-news/tekken-nike-air-max-1-low-poly-king-pe-release-date-iw1290-001-iw1296-900-1239482883/",
           "source": "WWD",
           "score": 7.0,
-          "blurb": "Safari 紋理與夜光外底移至 Air Max 90，Nike 官網仍未上架。",
-          "summary": "Nike Air Max 90 推出 Phantom/Barley Volt/White 配色，鞋身網布與合成物料呈白、米白與灰色，並在拼片上加入 safari 紋理，橡膠外底帶夜光效果。同主題的 Air Foamposite One 同步推出，但 Air Max 90 未見 Foamposite 上的仿木乃伊帆布與裂紋皮革處理。Swoosh、鞋舌與後跟標誌用上淺 Barley Volt 色，該部分不帶夜光。鞋款定價 145 美元，款式編號 IX5026-030，Nike 官方網店尚未上架，Foot Locker 等零售商已有售。報道指發售時機及產品描述均未提及萬聖節，可能反映原定 10 月推出但延後，惟此說法未經品牌確認。",
+          "blurb": "鐵拳迷獲兩款 Air Max 1，分別於 12 月 10 日及 18 日經 Atmos 與 SNKRS 發售。",
+          "summary": "Nike 公佈與《鐵拳》合作的兩款 Air Max 1，零售價預計每款 160 美元。較廣泛發售的 Air Max 1 Low Poly（IW1290-001）採用 Neutral Gray/French Blue/Chile Red，鞋身以鋸齒狀多邊形標誌及面板呼應 1997 年《鐵拳 3》的畫面。Air Max 1 King PE（IW1296-900）為 Game Blue/Speed Yellow，沿用標準 Air Max 1 結構，參考角色在《鐵拳 8》的造型；來源未公佈發行量。Low Poly 於 12 月 18 日在美國、歐洲及日本經 SNKRS 預售；韓國、澳洲、墨西哥、中國、印尼、馬來西亞、菲律賓、新加坡、臺灣及泰國則作標準 SNKRS 發售。King PE 於 12 月 10 日隨系列在 Atmos 獨家發售。",
           "dataPoints": [
-            "售價: 145 美元（Foot Locker 等零售商有售）",
-            "款式編號: IX5026-030",
-            "上架時間: 2026 年 12 月 5 日報道時已於零售商發售（Nike 官方網店未上架）"
+            "售價: 160 美元（每款；來源稱預計）",
+            "發售日期: 12 月 18 日（Air Max 1 Low Poly；美國、歐洲、日本 SNKRS 預售）",
+            "發售日期: 12 月 10 日（Air Max 1 King PE；Atmos 獨家）",
+            "款式代碼: IW1290-001（Low Poly）、IW1296-900（King PE）",
+            "版本數量: 2 款（Low Poly、King PE）"
           ],
-          "publishedAt": "2026-12-05T18:51:08Z"
+          "publishedAt": "2026-12-06T18:17:11Z"
         },
         {
-          "title": "Air Jordan 7 Retro「Bordeaux」據報 2027 年假期復刻，預期售價 215 美元",
-          "originalTitle": "Michael Jordan’s Original Air Jordan 7 Is Coming Back for the First Time in More Than a Decade",
-          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-7-retro-bordeaux-2027-release-date-1239482599/",
+          "title": "Joe Freshgoods 與 New Balance 推出三款 990v3「Uniform Clothes」系列，12 月發售",
+          "originalTitle": "New Balance’s Newest Collaboration With Joe Freshgoods Is Already Building up Buzz Ahead of Its Release",
+          "url": "https://wwd.com/footwear-news/sneaker-news/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date-1239482824/",
           "source": "WWD",
           "score": 7.0,
-          "blurb": "原版配色相隔 12 年再推出，指向錯過歷次復刻的買家。",
-          "summary": "據球鞋帳號 @zsneakerheadz 與 Sneaker Files 報道，Air Jordan 7 Retro「Bordeaux」將於 2027 年假期檔期復刻，預期零售價 215 美元，並經 Nike SNKRS 應用程式及指定 Jordan Brand 零售商發售。官方配色組合為 Black/Bordeaux/Light Graphite/Midnight Fog，酒紅色調散落於抽象圖案鞋舌與外底，其餘位置夾雜藍、綠、黃等色。此配色原於 1992 年推出，Jordan 在該年 NBA 全明星賽穿上，亦出現在 Michael Jackson 1992 年〈Jam〉音樂錄影帶；2011 年首次復刻，2015 年再版，2018 年另推限量低筒版本。今次消息未經品牌確認，貨號與實物圖均未公佈；2015 年版貨號為 304775-034。",
+          "blurb": "三款配色取材芝加哥校服，12 月發售，售價未公佈。",
+          "summary": "Joe Freshgoods 在社交媒體公佈與 New Balance 的最新合作「Uniform Clothes」，以 New Balance Made in USA 990v3 為基礎，共三款配色。三款分別為棕色配淺藍的「Chocolate Milk」、全丹寧鞋面的「Half a Day」，以及棕褐色的「Super Donut」。設計師稱靈感來自芝加哥公立學校制服與校園午餐主題，並指「Half a Day」的丹寧鞋面會隨穿着時間自然磨損。系列被定位為 2021 年「Outside Clothes」990v3 的延續，預計 12 月發售，但確實日期與售價均未公佈。Joe Freshgoods 與 New Balance 的合作始於 2020 年 NBA 全明星週末的「No Emotions Are Emotions」992 及 Omn1s。",
           "dataPoints": [
-            "預期零售價: 215 美元（據報，未經品牌確認）",
-            "發售時間: 2027 年假期檔期（據報）",
-            "原版首發: 1992 年",
-            "首次復刻: 2011 年",
-            "第二次復刻: 2015 年",
-            "低筒版本: 2018 年（限量）",
-            "2015 年版貨號: 304775-034（今次貨號未確認）"
+            "款式數量: 3 款（990v3）",
+            "發售時間: 2026 年 12 月（確實日期未公佈）",
+            "前作: 2021 年「Outside Clothes」990v3"
           ],
-          "publishedAt": "2026-12-05T16:40:01Z"
+          "publishedAt": "2026-12-06T16:28:58Z"
         },
         {
-          "title": "Dior 2027 早秋系列都柏林發表，聚焦 Donegal 粗花呢與愛爾蘭蕾絲",
-          "originalTitle": "Art, Craft and Intellect: Jonathan Anderson Spotlights Irish Culture, Tradition in Dior Pre-Fall 2027 Show",
-          "url": "https://wwd.com/fashion-news/fashion-features/jonathan-anderson-irish-culture-dior-pre-fall-2027-dublin-1239482493/",
-          "source": "WWD",
-          "score": 7.0,
-          "blurb": "Anderson 為 Dior 早秋新作用上愛爾蘭粗花呢與手工蕾絲。",
-          "summary": "Dior 在都柏林三一學院老圖書館發表 2027 早秋系列，Jonathan Anderson 稱之為「愛爾蘭工藝的慶祝」。系列用上 Magee 的 Donegal 粗花呢、William Clark & Sons 的 beetled 亞麻，以及 Guild of Irish Lacemakers 19 名成員花逾 800 小時、以 420 個圖案拼成的鉤織蕾絲。這些物料見於 Bar 外套、奶白色長裙與乾濕褸；Anderson 亦把 Maureen Gallace 畫作的形狀與顏色用於木片鑲嵌配皮革的 Lady Dior 手袋。Magee 的 Patrick Temple 稱 Donegal 粗花呢源自紗線中的彩色雜質，Anderson 則指這種布料越來越稀有；報道未提供售價或正式發售日期。",
-          "dataPoints": [
-            "鉤織蕾絲圖案: 420 個（19 名 Guild of Irish Lacemakers 成員製作）",
-            "鉤織蕾絲製作時數: 逾 800 小時（19 名成員合計）"
-          ],
-          "publishedAt": "2026-12-05T11:36:36Z"
-        },
-        {
-          "title": "《Not For Sale》：Paul Altieri 的 134 枚復古 Rolex 集結成 368 頁專書，定價 300 美元",
-          "originalTitle": "Not For Sale: Inside Paul Altieri’s 134-Watch Vintage Rolex Collection",
-          "url": "https://www.fratellowatches.com/not-for-sale-inside-paul-altieris-134-watch-vintage-rolex-collection/",
+          "title": "Lebois & Co Stroopwafel 對 Holthinrichs Hagelslag：荷蘭甜點腕錶對比",
+          "originalTitle": "Sunday Morning Showdown — Dutch Treat Edition: Lebois & Co Stroopwafel Vs. Holthinrichs Hagelslag",
+          "url": "https://www.fratellowatches.com/sunday-morning-showdown-dutch-treat-edition-lebois-co-stroopwafel-vs-holthinrichs-hagelslag/",
           "source": "Fratello Watches",
           "score": 7.0,
-          "blurb": "Altieri 把 134 枚私人珍藏結集成書，公開購入價與來源。",
-          "summary": "《Not For Sale》是 Bob's Watches 行政總裁 Paul Altieri 的 368 頁硬皮書，收錄 134 枚他留在手上的復古 Rolex，2026 年 11 月 16 日經 Bob's Watches 獨家發售，定價 300 美元。書由 Gilt Press 出版、意大利 Faenza Printing 印製，按型號分 12 章，由 1940 年代計時錶排到 Daytona「John Player Special」。每枚錶附編號、年份、暱稱與來源故事，部分重現原廠單據、報紙剪報與底蓋刻字。書中估價最高的是 Dato-Compax 6236「Jean-Claude Killy」，Altieri 估值約 25 萬美元；他另以 17.5 萬美元購入 Submariner 6200「King Sub」，書中估計該型號約生產 300 枚。Fratello 的書評認為攝影與章節短文紮實，但指出書中並無產量紀錄或市場分析，屬個人收藏紀錄而非資料庫。",
+          "blurb": "Holthinrichs 十週年系列新增黑銠 hagelslag 錶盤，與 Lebois & Co 鬆餅錶盤讓讀者對比。",
+          "summary": "Fratellowatches 週日對比欄目把 Lebois & Co Heritage Atelier Small Seconds Stroopwafel（€5,500）與 Holthinrichs Signature Ornament Heritage Hand Engraved Black Rhodium（€8,349）放在一起，兩者都以荷蘭甜點為錶盤主題，價差 €2,849。Lebois & Co 於 2026 年 7 月推出 Stroopwafel，錶盤以雷射雕刻出鬆餅紋理，外圈為 24K 金，配應用 Breguet 風格數字與圓形拉絲分鐘軌。Holthinrichs 於文章刊登前一週發布這個黑銠版本，屬品牌 2026 年十週年四款系列之一；德國銀錶盤由 Camille Jean-Mairet 人手雕刻，圖案取自朱古力碎 hagelslag。Holthinrichs 採用 Grade 5 鈦金屬錶殼，38.5mm 寬、46mm 長、9.85mm 厚，重 37.7g，搭載 Sellita SW360-1 與 18K 黃金色鍍層訂製自動陀；文章稱兩款參賽腕錶技術上使用同一機芯，但未列出 Lebois 的完整機芯規格。文章屬意見對比而非發布報道，兩位作者各選一款，未提供投票結果。",
           "dataPoints": [
-            "頁數: 368 頁",
-            "收錄腕錶: 134 枚（分 12 章）",
-            "售價: 300 美元（Bob's Watches 獨家發售）",
-            "出版日期: 2026 年 11 月 16 日",
-            "估值: 約 25 萬美元（Dato-Compax 6236，Altieri 估值）",
-            "購入價: 17.5 萬美元（Submariner 6200「King Sub」）",
-            "產量估計: 約 300 枚（Submariner 6200，書中數字）",
-            "存世估計: 150 至 300 枚（Sea-Dweller 1665「Double Red」，書中數字）",
-            "原購買價: 440 美元（GMT-Master 1675，1977 年基地 Exchange 單據）",
-            "原購買價: 300 美元（Sea-Dweller 1665，獲減 25 美元，先付 125 美元、餘 150 美元分期）",
-            "章節數量: Submariner 52 枚、GMT-Master 20 枚、Daytona 21 枚"
+            "Lebois & Co 價格: €5,500（零售價）",
+            "Holthinrichs 價格: €8,349（零售價）",
+            "價差: €2,849（Holthinrichs 較 Lebois & Co 高）",
+            "Lebois & Co 推出: 2026 年 7 月（文章所述）",
+            "Holthinrichs 系列推出: 文章刊登前一週（文章日期 2026-12-06）",
+            "Holthinrichs 錶徑: 38.5mm（Grade 5 鈦金屬）",
+            "Holthinrichs 錶殼長度: 46mm（Grade 5 鈦金屬）",
+            "Holthinrichs 厚度: 9.85mm（Grade 5 鈦金屬）",
+            "Holthinrichs 重量: 37.7g（文章所述）",
+            "機芯: Sellita SW360-1（Holthinrichs；文章稱兩款技術上使用同一機芯）"
           ],
-          "publishedAt": "2026-12-05T06:00:17Z"
+          "publishedAt": "2026-12-06T06:00:57Z"
+        },
+        {
+          "title": "Dolce & Gabbana 重推 Opera Coats 系列，配合 La Scala 樂季開幕",
+          "originalTitle": "Dolce & Gabbana Reimagine Opera Coats",
+          "url": "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-reimagine-opera-coats-la-scala-milan-1239480655/",
+          "source": "WWD",
+          "score": 6.0,
+          "blurb": "換上織錦與仿皮草邊飾，並改以牛仔褲配襯的日常穿法。",
+          "summary": "Dolce & Gabbana 推出新一季 Opera Coats 膠囊系列，時間配合米蘭 La Scala 劇院樂季於 12 月 7 日開幕。系列涵蓋大衣、外套及 caban，以多色織錦和裝飾圖案為主，邊飾採用仿皮草與非動物性羊毛絨（non-animal shearling），內裡則用動物紋。品牌把這個系列處理得較年輕，並設想可作日常穿著，配牛仔褲與 T 恤。Opera Coats 由 Domenico Dolce 與 Stefano Gabbana 於 2000 年首次推出，混合巴洛克式華麗與 1960 年代元素。兩人為 La Scala 的「founders-patrons」贊助者之一，2015 年曾在該劇院舉行 Alta Moda 時裝秀；原文未公佈售價、正式發售日或產量。",
+          "dataPoints": [
+            "樂季開幕: 12 月 7 日（米蘭聖安博日）",
+            "系列首創: 2000 年",
+            "Alta Moda 高訂系列首展: 2012 年（西西里陶爾米納）",
+            "La Scala 劇院內時裝秀: 2015 年"
+          ],
+          "publishedAt": "2026-12-06T17:42:00Z"
+        },
+        {
+          "title": "五千歐元以下：五款大明火琺瑯錶盤腕錶選購指南",
+          "originalTitle": "Buying Guide – Five of the Finest Watches With Grand Feu Enamel Dials Below EUR 5000",
+          "url": "https://monochrome-watches.com/buying-guide-enamel-dials-selten-de-rijke-and-co-o-hora-pictor-ukiyo-seiko-value-proposition/",
+          "source": "Monochrome Watches",
+          "score": 6.0,
+          "blurb": "以五個型號列出價格與限量安排，供讀者比較。",
+          "summary": "Monochrome 於 2026 年 12 月 6 日刊出選購指南，選出五款定價低於 EUR 5,000、採大明火琺瑯錶盤的腕錶。Selten Grand Feu Enamel Series 售價由 EUR 2,379.95 起，39mm 不鏽鋼錶殼配 Soprod M100 自動機芯，提供兩款設計、每款五種半透明琺瑯色。De Rijke & Co Amalfi Series 2 Driver’s Editions 用黑或白陶瓷錶殼及 Sellita SW300-1，每款限量 50 枚，定價 EUR 4,595（未含 VAT）。O&HoraPictor Smoked Ocean 定價 EUR 2,306（未含 VAT），Ukiyo Suigetsu 定價 EUR 4,800（未含稅）且年產 50 枚，兩者分別用 Sellita SW200-1 與 SW210-1。Seiko Presage SPB537 採 6R5H 機芯及 24 小時顯示，正文標價 EUR 1,680，規格欄標 EUR 1,650，來源未解釋差異。",
+          "dataPoints": [
+            "指南預算上限: EUR 5,000（所選腕錶）",
+            "Selten 售價: EUR 2,379.95 起（Grand Feu Enamel Series）",
+            "De Rijke & Co 售價: EUR 4,595（未含 VAT）",
+            "De Rijke & Co 限量: 每款 50 枚（Amalfi Series 2 Driver’s Editions）",
+            "O&HoraPictor 售價: EUR 2,306（未含 VAT）",
+            "Ukiyo 售價: EUR 4,800（未含稅）",
+            "Ukiyo 年產量: 50 枚（Suigetsu）",
+            "Seiko 售價（正文）: EUR 1,680（SPB537）",
+            "Seiko 售價（規格欄）: EUR 1,650（SPB537）"
+          ],
+          "publishedAt": "2026-12-06T10:35:02Z"
         }
       ]
     },
@@ -114,15 +113,15 @@
       "note": null,
       "items": [
         {
-          "title": "Mistral Vibe：主打大型程式碼庫的編程代理",
-          "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/",
+          "title": "LLM 生成 UI 的常見毛病清單：一份可貼進編碼代理的檢查表",
+          "originalTitle": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
           "source": "hackernews",
-          "score": 7.0,
-          "blurb": "Mistral 推大型程式碼庫編程代理，可掛入 VS Code",
-          "summary": "Mistral Vibe 是 Mistral 推出的編程代理（coding agent，即會自行讀取檔案、改動程式碼並執行任務的 AI 工具），產品定位針對大型程式碼庫。據一位討論區留言者表示，他過去一週在 VS Code 內以 Vibe 擴充套件執行與 Claude Code 相同的任務，並指 Mistral 同時在其歐洲伺服器上提供自家模型，以及 GLM 與 DeepSeek。同一留言者亦引述產品頁的常見問題：「Le Chat is now Vibe」，即原有的 Le Chat 對話、設定與方案一併轉移過去，因此有人質疑這是否只是把既有產品重新包裝。使用方式方面，目前可確認的入口是 VS Code 擴充套件；但這批資料沒有 API、CLI 或獨立桌面程式的說明。價格與免費額度同樣未見於現有資料：一位留言者稱自己按 API 用量付費，並配合 opencode 使用，成本會高於 Claude 的月費訂閱，但並無具體數字。主要限制是：在缺乏官方定價、免費層與安裝步驟的情況下，這一週仍難以判斷它是否值得從現有工具遷移過去。",
+          "score": 6.0,
+          "blurb": "免費清單貼進代理，減少千篇一律的介面",
+          "summary": "這是一份公開 gist，把 LLM 生成前端介面時常犯的毛病整理成一份給 AI 代理看的檢查清單，用途是指出問題，而不是提供新工具。你可以把它貼進編碼代理的專案指示或規則檔，讓代理在產出畫面後自行對照修正。用法不限於特定工具，任何會讀取指示檔的代理（聊天式助手、IDE 內代理、CLI 代理）都合用。它免費、毋須安裝，也沒有 API 或訂閱。限制是它純屬文字指引，不會自動執行，成效視乎模型是否肯遵守；作者本人在討論區表示，這原本只是私下丟給代理用的備忘，並非嚴謹的設計規範，亦沒預期會在 HN 首頁流傳。",
           "dataPoints": [],
-          "publishedAt": "2026-12-05T15:38:36Z"
+          "publishedAt": "2026-12-06T13:36:11Z"
         }
       ]
     },
@@ -134,49 +133,43 @@
       "note": null,
       "items": [
         {
-          "title": "Gazprom 遠東管道 98.5% 完工，對華合同氣量上看 56 bcm/y",
-          "originalTitle": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
-          "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+          "title": "歐洲11月LNG進口10.74 Mt，按年減1.07 Mt；1月起俄羅斯供應將歸零",
+          "originalTitle": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
           "source": "OilPrice.com",
           "score": 9.0,
-          "blurb": "對華合同氣量 56 bcm/y，較 2025 年交付 38.8 bcm 高 44%",
-          "summary": "Gazprom 12 月 1 日表示，全長 828 公里的別洛戈爾斯克—哈巴羅夫斯克管道已完工 98.5%、兩端接通，預計 2027 年 1 月投產，與歐盟全面禁止俄羅斯 LNG 同月生效。該遠東線最終年輸氣能力為 12 bcm；加上 2026 年 10 月與 CNPC 協議把「西伯利亞力量」由 38 bcm/y 提高至 44 bcm/y，滿額合同對華氣量達 56 bcm/y，較 2025 年實際交付的 38.8 bcm 高 44%。歐盟 2027 年 1 月 1 日禁俄 LNG 後，將於 9 月 30 日淘汰長期管道合同進口（部分國家延至 11 月 1 日），土耳其與塞爾維亞成為俄羅斯在歐洲僅餘的主要管道出口。中國 2025 年 LNG 進口同比減 15%，2026 年預計再減 6%；同期俄羅斯對華交付量今年料接近 1,000 萬噸，其中北極航道運輸預計增 43%、約佔三分之一。",
+          "blurb": "歐洲11月LNG進口10.74 Mt，按年減1.07 Mt",
+          "summary": "亞洲11月LNG進口22.65 Mt，較10月的22.88 Mt及去年同期的22.75 Mt同時回落；歐洲11月進口10.74 Mt，按月增1.76 Mt，但按年減1.07 Mt。中東出口由戰前每月約7 Mt大幅下降至4月僅6萬噸，11月回升至2.81 Mt，仍遠低於戰前水平。價格方面，JKM 12月初報逾25美元/mmBtu，低於11月初逾35美元的高位，但仍遠高於5月約15美元及美以打擊伊朗前不足11美元；歐洲天然氣12月4日報25.88美元/mmBtu，對比Henry Hub 3.71美元。亞洲1至11月累計進口240.43 Mt，按年減逾8 Mt，日本等國以燃煤替代部分LNG；歐洲同期進口107.05 Mt，按年減5%，其中近32 Mt來自俄羅斯，而歐盟對俄能源制裁將於1月起切斷這部分供應。Kpler預測歐洲1月LNG進口回升至13.07 Mt，並指歐洲因煤電廠陸續退役，可切換至燃煤的空間遠不及亞洲。",
           "dataPoints": [
-            "別洛戈爾斯克—哈巴羅夫斯克管道：828 公里，完工 98.5%（12 月 1 日公佈，兩端已接通）",
-            "遠東線設計輸氣能力：12 bcm/y",
-            "西伯利亞力量輸氣能力：38 → 44 bcm/y（2026 年 10 月 Gazprom 與 CNPC 協議）",
-            "對華滿額合同氣量：56 bcm/y（較 2025 年實際交付 38.8 bcm 高 44%）",
-            "歐盟俄 LNG 禁令：2027 年 1 月 1 日生效；長期管道合同 2027 年 9 月 30 日淘汰（可延至 11 月 1 日）",
-            "薩哈林線輸氣能力：現有 6 bcm/y，加裝壓縮機後潛在 36.5 bcm/y",
-            "Yuzhno-Kirinskoye：儲量 815 bcm，目標產量 21 bcm/y",
-            "Kirinskoye：儲量 163 bcm，目前供氣約 5 bcm/y",
-            "Chayandinskoye／Kovyktinskoye 設計產量：25／27 bcm/y",
-            "中國 LNG 進口：2025 年 -15%（同比），2026 年預計 -6%",
-            "俄羅斯對華交付：今年料近 1,000 萬噸；北極航道運輸 +43%，約佔三分之一",
-            "西伯利亞力量-2（Power of Baikal）：擬議 50 bcm/y，未簽約"
+            "亞洲11月LNG進口: 22.65 Mt（10月 22.88；去年11月 22.75）",
+            "亞洲1至11月LNG進口: 240.43 Mt（按年減逾8 Mt）",
+            "歐洲11月LNG進口: 10.74 Mt（10月 8.98；去年11月 11.81）",
+            "歐洲1至11月LNG進口: 107.05 Mt（按年 -5%；其中近32 Mt來自俄羅斯）",
+            "中東LNG出口: 11月 2.81 Mt（戰前每月約7 Mt；4月 6萬噸）",
+            "JKM: 逾25 美元/mmBtu（11月初高位逾35；5月約15；衝突前不足11）",
+            "歐洲天然氣: 25.88 美元/mmBtu（12月4日）",
+            "Henry Hub: 3.71 美元/mmBtu",
+            "Kpler預測歐洲1月LNG進口: 13.07 Mt"
           ],
-          "publishedAt": "2026-12-06T00:00:00Z"
+          "publishedAt": "2026-12-06T22:00:00Z"
         },
         {
-          "title": "伊朗冬季天然氣缺口料達每日 4.3 億立方米，往年約 3 億",
-          "originalTitle": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-          "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+          "title": "歐洲入冬儲氣為 2013 年以來最低，德國僅略逾 60%",
+          "originalTitle": "Europe Faces Its Toughest Winter Energy Test Since 2022",
+          "url": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
           "source": "OilPrice.com",
-          "score": 9.0,
-          "blurb": "冬季天然氣缺口最高達每日 4.3 億立方米，往年約 3 億",
-          "summary": "伊朗政府發言人 Mohajerani 於 11 月表示，今個冬季天然氣缺口最高可達每日 4.3 億立方米，高於往年約 3 億立方米。伊朗國家天然氣公司（NIGC）董事總經理 Tavakoli 指，戰事中四座處理廠受損，處理能力減少每日 2.3 億立方米，其中僅約 1.06 億立方米已恢復。能源部長 Aliabadi 於 8 月稱，戰事開始以來電廠累計損失 4,200 MW 發電能力。NIGC 警告 31 個省份中有 11 個冬季可能出現供應中斷，德黑蘭配電公司已在首都實施每日兩小時停電，智能電錶高用量客戶若在收到警告後 15 分鐘內未減用電，可被遙距斷電。伊朗約 86% 電力來自天然氣；代理石油部長 Bovard 預計 12 月初新增每日 3,200 萬至 3,400 萬立方米產能，政府同時以把家庭用氣削減每日 1 億立方米為目標。",
+          "score": 7.0,
+          "blurb": "儲氣為 2013 年以來最低，德國僅略逾 60%",
+          "summary": "歐洲 11 月進入供暖季時天然氣儲氣處於 2013 年以來最低水平（IEA）；德國儲氣庫為區內最大，11 月僅略逾 60%，明顯低於歐洲近 75% 的平均水平（Gas Infrastructure Europe）。歐洲基準天然氣合約 10 月 28 日收市報逾 100 歐元，為 2022 年能源危機以來首次。2026 年霍爾木茲海峽 LNG 運輸受阻推高價格，加上預期寒冬，歐洲須與亞洲爭奪有限現貨貨源，IEA 警告儲氣偏低或令進口需求延續至 2027 年夏季。IEA 與 TotalEnergies 行政總裁均認為今冬不會出現供應短缺，但區內要付出更高價格；英國 Ofgem 已公佈 1 月至 3 月季度價格上限上調 26%，典型家庭年化由 1,723 英鎊升至 2,166 英鎊。",
           "dataPoints": [
-            "冬季天然氣缺口預測: 最高每日 4.3 億立方米（往年約每日 3 億立方米）",
-            "處理能力損失: 每日 2.3 億立方米（已恢復約每日 1.06 億立方米）",
-            "電廠發電能力損失: 4,200 MW（自戰事開始）",
-            "受影響省份: 31 省中 11 省（冬季或現供應中斷）",
-            "電力結構: 天然氣約 86%（燃油約 7%、水電 5%、核電 2%）",
-            "德黑蘭停電: 每日兩小時（配電公司實施）",
-            "通脹: 按年逾 85%（裏亞爾約 300 萬兌 1 美元）",
-            "新增產能計劃: 每日 3,200 萬至 3,400 萬立方米（12 月初）",
-            "家庭用氣削減目標: 每日 1 億立方米"
+            "歐洲天然氣儲氣: 2013 年以來最低（IEA，11 月入冬時點）",
+            "德國儲氣: 略逾 60%（Gas Infrastructure Europe，11 月有紀錄以來最低）",
+            "歐洲平均儲氣: 接近 75%（作為德國 60% 的對比基準）",
+            "歐洲基準天然氣合約: 逾 100 歐元（10 月 28 日收市，2022 年危機以來首次）",
+            "英國 Ofgem 季度價格上限: +26%（2027 年 1 月至 3 月；典型家庭年化由 1,723 英鎊升至 2,166 英鎊）",
+            "ACER 儲氣目標: 建議下調至 80%（原 90% 目標，4 月）"
           ],
-          "publishedAt": "2026-12-05T20:00:00Z"
+          "publishedAt": "2026-12-06T20:00:00Z"
         }
       ]
     }
@@ -280,8 +273,8 @@
     }
   ],
   "usage": {
-    "input": 183930,
-    "output": 98364,
-    "total": 282294
+    "input": 148828,
+    "output": 80633,
+    "total": 229461
   }
 }
