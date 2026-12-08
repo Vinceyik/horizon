@@ -1,0 +1,294 @@
+{
+  "generatedAt": "2026-12-08T15:40:58+08:00",
+  "date": "2026-12-08",
+  "language": "zh-Hant",
+  "totalFetched": 229,
+  "selected": 8,
+  "groups": [
+    {
+      "id": "fashion",
+      "name": "時尚與精品",
+      "overview": "",
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "Arken 發表 Parabellum：40mm 4 級鈦金屬兩地時潛水錶，售 £700",
+          "originalTitle": "Introducing: The Arken Parabellum [Live Pics & Review]",
+          "url": "https://www.hodinkee.com/articles/the-arken-parabellum-live-pics-and-review",
+          "source": "Hodinkee",
+          "score": 8.0,
+          "blurb": "兩地時間顯示收在錶盤邊緣，改用標準錶耳，針對需要第二時區的用家。",
+          "summary": "Arken 公佈第三款型號 Parabellum，40mm 直徑、13mm 厚、46mm 錶耳距，4 級鈦金屬錶殼配雙向旋轉錶圈，防水 200 米。這是品牌首次改用標準錶耳，可配一般 18mm 錶帶；第二時區沒有第四根指針，而是藏在錶盤與內圈之間，靠 24 小時刻度讀取。內置 Miyota 9075 自動機芯，當地時針可獨立跳調，資料列出動力儲備約 42 小時。售價 £700（Hodinkee 發佈時約 900 美元），2026 年 12 月 12 日開放訂購，2027 年 1 月開始交付。",
+          "dataPoints": [
+            "直徑: 40mm",
+            "厚度: 13mm",
+            "錶耳距: 46mm",
+            "防水: 200 米",
+            "錶帶寬度: 18mm",
+            "動力儲備: 約 42 小時",
+            "振頻: 28,800 vph",
+            "價格: £700（Hodinkee 發佈時約 900 美元）",
+            "訂購開放: 2026 年 12 月 12 日",
+            "開始交付: 2027 年 1 月"
+          ],
+          "publishedAt": "2026-12-07T16:00:00Z"
+        },
+        {
+          "title": "J Balvin 聯乘 G-Shock GM5600JB-9 換上羅馬數字錶圈",
+          "originalTitle": "J Balvin Brings Cartier-Inspired Elegance to a G-Shock",
+          "url": "https://www.gq.com/story/j-balvin-new-g-shock-collaboration-12-7-26",
+          "source": "GQ",
+          "score": 8.0,
+          "blurb": "為 G-Shock 用家換上羅馬數字錶圈，功能指示移至錶背。",
+          "summary": "G-Shock 與 J Balvin 聯乘的 GM5600JB-9 以 5600 系列為基礎，把 Cartier 式羅馬數字刻度放上錶圈。定價 280 美元，12 月 11 日在 Casio 網站發售。新作把功能指示移至錶背，令正面更簡潔；Casio 稱它仍有 200 米防水、五年電池壽命及抗震性能。背光會亮起紅色 J Balvin 花朵標誌，錶背與不鏽鋼錶扣亦見同一標誌，另附特別包裝。",
+          "dataPoints": [
+            "價格: 280 美元",
+            "發售日期: 12 月 11 日",
+            "防水: 200 米",
+            "電池壽命: 5 年"
+          ],
+          "publishedAt": "2026-12-07T19:54:49Z"
+        },
+        {
+          "title": "Furlan Marri Community Design Lab：38mm 不鏽鋼、La Joux-Perret G101 機芯，1,400 美元起",
+          "originalTitle": "Here’s What Happens When 15,000 People Design a Watch Together",
+          "url": "https://www.gq.com/story/furlan-marri-community-designed-watch-12-7-26",
+          "source": "GQ",
+          "score": 8.0,
+          "blurb": "38mm 不鏽鋼錶殼配瑞士自動機芯，參與者價 1,400 美元。",
+          "summary": "Furlan Marri 公佈羣眾設計項目 Community Design Lab 的成品：38mm 不鏽鋼腕錶，厚 10.5mm，搭載瑞士 La Joux-Perret cal. G101 自動機芯。機芯動力儲備 68 小時，備 Côtes de Genève 打磨與藍鋼螺絲，透過藍寶石底蓋可見訂製雕刻自動陀。錶盤分層處理：外圈 1/5 秒刻度為淺藍，中層分鐘軌道為銀色，內圈淺藍配改良劍形指針，配 20mm 深藍色皮革錶帶連快拆彈簧棒。定價為參與設計者 1,400 美元、公眾 1,700 美元，預購至 12 月 11 日。品牌公佈的分階段投票結果顯示，80% 選不鏽鋼、逾 60% 選圓形錶殼、近半數選 38mm，項目約在 20 個月前展開。",
+          "dataPoints": [
+            "定價: 1,400 美元（設計參與者）／1,700 美元（公眾）",
+            "錶徑: 38mm",
+            "厚度: 10.5mm",
+            "動力儲備: 68 小時",
+            "錶帶闊度: 20mm",
+            "錶殼材質投票: 80%（受訪者選不鏽鋼）",
+            "錶殼形狀投票: 逾 60%（受訪者選圓形）",
+            "尺寸投票: 近半數（受訪者選 38mm）",
+            "預購截止: 12 月 11 日",
+            "設計徵集至發布: 約 20 個月"
+          ],
+          "publishedAt": "2026-12-07T16:34:59Z"
+        },
+        {
+          "title": "David Webb 與 Amfitheatrof Studio 首個系列 Rodeo 登場，以美國西部為題",
+          "originalTitle": "David Webb and Amfitheatrof Studio Embark on a New Creative Chapter",
+          "url": "https://wwd.com/accessories-news/jewelry/david-webb-amfitheatrof-studio-new-collection-debut-rodeo-1239482571/",
+          "source": "WWD",
+          "score": 8.0,
+          "blurb": "品牌首度以完整系列推出新品，由外聘工作室主導設計。",
+          "summary": "David Webb 於 2026 年 12 月 8 日推出 Rodeo 系列，這是品牌與 Amfitheatrof Studio 展開創意合作後的首個系列，也是品牌至今最完整的系列化發表。系列以美國西部為題，採黃金、鉑金與鑽石製作，包括定價 17 萬美元的 bolo 項鏈、12 萬美元的鑽石扣環手鐲，以及 2.8 萬美元的虎眼石 Stirrup 戒指。Cinch 戒指以天藍孔雀石、橘紅石榴石與祖母綠添色，祖母綠款定價 5.85 萬美元；系列亦首次為品牌引入耳骨夾，鉸鏈鑽石款售 9,500 美元，一對 Double Check 耳環售 8,500 美元。品牌主席 Michael Hamp 表示，私募基金 Middle West Partners 於 2025 年取得多數股權後，希望藉系列化節奏建立更現代的業務結構；Rodeo 先在麥迪遜大道旗艦店獨家發售，2027 年初起擴展至指定零售夥伴。",
+          "dataPoints": [
+            "推出日期: 2026 年 12 月 8 日（麥迪遜大道旗艦店獨家）",
+            "Bolo 項鏈: 17 萬美元（黃金、鉑金、鑽石）",
+            "鑽石扣環手鐲: 12 萬美元",
+            "Stirrup 虎眼石戒指: 2.8 萬美元",
+            "Cinch 祖母綠戒指: 5.85 萬美元",
+            "耳骨夾（鉸鏈鑽石款）: 9,500 美元",
+            "Double Check 耳環: 8,500 美元（一對）",
+            "零售拓展: 2027 年初起（旗艦店以外）"
+          ],
+          "publishedAt": "2026-12-08T05:01:00Z"
+        },
+        {
+          "title": "Studio Underd0g 04SERIES Calendar 加入自動機芯與日曆功能",
+          "originalTitle": "Hands-on – The Studio Underd0g 04SERIES Calendar, Colour Meets Complication",
+          "url": "https://monochrome-watches.com/hands-on-review-studio-underd0g-04series-calendar-overcast-cloud10-arabian-sky-shepherds-delight-seagull-st2115b-price-specs-comparison/",
+          "source": "Monochrome Watches",
+          "score": 8.0,
+          "blurb": "品牌首度採用自動機芯並加入日曆功能，針對入門價買家。",
+          "summary": "Studio Underd0g 推出 04SERIES Calendar，這是品牌首次採用自動機芯，也是首次加入日曆功能。新錶以逆行日期指針避開月相，另有週末顯示窗；週末窗並非自動同步，需每月以錶冠第二段調校。不鏽鋼錶殼有 37 毫米及 38.5 毫米兩款，配四種錶盤顏色，搭載與品牌共同開發的 Seagull ST-2115B 自動機芯，動力儲存 42 小時。2026 年 11 月 17 日於品牌官網及預約制工作室發售，定價為英鎊 750、歐元 800、瑞士法郎 800 及美元 1,100，含適用增值稅。品牌稱發售後 48 小時內售出約 5,500 隻，現時暫停接單；系列屬永久款式，非限量。",
+          "dataPoints": [
+            "定價: 英鎊 750（含適用增值稅）",
+            "定價: 歐元 800（含適用增值稅）",
+            "定價: 瑞士法郎 800（含適用增值稅）",
+            "定價: 美元 1,100（含適用增值稅）",
+            "發售日期: 2026 年 11 月 17 日（品牌官網及預約制工作室）",
+            "錶殼直徑: 37 毫米（Shepherd’s Delight、Arabian Sky）",
+            "錶殼直徑: 38.5 毫米（Cloud10、Overcast）",
+            "錶殼厚度: 10.5 毫米（不含錶鏡）",
+            "整體厚度: 13.5 毫米（連錶鏡）",
+            "錶耳距: 44.5 毫米（兩個尺寸相同）",
+            "防水: 50 米",
+            "動力儲存: 42 小時（Seagull ST-2115B）",
+            "振頻: 28,800 次/小時（Seagull ST-2115B）",
+            "品牌稱銷量: 約 5,500 隻（發售後 48 小時內）"
+          ],
+          "publishedAt": "2026-12-07T17:00:26Z"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI 前沿",
+      "overview": "",
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "Cohere Transcribe 2：開放權重語音辨識模型",
+          "originalTitle": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "source": "hackernews",
+          "score": 7.0,
+          "blurb": "開放權重，可本地轉錄，實測仍有幻覺",
+          "summary": "Cohere Transcribe 2 是 Cohere 推出的開放權重（模型參數可下載）語音辨識模型，用途是把錄音或即時說話轉成文字。你可以用它做轉錄、語音輸入（dictation），或接入筆記插件、Android 手機和代理（agent）工具；社羣有人在本機、Strix Halo 主機和遊戲 PC 上經 tailnet 運行。用法屬自架：下載權重後在自己的機器上跑，而不是經官方託管 API；現有資料未提收費或免費額度。授權條款、模型大小、支援語言和硬件需求均未在可得資料中列明，商用前要自行向官方確認。主要限制是實際表現未見壓過 Whisper large v3：有使用者報稱真實轉錄出現嚴重幻覺（無中生有的文字），亦有人在警用無線電錄音上量到錯誤率約為 Whisper large v3 的兩倍。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-07T19:49:54Z"
+        }
+      ]
+    },
+    {
+      "id": "natgas",
+      "name": "天然氣數據",
+      "overview": "",
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "卡塔爾 LNG 復產延至 2029，10 月出口 270 萬噸遠低於戰前 620 萬噸",
+          "originalTitle": "Qatar LNG Squeeze to Extend into 2029",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
+          "source": "OilPrice.com",
+          "score": 9.0,
+          "blurb": "復產延至 2029；10 月出口 270 萬噸，較戰前 620 萬噸少 56%",
+          "summary": "卡塔爾能源部長稱，LNG 產能恢復及 North Field 擴產要延至 2029 年；10 月出口 270 萬噸，雖為 2 月底開戰以來最高，但仍較戰前最後一個月 620 萬噸少 350 萬噸。伊朗襲擊令約 17% 出口產能停擺，三條受損液化列車需數年修復，所需大型設備受霍爾木茲海峽航運限制。QatarEnergy 維持出口不可抗力，波蘭 Orlen 成為首個取消長約的客戶。Kpler 數據顯示，今年亞洲 LNG 進口料減少 800 萬噸，亞洲轉用較便宜煤炭；Exxon 及德國官員指部分工業需求破壞不會回復。",
+          "dataPoints": [
+            "North Field 擴產: 延至 2029 年（較原計劃遲三年）",
+            "10 月 LNG 出口: 270 萬噸（戰前最後月度 620 萬噸）",
+            "出口產能受損: 約 17%（伊朗襲擊）",
+            "North Field 產能目標: 77 百萬噸增至最多 142 百萬噸",
+            "新液化列車: 3 條（最早 2027 年上半年於 Ras Laffan 投產）",
+            "亞洲 LNG 進口: 今年料減少 800 萬噸（Kpler）"
+          ],
+          "publishedAt": "2026-12-08T00:00:00Z"
+        },
+        {
+          "title": "卡塔爾11月LNG出口37船、3.015 Mt，較戰前少約50%",
+          "originalTitle": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
+          "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
+          "source": "OilPrice.com",
+          "score": 6.0,
+          "blurb": "11月LNG出口37船、3.015 Mt，仍較戰前少約50%",
+          "summary": "卡塔爾11月LNG出口37船、3.015 Mt，按Kpler數據仍較戰前少約50%，但已是2月底美伊衝突以來最繁忙月份。QatarEnergy同期與印度GEL簽下0.4 mtpa、十年期供應協議，2028年起交付。North Field East/South六條線合計48 mtpa新增產能將於2029年前落地，North Field West則把總產能由77 mtpa推向142 mtpa。蜆殼Pearl GTL已部分重啟，受損半邊維修至2027年Q1。",
+          "dataPoints": [
+            "印度GEL協議: 0.4 mtpa（十年期，2028年起）",
+            "卡塔爾11月LNG出口: 37船、3.015 Mt（Kpler；較戰前少約50%，為2月底衝突以來最高）",
+            "North Field East/South: 48 mtpa新增產能（4條8 mtpa於NFE、2條於NFS，2029年前）",
+            "North Field West: 77 mtpa增至142 mtpa（本十年末前）",
+            "全球LNG貿易: 404 mtpa（2023年）；625–685 mtpa（2040年估計）",
+            "IEA印度能源需求: 未來20年佔全球增長25%（2030年前超越歐盟成第三大消費國）",
+            "Pearl GTL: 部分重啟（受損半邊維修至2027年Q1）",
+            "North Field儲量: 51 tcm天然氣、至少500億桶凝析油（全區9,700平方公里）"
+          ],
+          "publishedAt": "2026-12-07T19:00:00Z"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "sources": [
+    {
+      "group": "fashion",
+      "name": "Hodinkee",
+      "url": "https://www.hodinkee.com/articles.rss"
+    },
+    {
+      "group": "fashion",
+      "name": "Hypebeast",
+      "url": "https://hypebeast.com/feed"
+    },
+    {
+      "group": "fashion",
+      "name": "Vogue",
+      "url": "https://www.vogue.com/feed/rss"
+    },
+    {
+      "group": "fashion",
+      "name": "GQ",
+      "url": "https://www.gq.com/feed/rss"
+    },
+    {
+      "group": "fashion",
+      "name": "WWD",
+      "url": "https://wwd.com/feed/"
+    },
+    {
+      "group": "fashion",
+      "name": "Monochrome Watches",
+      "url": "https://monochrome-watches.com/feed/"
+    },
+    {
+      "group": "fashion",
+      "name": "Fratello Watches",
+      "url": "https://www.fratellowatches.com/feed/"
+    },
+    {
+      "group": "fashion",
+      "name": "Revolution",
+      "url": "https://www.revolution.watch/feed/"
+    },
+    {
+      "group": "ai",
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "group": "ai",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "group": "ai",
+      "name": "Anthropic News (Google News)",
+      "url": "https://news.google.com/rss/search?q=Anthropic+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "group": "ai",
+      "name": "GitHub Trending",
+      "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+    },
+    {
+      "group": "natgas",
+      "name": "Natural Gas Intelligence",
+      "url": "https://www.naturalgasintel.com/feed/"
+    },
+    {
+      "group": "natgas",
+      "name": "OilPrice.com",
+      "url": "https://oilprice.com/rss/main"
+    },
+    {
+      "group": "natgas",
+      "name": "EIA Today in Energy",
+      "url": "https://www.eia.gov/rss/todayinenergy.xml"
+    },
+    {
+      "group": "natgas",
+      "name": "Natural Gas (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22natural+gas%22+Henry+Hub+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "group": "ai",
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "group": "ai",
+      "name": "vllm",
+      "url": "https://github.com"
+    },
+    {
+      "group": "ai",
+      "name": "sglang",
+      "url": "https://github.com"
+    }
+  ],
+  "usage": {
+    "input": 271679,
+    "output": 130953,
+    "total": 402632
+  }
+}
