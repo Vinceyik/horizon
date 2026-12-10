@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T14:40:51+08:00",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T18:27:18+08:00",
+  "date": "2026-12-10",
   "language": "zh-Hant",
-  "totalFetched": 243,
-  "selected": 13,
+  "totalFetched": 218,
+  "selected": 12,
   "groups": [
     {
       "id": "fashion",
@@ -13,102 +13,102 @@
       "note": null,
       "items": [
         {
-          "title": "Clemence 發表 Munro MKII 運動錶：37.5mm、Miyota 9039、四款錶盤",
-          "originalTitle": "Introducing: Clemence Munro MKII",
-          "url": "https://www.hodinkee.com/articles/clemence-munro-mkii",
+          "title": "戴安娜王妃「復仇裙」於蘇富比紐約以 720 萬美元成交，創服裝拍賣紀錄",
+          "originalTitle": "Princess Diana's Iconic \"Revenge Dress\" Sells for a Record $7.2 Million USD at Sotheby’s",
+          "url": "https://hypebeast.com/2026/12/princess-diana-revenge-dress-record-7-2-million-usd-sale-sothebys-auction",
+          "source": "Hypebeast",
+          "score": 9.0,
+          "blurb": "原藏家後人釋出，由機構投得作收藏。",
+          "summary": "戴安娜王妃於1994年穿着的黑色絲質晚裝，由希臘設計師 Christina Stambolian 設計，2026年12月9日在蘇富比紐約以720萬美元（550萬英鎊）成交，價格包含買家傭金；槌價為580萬美元。拍前估價為15萬至30萬美元，成交價達估價上限的24倍。蘇富比稱這是拍賣史上最高價的服裝，亦是最貴的戴安娜衣物。競投歷時約15分鐘，逾10名買家經電話、網上及現場出價，最終由一間未公開身分的機構投得，並同時獲得一本1997年由戴安娜與 Stambolian 簽名的拍賣目錄。部分收益將捐予 NHS Lothian Charity，用於皇家愛丁堡醫院。",
+          "dataPoints": [
+            "成交價: 720 萬美元（含買家傭金，另報 550 萬英鎊）",
+            "槌價: 580 萬美元",
+            "估價: 15 萬至 30 萬美元（成交價為上限 24 倍）",
+            "1997 年佳士得成交價: 7.4 萬美元",
+            "拍賣日期: 2026 年 12 月 9 日",
+            "競投時長: 約 15 分鐘（逾 10 名競投者）",
+            "裙長: 約 30 吋",
+            "製作工時: 兩名裁縫逾 60 小時（據報成本 900 英鎊）"
+          ],
+          "publishedAt": "2026-12-10T08:16:23Z"
+        },
+        {
+          "title": "Greubel Forsey Nano Foudroyante 鈦金屬版：37.9mm 錶殼、定價 CHF 490,000",
+          "originalTitle": "Introducing: Greubel Forsey’s Innovative Nano Foudroyante, Now In Titanium",
+          "url": "https://www.hodinkee.com/articles/greubel-forseys-innovative-nano-foudroyante-now-in-titanium",
           "source": "Hodinkee",
           "score": 8.0,
-          "blurb": "鋼帶改自 Photic MKII，部分錶盤處理更新，針對 37.5mm 日常運動錶用家。",
-          "summary": "Clemence 發表 Munro MKII，維持 37.5mm 直徑、45mm 錶耳距與 10mm 厚度的不鏽鋼錶殼，重點更新是改用 Photic MKII 的全活動鏈節鋼帶，附設錶扣即時微調及三分之二節鏈節。錶內搭載 Miyota 9039 自動機芯，置於防磁罩內，廠方調校至每日 ±12 秒。新錶有 Pitch Black、Highland Amber、Spindrift 及 Ridgeline 四款錶盤，其中 Highland Amber 與 Ridgeline 改用噴砂處理，Spindrift 則用上 Grade A BGW9 夜光。橡膠帶版售 549 英鎊，鋼帶版售 599 英鎊（約 715 美元及 775 美元），2026 年 12 月 8 日 18:00 GMT 起發售。新錶屬 Clemence 常設系列，並非限量。",
+          "blurb": "由白 K 金改為鈦金屬，針對想要 37.9mm 小錶徑的買家。",
+          "summary": "Greubel Forsey 為 Nano Foudroyante 推出鈦金屬版本，在 37.9mm 錶殼內裝配 60 秒 foudroyante 陀飛輪與飛返計時。此前，該技術先見於白 K 金與鉭金屬的 Experimental Watch Technology 版本，其後再用於白 K 金限量版；今次是首次改以鈦金屬製作外殼。手動上鏈機芯直徑 31.6mm、厚 9.4mm，在計時運行下動力儲備為 24 小時；錶殼厚 10.49mm，連拱形藍寶石水晶則為 14.34mm。定價 CHF 490,000（未稅），供應情況為「on request」，文章發表日為 2026 年 12 月 9 日。品牌稱此 foudroyante 機構只佔傳統做法約十分之一空間，動力消耗少 1,800 倍，並以 LIGA 製齒輪組帶動與擒縱輪同軸的輪系，而不是把 foudroyante 直接接上擒縱輪。此版本並非限量版，品牌預計每年交付約 10 至 12 隻。",
           "dataPoints": [
-            "價格: 549 英鎊（橡膠帶；約 715 美元）",
-            "價格: 599 英鎊（鋼帶；約 775 美元）",
-            "直徑: 37.5 毫米",
-            "厚度: 10 毫米（含藍寶石水晶）",
-            "錶耳距: 45 毫米",
-            "防水: 150 米",
-            "機芯: Miyota 9039（自動上鏈）",
-            "日差: ±12 秒（廠方調校）",
-            "發售日期: 2026 年 12 月 8 日 18:00 GMT"
+            "價格: CHF 490,000（未稅）",
+            "錶殼直徑: 37.9mm（含錶圈 38.3mm）",
+            "錶殼厚度: 10.49mm（連拱形藍寶石水晶 14.34mm）",
+            "機芯直徑／厚度: 31.6mm／9.4mm",
+            "動力儲備: 24 小時（計時運行時）",
+            "振頻: 21,600 vph（3Hz）",
+            "寶石數: 53",
+            "防水: 30 米",
+            "預計年產量: 10 至 12 隻（品牌預測）",
+            "發表日期: 2026 年 12 月 9 日"
           ],
-          "publishedAt": "2026-12-08T20:00:00Z"
+          "publishedAt": "2026-12-09T20:00:00Z"
         },
         {
-          "title": "Unimatic 推出 Modello Cinque「SuperSlim」石英錶：36mm、厚 8.25mm、每款限量 150 枚",
-          "originalTitle": "Introducing: The Unimatic Modello Cinque \"SuperSlim\"",
-          "url": "https://www.hodinkee.com/articles/unimatic-superslim",
+          "title": "Rémy Cools Chronomètre d'Atelier：70,000 歐元、100 枚、38.7 毫米",
+          "originalTitle": "Hands-On: Rémy Cools' Chronomètre d'Atelier",
+          "url": "https://www.hodinkee.com/articles/remy-cools-montre-datelier",
           "source": "Hodinkee",
           "score": 8.0,
-          "blurb": "石英機芯令36mm錶殼降至8.25mm，針對嫌機械版厚的人。",
-          "summary": "Unimatic 推出 Modello Cinque「SuperSlim」石英錶，型號 U5SS-SAB（Fango 泥色面）與 U5SS-SAP（Baby Pink 粉色面），各限量 150 枚，定價 1,000 美元（含稅）。錶殼為 36mm 鋼殼，厚度由機械版 Modello Cinque 的 11.05mm 降至 8.25mm，關鍵在改用 Ronda 1013 石英機芯，以及削薄底蓋和整合中殼的斜面一體式錶圈。兩款均配 SuperLumiNova 夜光指針與時標、300 米防水及鹿皮兩件式錶帶。此前 TimeForArt 拍賣中，一款 36mm Modello Cinque 石英版以 13,790 美元成交。",
+          "blurb": "品牌第二款三針錶，100 枚分配數字未一致。",
+          "summary": "Rémy Cools 的第二款型號 Chronomètre d'Atelier 是一款 38.7 毫米三針錶，定價 70,000 歐元，於新加坡 IAMWATCH 展出。錶盤為品牌首款自製，機芯採法國古典風格、手工修飾，幾乎所有零件自家製造，動力儲存 72 小時，振頻 2.5 Hz。計劃產量 100 枚，錶殼分黃金、玫瑰金及鉑金；文章稱黃金或玫瑰金 25 枚、鉑金 50 枚，但未清楚說明 25 枚是每種金殼還是合計，與 100 枚總數的關係有歧義。Cools 表示希望送交 Besançon 天文臺測試，以正式取得 chronometer 認證；最終錶盤是否加印刻度尚未確定，文章亦未提及交付日期。",
           "dataPoints": [
-            "定價: 1,000 美元（含稅）",
-            "限量: 每款 150 枚（共兩款）",
-            "錶徑: 36mm",
-            "厚度: 8.25mm（機械版 Modello Cinque 為 11.05mm）",
-            "防水: 300 米",
-            "機芯: Ronda 1013 石英（8 石，電池壽命約 40 個月）",
-            "拍賣成交價: 13,790 美元（TimeForArt 同平臺前作）"
+            "價格: 70,000 歐元",
+            "產量: 100 枚（文章另稱黃金或玫瑰金 25 枚、鉑金 50 枚；25 枚是否每種金殼未明確）",
+            "直徑: 38.7 毫米",
+            "厚度: 11.8 毫米（含 3 毫米拱形錶鏡）",
+            "動力儲存: 72 小時",
+            "振頻: 2.5 Hz"
           ],
-          "publishedAt": "2026-12-08T18:00:00Z"
+          "publishedAt": "2026-12-09T18:00:00Z"
         },
         {
-          "title": "NB44 以年費 12,000 美元會員制經營男裝，四年做到八位數字生意",
-          "originalTitle": "The Menswear Brand That Charges a $12,000 Membership Fee",
-          "url": "https://www.vogue.com/article/the-menswear-brand-that-charges-a-dollar12000-membership-fee",
-          "source": "Vogue",
+          "title": "Hublot 與 Jeff Koons 再合作：MP-14 Origin 藍寶石黃金唯一款，定價 120.5 萬美元",
+          "originalTitle": "Introducing: Hublot And Jeff Koons Team Up Again For The MP-14 Origin Pièce Unique",
+          "url": "https://www.hodinkee.com/articles/hublot-mp-14-jeff-koons-origin-piece-unique",
+          "source": "Hodinkee",
           "score": 8.0,
-          "blurb": "高端男裝改以年費會員制運作，對象為少數高消費客戶。",
-          "summary": "比華利山男裝品牌 NB44 由 Nicolas Bijan 於 2022 年創立，以年費 12,000 美元的會員制運作，會員人數為「三位數低位」，分佈 40 個城市，平均每年消費近 10 萬美元。會員每年收到四套由 Bijan 與團隊設計的四季全身造型，入會時另獲一個德國製造的 Collection Case，以綠色陽極氧化鋁、皮革及木材製成，供品牌的白手套速遞服務運送衣物往返。品牌稱西裝訂製由 8,000 美元起、外套由 7,000 美元起，Bijan 表示刻意壓低售價與毛利，結果客戶買得更多。據品牌提供的數字，公司在 2024 年轉虧為盈，2025 年生意額再翻倍，今年預計增長約 50%，四年間做到八位數字規模。NB44 在墨西哥城聖瑞吉斯酒店總統套房舉行首次巡迴展，四日錄得逾 200 萬美元銷售；Bijan 表示 2027 年只會溫和擴張，並以 Hermès 及獨立製錶品牌 F.P. Journe 為參考。",
+          "blurb": "原有藍寶石版本改配黃金鑽石鏈帶，只做一件。",
+          "summary": "Hublot 與 Jeff Koons 再度合作，推出 MP-14 Origin By Jeff Koons High Jewellery（ref. 914.VJ.0100.VX.9941），全球僅此一隻。此版本把原有 MP-14 Origin 的透明藍寶石配鈦金屬改為藍寶石配 18K 黃金，鏈帶鑲 304 顆長方形切割鑽石。錶徑 44mm、厚 20mm，內置 HUB9014 自動上鏈中央飛行陀飛輪，以周邊擺陀上鏈，振頻 3Hz，動力儲存 60 小時。品牌於邁阿密藝術週期間發表，定價 1,205,000 美元，只透過 Hublot 發售。此前的 MP-14 Origin 為 30 只藍寶石版本；Hublot 稱 MP 系列自 2011 年成立以來共有 18 款設計。",
           "dataPoints": [
-            "年費: 12,000 美元",
-            "會員平均年消費: 近 10 萬美元",
-            "會員人數: 三位數低位（分佈 40 個城市，名額設上限）",
-            "西裝訂製起價: 8,000 美元",
-            "外套起價: 7,000 美元",
-            "日本絲質圓領上衣: 1,400 美元",
-            "NovaKnit 鱷魚皮及皮革波鞋: 2,000 美元",
-            "鱷魚皮外套: 135,000 美元（單一客戶訂製）",
-            "墨西哥城巡迴展: 四日逾 200 萬美元銷售",
-            "入會申請: 約 9,000 份（自 2022 年創立以來）",
-            "2026 年增長: 約 50%（品牌稱，比較基準為 2025 年）"
+            "價格: 1,205,000 美元",
+            "限量: 1 只（前作 MP-14 Origin 為 30 只）",
+            "錶徑: 44mm（厚 20mm）",
+            "鑽石: 304 顆長方形切割（鑲於 18K 黃金鏈帶）",
+            "機芯: HUB9014 自動上鏈（中央飛行陀飛輪、周邊擺陀）",
+            "振頻: 3Hz（21,600 vph）",
+            "動力儲存: 60 小時",
+            "防水: 30 米",
+            "MP 系列: 18 款（2011 年成立至今，據品牌）"
           ],
-          "publishedAt": "2026-12-09T05:30:00Z"
+          "publishedAt": "2026-12-09T16:00:00Z"
         },
         {
-          "title": "Julien's 阿布扎比拍賣逾百件米高積遜藏品 個別拍品描述受質疑",
-          "originalTitle": "The Michael Jackson Collectibles Market Is Getting Out of Hand",
-          "url": "https://www.gq.com/story/michael-jackson-auction",
-          "source": "GQ",
+          "title": "Bentley 與 PICANTE 發表「Legacy in Motion」18 件系列及一輛訂製開篷車",
+          "originalTitle": "Bentley and PICANTE Reunite With a One-of-One Convertible and 18-Piece Capsule",
+          "url": "https://hypebeast.com/2026/12/bentley-picante-legacy-in-motion-collaboration-release-info",
+          "source": "Hypebeast",
           "score": 8.0,
-          "blurb": "逾百件米高積遜服飾成交，買家須自行查證來源。",
-          "summary": "Julien's 於 2026 年 12 月在阿布扎比首屆 Celebrity & Pop Culture Experience 拍賣逾 100 件米高積遜物品，包括他在 1983 年 moonwalk 表演所穿的黑色皮鞋及白色亮片手套。首日皮鞋以 89.6 萬美元成交，手套以 153.6 萬美元成交。GQ 稱《Thriller》紅黑皮外套以破紀錄 1,333 萬美元成交，但同一篇又指截稿時出價為 950 萬美元，兩個數字不一致。Julien's 聯合創辦人 Martin Nolan 稱拍賣籌備逾一年，時機配合傳記片《Michael》與 Michael Bush 的《KING OF STYLE II》出版；他亦確認拍品由不同藏家組成，並非直接來自積遜遺產。有收藏者及粉絲平臺要求查證拍品來源、描述與照片配對；Julien's 條款則要買家自行判斷狀況、來源與有效性。",
+          "blurb": "為兩品牌支持者：系列由七件增至十八件，另加一輛訂製開篷車。",
+          "summary": "Bentley 與倫敦品牌 PICANTE 推出「Legacy in Motion」，包括 18 件服裝系列及一輛 one-off Continental GT Speed Convertible，12 月 11 日於 Mayfair 的 Jack Barclay Bentley 亮相，服裝同日於 picante.shop 發售。這是雙方繼 2024 年「The Open Road」七件系列後的再度合作。訂製開篷車以 Midnight Emerald 車身配 Blackline 與 Carbon Fibre Styling 套件、黑色 22 吋 Speed 輪圈，車廂用 Beluga 皮革、Cumbrian Green Dinamica 及 Electric Blue II 儀錶圈。服裝主件為編號 1-of-20 的黑色皮革賽車外套，品牌稱它會隨穿着褪成深 Bentley 綠色；另有綠色 Cabriolet 羽絨外套、條紋針織欖球恤、連帽衛衣、運動褲、圖案 T 恤及羊毛配件。來源未公佈定價。",
           "dataPoints": [
-            "皮鞋成交價: 896,000 美元（1983 年 moonwalk 表演所穿）",
-            "手套成交價: 1,536,000 美元（白色亮片手套）",
-            "《Thriller》外套報道價格: 13,330,000 美元（GQ 稱成交並破紀錄；同文另稱截稿時出價 9,500,000 美元）",
-            "拍品數量: 逾 100 件（Julien's 阿布扎比拍賣）",
-            "拍賣時間: 2026 年 12 月（報道稱本週於阿布扎比舉行）"
+            "服裝系列: 18 件（2024 年前作 7 件）",
+            "賽車皮褸: 20 件（編號發行）",
+            "特別版開篷車: 1 輛",
+            "輪圈: 22 吋",
+            "發售日期: 12 月 11 日"
           ],
-          "publishedAt": "2026-12-08T12:58:33Z"
-        },
-        {
-          "title": "Seiko Presage Japanese Garden 新增兩款三針日期腕錶",
-          "originalTitle": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
-          "url": "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/",
-          "source": "Monochrome Watches",
-          "score": 8.0,
-          "blurb": "為正裝錶買家新增象牙與黑麪兩款，並改用藍寶石水晶。",
-          "summary": "Seiko 為 Presage Japanese Garden 系列新增 HCB012J1 與 HCB013J1 兩款三針日期自動腕錶，分別配象牙色與黑色壓紋錶盤，品牌稱紋理靈感來自日本庭園。兩錶共用 41.7 毫米不鏽鋼錶殼、雙弧藍寶石水晶、五排不鏽鋼鏈帶及 Calibre 4R35 自動機芯，動力儲存約 41 小時。定價為 570 歐元，2027 年 2 月 1 日發售。與同系 Cocktail Time 常用的 Hardlex 相比，新作改用藍寶石水晶，屬系列內的規格調整。",
-          "dataPoints": [
-            "價格: 570 歐元",
-            "直徑: 41.7 毫米",
-            "厚度: 11.7 毫米（Seiko 數據）",
-            "實測厚度: 12.2 毫米（上手量度）",
-            "動力儲存: 約 41 小時",
-            "發售日期: 2027 年 2 月 1 日"
-          ],
-          "publishedAt": "2026-12-09T03:05:51Z"
+          "publishedAt": "2026-12-10T08:01:04Z"
         }
       ]
     },
@@ -120,60 +120,62 @@
       "note": null,
       "items": [
         {
-          "title": "Google 發布 Nano Banana 3 圖像生成模型",
-          "originalTitle": "Nano Banana 3",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "source": "hackernews",
-          "score": 7.0,
-          "blurb": "畫示意圖準確度提升，透明素材可直接砌網頁。",
-          "summary": "Nano Banana 3 是 Google 在官方部落格公佈的圖像生成模型更新，屬 Gemini 系列。據 Hacker News 用戶實測，它在畫示意圖方面明顯改善：有人要求畫「拉鏈式合流」（zipper merge，即兩條車道交替匯入）的交通圖，結果車輛位置合理，而舊版模型常畫成撞車或衝出路面。另有 Google 員工展示同事用此模型生成透明背景圖片，再配合網頁視覺滾動效果製作網站；亦有人做了一個並排比較網站，把同一提示分別交給新舊版本生成再投票。使用方式主要是透過 gemini.google.com 對話介面，在對話中觸發圖像生成。這篇文章沒有交代價格、免費額度、API 或可用的編輯器整合，所以能否在自家產品或工作流程中接入仍未確定。限制方面，有留言指出它在某些精細題材仍然失敗，例如畫「最常見的帆船繩結」時結構錯誤。",
-          "dataPoints": [],
-          "publishedAt": "2026-12-08T17:03:55Z"
-        },
-        {
-          "title": "SPECTER3：Ai2 開源科學論文與專利檢索嵌入模型，最長可讀 32,000 token",
-          "originalTitle": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "url": "https://huggingface.co/blog/allenai/specter3",
+          "title": "Tether AI 開源語音辨識模型 TranscribePsy2：0.6B 與 250M 兩個版本，Apache 2.0 授權，可跑手機亦可跑 GPU",
+          "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
           "source": "Hugging Face Blog",
+          "score": 8.0,
+          "blurb": "免費開放權重，手機都跑得動，但只支援歐洲語言。",
+          "summary": "TranscribePsy2 是 Tether AI Research 推出的開源語音辨識模型系列，以 Apache 2.0 授權釋出，分 0.6B（覆蓋 25 種歐洲語言）與 250M-EU-sub（8 種歐洲語言）兩個版本。你可以用它把手機、手提電腦或工作站的錄音在本機轉成文字，例如會議記錄、字幕與聽寫。用法有兩條路：GGUF 量化檔配合 qvac-fabric-speech.cpp 在 CPU 或手機上跑，或在 NVIDIA GPU 上用 NeMo（PyTorch）或 TensorRT（fast-gpu-asr）跑。權重免費下載，自行架設沒有 API 收費，也沒有使用量上限。主要限制是語言只涵蓋歐洲語言，中文不在名單之內，而且只做整段批次轉錄、不支援即時串流；官方標明供研究及教育用途，準確度數字由官方自行評測、排行榜提交仍在進行中，並非獨立驗證。",
+          "dataPoints": [
+            "授權與費用: Apache 2.0 開放權重，免費下載（無 API 收費）",
+            "模型規模: 627M 參數（0.6B）／254M 參數（250M-EU-sub）",
+            "語言覆蓋: 25 種歐洲語言（0.6B）／8 種歐洲語言（250M-EU-sub）",
+            "GGUF 檔案大小: 411–715 MiB（0.6B）、180–291 MiB（250M-EU-sub），4-bit 至 8-bit 量化",
+            "英文 WER: 5.46（0.6B）、7.26（250M），Open ASR Leaderboard 協定、NeMo beam 4 解碼",
+            "GPU 吞吐: 13,750 RTFx（0.6B 英文，fast-gpu-asr，單張 H100）"
+          ],
+          "publishedAt": "2026-12-10T09:18:08Z"
+        },
+        {
+          "title": "CUGA 新增 Events 與 Channels：開源代理可定時喚醒並回報團隊聊天",
+          "originalTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "score": 8.0,
+          "blurb": "開源代理可定時或由 webhook 喚醒並回報聊天室",
+          "summary": "CUGA 是 IBM 的開源代理框架（agent harness，即負責規劃、執行工具和檢查每一步的運行框架），新增 Events 與 Channels 兩個獨立周邊服務。你可以讓代理按 CRON 時間、webhook 或定期檢查自動醒來，再把結果貼到 Discord、Slack、Telegram、WhatsApp 或 CUGA 網頁聊天。使用方式是 pip install cuga，再按 Events 部署指南啟動服務，並以 YAML 宣告代理、工具和自動化；文章示範的 GitHub Watcher 只讀 GitHub，定時回報 PR、issue 和 star。文章只說它是開源，沒有提供定價或免費額度；示範把所有子代理接到 watsonx.ai 上的 gpt-oss-120b。主要限制是每個自動化目前只是一個觸發加一輪代理執行，未支援跨多個觸發的長流程，而且這是 IBM 的官方博客，沒有獨立評測。",
+          "dataPoints": [
+            "內建 PUSH 觸發器: 42 個（另可接任何 webhook）",
+            "支援聊天頻道: 5 個（Discord、Slack、Telegram、WhatsApp、CUGA web chat）",
+            "Webhook 回報時間: 約 1 分鐘（官方示例；輪詢約 30 分鐘）",
+            "無改動檢查: 少於 2 秒（官方示例，不呼叫模型）",
+            "示範模型: gpt-oss-120b（所有子代理共用，運行於 watsonx.ai）",
+            "安裝指令: pip install cuga（開源）"
+          ],
+          "publishedAt": "2026-12-09T17:04:49Z"
+        },
+        {
+          "title": "Anthropic 將 Messages API 的非同步工具（async tools）正式全面開放",
+          "originalTitle": "Anthropic Makes Async Tools Generally Available in the Messages API - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOW9NRGlPU1h5bkYwTXpnVS1OeXhxM1U3QnhiQzk2alkzR1VSZ2tFb1VhZWZJUThvUUxoTWVVbkhBWFpXR1VkeExoVG4zQTBUTW9DajU5anM2S0o4SEc3Y281MlZCZDIxUUJ1bWFmUGt5WmpBc2x6eGJOQnJNYXJqaUhRYi01S3JPVzZtU1FOMXZrNFk?oc=5",
+          "source": "Anthropic News (Google News)",
           "score": 7.0,
-          "blurb": "免費下載開源權重，即時做論文與專利檢索。",
-          "summary": "SPECTER3 是 Semantic Scholar 團隊（Ai2）開源的嵌入模型系列，專門把科學論文和專利轉成向量，讓搜尋系統按語意距離排序結果。它一次可讀取長達 32,000 token 的整篇文獻，並靠「任務指令」切換用途，例如找相關論文、找文中特定段落，或為專利權利要求找先前技術。Builder 可在 Hugging Face 直接下載四種大小的模型權重、訓練資料和評估程式碼，用 Python 載入後接入自己的文獻搜尋或 RAG（檢索增強生成）流程；同時發佈的 SPECTER-Bench 可自行跑分驗證。權重免費，但官方沒有提供託管 API 或收費方案，算力和向量索引的儲存要自己負擔。主要限制是它專攻科學文獻與專利，不是通用或寫程式用途的升級；文中所有分數均出自團隊自家的 SPECTER-Bench。",
-          "dataPoints": [
-            "模型數目: 4 個（270M、0.6B、4B，另加 late-interaction 0.6B）",
-            "最長輸入: 32,000 tokens（SPECTER2 為 512）",
-            "SPECTER2 下載量: 逾 1,200 萬次（Hugging Face）",
-            "SPECTER-Bench 規模: 11 個訓練任務、28 個開發集、54 個測試集",
-            "排名分數: SPECTER3-base 平均 0.828 nDCG@10，比較 SPECTER2 的 0.721 與 Harrier-0.6B 的 0.792（團隊自家 SPECTER-Bench，54 個測試集）",
-            "檢索召回: SPECTER3-base 平均 82.4% Recall@100，比較 SPECTER2 的 67.1% 與 Harrier-0.6B 的 79.6%（48 個測試集）",
-            "最大模型: SPECTER3-large 平均 83.8% Recall@100，為測試中最高",
-            "價格: 權重免費開源，官方未公佈託管收費",
-            "發佈日期: 2026-12-08"
-          ],
-          "publishedAt": "2026-12-08T20:06:21Z"
+          "blurb": "API 工具呼叫支援非同步長時間任務",
+          "summary": "Anthropic 把 Messages API 中的「非同步工具」（async tools）由測試階段推進至正式全面可用（generally available），即開發者可在工具呼叫流程裡以非同步方式處理耗時較長的工具執行。對自行搭建 agent（會自己決定調用哪些工具的自動化流程）與工具呼叫工作流的獨立開發者來說，這是可直接跟進的 API 層更新。使用方式是經 Messages API 呼叫，在請求的工具設定中採用相關選項，並非另設獨立產品或應用程式。至於收費、免費額度、實際遷移步驟與範例，目前取得的來源只有標題與連結，未有交代，正式接入前應查閱官方文件確認相容性與計費。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-09T21:30:05Z"
         },
         {
-          "title": "GitHub Copilot Fusion：聲稱慳三分一成本自動分配模型，早期用戶指路由不透明",
-          "originalTitle": "Copilot Fusion",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "source": "hackernews",
-          "score": 6.0,
-          "blurb": "交畀 Copilot 自動揀模型慳成本，代價係唔透明。",
-          "summary": "Copilot Fusion 是 GitHub Copilot 內的一項功能，會自動把編碼工作分配到不同模型，用戶不用自己揀模型。對用家來說，好處是「設定一次就唔理」，唔需要逐個任務衡量用貴模型定平模型。使用途徑就是平時的 GitHub Copilot（在 IDE 編輯器內），不是獨立 app、CLI 或對外 API。成本方面，GitHub 聲稱只需約原本三分之一，但這是官方說法，資料中未見具體方案、價格或用量上限。主要限制是路由不透明：早期 HN 用戶報稱它揀哪個模型難以預測、表現不一致，錯誤較多，亦有人指它比直接用單一模型「懶」，唔會將任務做到完成。",
-          "dataPoints": [
-            "聲稱成本：約為原本的三分之一（GitHub 官方說法，未經獨立驗證）"
-          ],
-          "publishedAt": "2026-12-08T17:50:55Z"
-        },
-        {
-          "title": "Intuit 與 Anthropic 宣佈企業可在 Claude 內使用 QuickBooks",
-          "originalTitle": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude - PYMNTS.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQVN4SjZPa3MxZE04UHRxSkVpNXRxTm5hN0FxMUV1dGQ5aEZzN0tNYkc0d0ZMWEd2cjRlMkxZVE8xNkNiMWFGYzFrdDExRlNKdWlIWWlQSFVKbFpXMVhBb3ZzdXAwNVppS25VRkd1U052TlY5ZmRqczBoN29rbm0zbUQtdGlTbnNlRG9nUllscWItR2VwSEZ0V1k5bk91UTlteEl1Vk5ZSTVoWVFsMGxENU5PN1E2YTJMdnJ5ZmE0VHYyM3JMSXkw?oc=5",
+          "title": "Anthropic 在 Claude 加入 Explore 頁面，展示用戶自製 AI 應用",
+          "originalTitle": "Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps - Digital Trends",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkZZS3hVWEE4VjYzVzF2TmFFQ2dZYmRlYlJVQ1AwcnhZMGE2V1dUaWEyaWxUNEZFdUd3ZS13UjVyTlB0b3J6aUxIcGNqVkhMVG4zd19QUmFyN2tHUjZiUF9tS0trNTd1ZUgyV3ZzVzdOdlhGaFlSbnNuMmxDYmlCeVQ5UmZCMndMRHRnNTBldnNzbXhjTEtoU1phbWgtT1JjNEtaZkF5ek9Uak1SbWFZTExPdDdoRnhieEE?oc=5",
           "source": "Anthropic News (Google News)",
           "score": 6.0,
-          "blurb": "在 Claude 對話內使用 QuickBooks，細節待公佈。",
-          "summary": "Intuit 與 Anthropic 宣佈，企業可以在 Claude 內使用 QuickBooks；亦即把這套會計軟件接入 Claude 的對話介面。這代表用家理論上可在 Claude 內處理與帳目、財務相關的工作，但公佈內容沒有說明具體可以做哪些操作。使用途徑同樣未交代：未知是透過 Claude 應用程式、API 還是其他方式，也未提及連接或授權步驟。收費與免費額度未公佈，未知是否需要 QuickBooks 訂閱或 Claude 的付費方案。主要限制是資料不足：沒有推出日期、適用地區、權限範圍與定價，實際可用性仍待官方進一步說明。",
+          "blurb": "可瀏覽他人自製 Claude 應用，細節未明。",
+          "summary": "Anthropic 在 Claude（該公司的 AI 助理）內新增一個 Explore 頁面，用來展示用戶自行製作的 AI 應用，即用 Claude 搭建出來的小工具；消息由 Digital Trends 報道。對開發者來說，這類頁面的用途是觀摩別人的作品、找靈感，同時也可能成為自己作品被人發現的入口。使用方式應該是在 Claude 介面內直接瀏覽，毋須另裝工具，但報道沒有說明具體入口位置。收費、免費額度、地區可用範圍，以及開發者實際如何提交或發佈作品，目前全部未有交代。最大限制是資訊不足：能否上架、審核標準、是否另收費均未確認，現階段只宜當作「知道有這回事」，未足以據此規劃。",
           "dataPoints": [],
-          "publishedAt": "2026-12-08T16:47:31Z"
+          "publishedAt": "2026-12-10T05:24:10Z"
         }
       ]
     },
@@ -185,109 +187,55 @@
       "note": null,
       "items": [
         {
-          "title": "伊朗冬季天然氣缺口 250 MMcm/d；卡塔爾 32 mtpa LNG 擴建延期",
-          "originalTitle": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html",
-          "source": "OilPrice.com",
-          "score": 9.0,
-          "blurb": "伊朗冬季天然氣缺口 250 MMcm/d，約 25% 產能受損",
-          "summary": "伊朗石油部長 Hamid Bovard 表示，伊朗冬季天然氣缺口達 250 MMcm/d，戰爭破壞令約 25% 產能消失，並拖累習慣進口伊朗天然氣的伊拉克電力前景。卡塔爾 North Field South 及 West 合共 32 mtpa、四條新產線因設備交付延誤推遲投產；North Field East 仍預計 2027 年上半年開始生產。QatarEnergy 計劃 2031 年前將 LNG 船隊由 75 艘增至約 200 艘，未來五年每三週接收一艘新船，相當於全球預期交付量約 30%。同篇報道指 ICE Brent 跌破 90 美元/桶，因德國工業生產跌至 2020 年 5 月以來最低、中國國內燃料需求下降，以及聯儲局 12 月 9 日加息預期升溫。",
-          "dataPoints": [
-            "伊朗天然氣缺口: 250 MMcm/d（冬季；戰爭破壞令約 25% 產能消失）",
-            "卡塔爾 LNG 擴建: 32 mtpa 推遲（North Field South 及 West 四條產線；North Field East 維持 2027 年上半年投產）",
-            "QatarEnergy LNG 船隊: 約 200 艘（2031 年；現為 75 艘）",
-            "Brent: 跌破 90 美元/桶（2027 年需求展望轉差）",
-            "沙特 Arab Light 1 月官方售價: 較 Oman/Dubai 均值折讓 8 美元/桶（所有亞洲等級下調 1 美元/桶，紀錄最低）",
-            "中國原油進口: 12.24 million b/d（11 月；較 10 月 9.88 million b/d 增 24%）",
-            "中國原油庫存: 增 11-12 million barrels（11 月；六個月連續下降後首次）",
-            "中國進口伊朗原油: 225,000 b/d（11 月）",
-            "俄羅斯海運柴油出口: 436,000 b/d（11 月；較 10 月增 42%，五個月高位）",
-            "埃及 Sidi Kerir 待裝原油: 逾 8 million barrels（11 月 30 日暫停裝載）",
-            "Trafigura 利潤: 83.4 億美元（2026 年 1-9 月；去年同期 26.7 億美元）"
-          ],
-          "publishedAt": "2026-12-08T16:30:00Z"
-        },
-        {
-          "title": "歐盟儲氣降至 61%、德國僅 47%，遠低於 90% 法定目標",
-          "originalTitle": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
-          "url": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
-          "source": "OilPrice.com",
-          "score": 8.0,
-          "blurb": "歐盟儲氣降至 61%，較 10 月底高峯 76% 少 15 個百分點",
-          "summary": "歐盟天然氣庫存已由 10 月底高峯的平均 76% 降至目前平均 61%，德國更低至 47%，遠低於 12 月 1 日 90% 的法定目標（特殊情況可放寬至 80%）。據 Gas Infrastructure Europe 數據，今夏秋補庫最高只做到 76%，未能達標，主因是中東 LNG 供應衝擊下現貨價格高於遠期，形成深度逆價差，令進口商及交易商缺乏持貨意欲，德國等政府需催促或直接指令國營進口商提高庫存。歐盟委員會建議讓 2027 年底屆滿的強制儲氣目標不再延續，改由市場價格訊號主導補庫。供應面方面，霍爾木茲海峽中斷令原本經該海峽的卡塔爾及阿聯酋貨源、約佔全球 LNG 流量 20% 消失，卡塔爾逾三分之二 LNG 流量仍受阻；11 月美國 LNG 出口創歷史新高，歐洲吸納約 77%。儲氣量通常僅相當於歐盟冬季消費的 25-30%，意味今冬及明年 3 月底補庫前，歐洲更倚重 LNG 現貨，並須面對 2027 年 1 月 1 日生效的俄羅斯 LNG 進口禁令。",
-          "dataPoints": [
-            "歐盟平均儲氣水平: 61%（10 月底高峯 76%）",
-            "德國儲氣水平: 47%",
-            "歐盟儲氣目標: 90%（特殊情況 80%），12 月 1 日截止",
-            "儲氣佔歐盟冬季消費比重: 25-30%",
-            "經霍爾木茲海峽中斷的全球 LNG 流量: 約 20%（卡塔爾及阿聯酋）",
-            "卡塔爾 LNG 流量: 逾三分之二仍受阻",
-            "美國 LNG 出口: 11 月創歷史新高，歐洲佔約 77%",
-            "歐盟強制儲氣目標: 建議於 2027 年底屆滿",
-            "俄羅斯 LNG 進口禁令: 2027 年 1 月 1 日生效"
-          ],
-          "publishedAt": "2026-12-08T23:00:00Z"
-        },
-        {
-          "title": "Stanford 報告：加國 LNG 出口或推阿省氣價至 C$3.30–4.95，上限僅及 Henry Hub",
-          "originalTitle": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
-          "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
-          "source": "OilPrice.com",
+          "title": "EIA：2027年美國LNG出口均值19.2 Bcf/d，按年增約8%",
+          "originalTitle": "US LNG Exports Seen Surging in 2027 as 3 New Terminals Add Feedgas Demand",
+          "url": "https://naturalgasintel.com/news/us-lng-exports-seen-surging-in-2027-as-3-new-terminals-add-feedgas-demand/",
+          "source": "Natural Gas Intelligence",
           "score": 7.0,
-          "blurb": "阿省氣價 C$1.65，LNG 出口或推高至 C$3.30–4.95",
-          "summary": "Centre for Future Work 經濟學家 Jim Stanford 報告估算，六個西岸 LNG 項目若全部投產，阿爾伯塔氣價將由今年 C$1.65/Mcf 升至 C$3.30–4.95；上限僅大約與 Henry Hub 持平，遠低於亞洲水平。以上限計，住戶年度氣費將增加 C$10 億至 19 億；目前阿省氣價不足美國價格一半、約為亞洲買家支付 LNG 價格的二十分之一。機制在於氣源調配：加拿大去年產量創 21.29 Bcf/d，11 月 17 日約 5.9 Bcf/d 經管道南下美國，六個項目 6.32 Bcf/d 的出口量可從這部分氣源抽取，理論上不動用國內用氣；澳洲東岸因無管道出口可調，氣價自 2015 年昆士蘭開始出口以來已升三倍。對比之下，美國每日約 20.9 Bcf/d 送抵出口終端，11 月中 Henry Hub 報 3.20 美元/mmBtu，東北亞 30 餘美元、歐洲 29.50，Henry Hub 自 2016 年僅升約三分之一。風險落在聯邦 2040 年目標：出口 13.2 Bcf/d，逾現時管道南下氣量兩倍；加拿大 2030 年料約有 3,300 萬噸/年 LNG 產能，Wood Mackenzie 指仍遠低於 1 億噸目標。",
+          "blurb": "LNG出口2027年均值19.2 Bcf/d，按年增約8%",
+          "summary": "EIA 12月短期能源展望預測，2027年美國LNG出口均值19.2 Bcf/d，較2026年增約8%，並於第四季升至21.5 Bcf/d的高位。增量主要來自三座墨西哥灣沿岸終端投產：NextDecade旗下Rio Grande首條生產線於第二季、Venture Global旗下CP2約7月、Sempra旗下Port Arthur於2027年底前後。EIA同時預測Henry Hub 2027年均價2.91美元/mmBtu，低於2026年的3.42美元/mmBtu，原因是美國產量增長壓低價格。上述數字均為預測，非實際數據。",
           "dataPoints": [
-            "阿爾伯塔氣價（今年）: C$1.65/Mcf（六個西岸 LNG 項目情境 C$3.30–4.95）",
-            "住戶氣費影響: 每年增 C$10 億–19 億（Stanford 估算，按上限情境）",
-            "加拿大產量（去年）: 21.29 Bcf/d（紀錄高位）",
-            "管道輸往美國: 約 5.9 Bcf/d（11 月 17 日）",
-            "六個項目 LNG 出口: 6.32 Bcf/d（對比 5.9 Bcf/d 南下管道氣量，僅略高）",
-            "聯邦 2040 出口目標: 13.2 Bcf/d（逾現時管道南下氣量兩倍）",
-            "LNG Canada 現有運力: 約 1.8 Bcf/d（不足加國產量十分一）",
-            "美國 LNG 出口送氣量: 約 20.9 Bcf/d",
-            "東北亞現貨 LNG: 30 餘美元/MMBtu（11 月中）",
-            "歐洲氣價: 29.50 美元/MMBtu（11 月中）",
-            "Henry Hub: 3.20 美元/mmBtu（11 月中；自 2016 年升約三分之一）",
-            "澳洲東岸氣價: 自 2015 年升三倍（昆士蘭開始出口 LNG）",
-            "加拿大 LNG 產能（2030 預計）: 約 3,300 萬噸/年（Wood Mackenzie 指遠低於 1 億噸目標）",
-            "Tourmaline 指數掛鈎銷售: 2026 年平均 213,000 MMBtu/d（2028 年底升至 333,000）",
-            "Canadian Natural 收購 Advantage Energy: C$25.3 億"
+            "LNG出口均值: 19.2 Bcf/d（2027年，EIA預測）",
+            "出口增幅: 約 +8%（2027年對2026年）",
+            "LNG出口峯值: 21.5 Bcf/d（2027年第四季）",
+            "Henry Hub均價: 2.91 美元/mmBtu（2027年預測）",
+            "Henry Hub均價: 3.42 美元/mmBtu（2026年預測）",
+            "Rio Grande首條生產線: 2027年第二季開始生產（NextDecade）",
+            "CP2 LNG: 約2027年7月（Venture Global）",
+            "Port Arthur: 2027年底前後（Sempra）"
           ],
-          "publishedAt": "2026-12-09T01:00:00Z"
+          "publishedAt": "2026-12-09T19:01:00Z"
         },
         {
-          "title": "1月Henry Hub期氣收3.477美元 較第二季均值低逾1美元",
-          "originalTitle": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
-          "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-a-Record-El-Nio-Warms-the-Winter.html",
-          "source": "OilPrice.com",
+          "title": "NNG Carlton South 12 月 23 日增 0.05 Bcf/d 至 0.31；Ventura 2027 年 1 月溢價 1.528 美元/MMBtu",
+          "originalTitle": "NNG Capacity Restoration Critical as Ventura-Michigan Price Spread Signals Flow Risk",
+          "url": "https://naturalgasintel.com/news/nng-capacity-restoration-critical-as-ventura-michigan-price-spread-signals-flow-risk/",
+          "source": "Natural Gas Intelligence",
           "score": 7.0,
-          "blurb": "1月Henry Hub氣價3.477美元，低次季均值逾1美元",
-          "summary": "1月Henry Hub期貨12月7日收3.477美元/mmBtu，較同一合約第二季平均的4.55美元低逾1美元，暖冬預期已部分定價。天氣依據是：WMO指本輪厄爾尼諾為1950年有紀錄以來最強、幾乎確定持續至3月；11月下旬美國降雪季僅為平均的51%；UBS預測東北部及北部平原較正常高1.5至3°C。需求集中度高，東北部與上中西部佔上個冬季約44.9 Bcf/d住宅及商業天然氣需求的近67%。歐洲情況相反，12月6日庫存61%，低於一年前的74%，TTF本週跌破每兆瓦時80歐元、為10月初以來首次，但仍接近去年冬季價格的三倍。供應端已有回應：EQT第三季策略性減產21 Bcfe，Cheniere於11月30日就Sabine Pass第七條產線（峯值約6 Mtpa）作出最終投資決定。",
+          "blurb": "Carlton South 產能增 0.05 至 0.31 Bcf/d，Ventura 1 月溢價 1.528",
+          "summary": "Northern Natural Gas（NNG）在最新 force majeure 通告中表示，Carlton 地區臨時壓縮設施預計於 12 月 23 日投運，Carlton South 接收容量將增加 0.05 Bcf/d，回復至正常水平 0.31 Bcf/d。定價方面，NGI Forward Look 顯示，截至週二交易日，2027 年 1 月 Northern Natural Ventura 合約較 Michigan Consolidated 溢價 1.528 美元/MMBtu。Entropic Analytics 於 11 月 17 日至 12 月 8 日的流量數據顯示，Carlton South 接收量只在 Ventura 現貨價高於 Michigan Consolidated 時才達到容量上限，反映流量受價差牽引。NGI 分析認為，復產量僅 0.05 Bcf/d，對整體供需平衡的影響有限，重點在於價差所反映的流量風險，而非總量收緊。",
           "dataPoints": [
-            "Henry Hub 1月期貨: 3.477 美元/mmBtu（12月7日收盤；第二季同合約均值 4.55）",
-            "美國降雪季進度: 平均的 51%（11月下旬）",
-            "歐盟天然氣庫存: 61%（12月6日；一年前 74%）",
-            "TTF: 跌破 80 歐元/MWh（10月初以來首次；仍近去年冬季三倍）",
-            "住宅及商業天然氣需求: 約 44.9 Bcf/d（上個冬季；東北部及上中西部佔近 67%）",
-            "EQT 策略性減產: 21 Bcfe（第三季）",
-            "EQT 調整後每股盈利: 0.42 美元（去年同期 0.52）",
-            "EQT 淨債務: 55 億美元（去年底 77 億）",
-            "EQT 2027年首季對沖: 約 62 百萬 dekatherm（截至10月20日）",
-            "Cheniere Sabine Pass 第七條產線: 峯值約 6 Mtpa（11月30日 FID）",
-            "Cheniere 2026 EBITDA 指引: 87.5 億至 92.5 億美元（連續第三季上調）",
-            "Cheniere 第三季調整後每股盈利: 3.62 美元（市場預期 4.20）",
-            "Cheniere 第三季收入: 61.7 億美元（+39%；188 船紀錄）",
-            "Kinder Morgan 第三季淨利: 7.64 億美元（紀錄）",
-            "Kinder Morgan 全年調整後 EBITDA: 較 86 億美元預算高逾 6%",
-            "Kinder Morgan 項目儲備: 144 億美元（紀錄；天然氣 132 億）",
-            "Star Group 2027財年天氣對沖: 1,250 萬美元（去年 500 萬美元對沖錄虧損）",
-            "Star Group 調整後 EBITDA: 1.524 億美元（該年較上年冷 11.5%，銷量 +2.7%）",
-            "Peabody 第三季每股虧損: 0.27 美元（遜於預期）",
-            "Peabody 海運煤實現價: 100.37 美元/出口噸（一年前 76.54）",
-            "Peabody 第四季出口銷量指引: 250 萬至 270 萬噸（其中約 240 萬噸未定價）",
-            "印度燃煤電廠庫存: 191 座中 100 座曾處臨界低位（10月）"
+            "Carlton South 接收容量: 0.31 Bcf/d（12 月 23 日恢復，增 0.05 Bcf/d）",
+            "Ventura 2027 年 1 月合約: 較 Michigan Consolidated 溢價 1.528 美元/MMBtu（NGI Forward Look）",
+            "Carlton South 流量: 11 月 17 日至 12 月 8 日僅在 Ventura 現貨價高於 Michigan Consolidated 時達容量（Entropic Analytics）",
+            "整體供應影響: NGI 分析指復產量小，影響有限"
           ],
-          "publishedAt": "2026-12-08T22:00:00Z"
+          "publishedAt": "2026-12-09T14:30:00Z"
+        },
+        {
+          "title": "卡塔爾北田南、西液化項目延期，合計 32 Mt/y 產能時程未定",
+          "originalTitle": "Hormuz Constraints Delay Qatar’s North Field South, West LNG Expansion Projects",
+          "url": "https://naturalgasintel.com/news/hormuz-constraints-delay-qatars-north-field-south-west-lng-expansion-projects/",
+          "source": "Natural Gas Intelligence",
+          "score": 6.0,
+          "blurb": "北田南、西項目延期，合共 32 Mt/y 產能未定新時程",
+          "summary": "卡塔爾能源（QatarEnergy）的 North Field South（NFS）與 North Field West（NFW）液化項目延期，兩者合計設計產能 32 Mt/y；行政總裁 Saad Sherida Al-Kaabi 公佈上述消息，但未交代原定時間表、延期幅度或新的投產日期。North Field East（NFE）首條液化列車仍按計劃於明年上半年（即 2027 年上半年）投產。報道亦提到 Golden Pass 項目預計於 2027 年完成。由於來源未提供受影響產能的 Bcf/d 換算，亦未提供新增供應的逐季分佈，對全球 LNG 平衡的實際影響仍不確定。",
+          "dataPoints": [
+            "延期項目合計產能: 32 Mt/y（NFS 與 NFW 合計，新時程未公佈）",
+            "North Field East 首條液化列車: 2027 年上半年投產（按既定時間表，維持不變）",
+            "Golden Pass: 2027 年完成（QatarEnergy 預期）"
+          ],
+          "publishedAt": "2026-12-09T19:43:00Z"
         }
       ]
     }
@@ -391,8 +339,8 @@
     }
   ],
   "usage": {
-    "input": 306601,
-    "output": 170117,
-    "total": 476718
+    "input": 287144,
+    "output": 139176,
+    "total": 426320
   }
 }

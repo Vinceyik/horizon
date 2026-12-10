@@ -1,0 +1,346 @@
+{
+  "generatedAt": "2026-12-10T18:27:18+08:00",
+  "date": "2026-12-10",
+  "language": "zh-Hant",
+  "totalFetched": 218,
+  "selected": 12,
+  "groups": [
+    {
+      "id": "fashion",
+      "name": "時尚與精品",
+      "overview": "",
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "戴安娜王妃「復仇裙」於蘇富比紐約以 720 萬美元成交，創服裝拍賣紀錄",
+          "originalTitle": "Princess Diana's Iconic \"Revenge Dress\" Sells for a Record $7.2 Million USD at Sotheby’s",
+          "url": "https://hypebeast.com/2026/12/princess-diana-revenge-dress-record-7-2-million-usd-sale-sothebys-auction",
+          "source": "Hypebeast",
+          "score": 9.0,
+          "blurb": "原藏家後人釋出，由機構投得作收藏。",
+          "summary": "戴安娜王妃於1994年穿着的黑色絲質晚裝，由希臘設計師 Christina Stambolian 設計，2026年12月9日在蘇富比紐約以720萬美元（550萬英鎊）成交，價格包含買家傭金；槌價為580萬美元。拍前估價為15萬至30萬美元，成交價達估價上限的24倍。蘇富比稱這是拍賣史上最高價的服裝，亦是最貴的戴安娜衣物。競投歷時約15分鐘，逾10名買家經電話、網上及現場出價，最終由一間未公開身分的機構投得，並同時獲得一本1997年由戴安娜與 Stambolian 簽名的拍賣目錄。部分收益將捐予 NHS Lothian Charity，用於皇家愛丁堡醫院。",
+          "dataPoints": [
+            "成交價: 720 萬美元（含買家傭金，另報 550 萬英鎊）",
+            "槌價: 580 萬美元",
+            "估價: 15 萬至 30 萬美元（成交價為上限 24 倍）",
+            "1997 年佳士得成交價: 7.4 萬美元",
+            "拍賣日期: 2026 年 12 月 9 日",
+            "競投時長: 約 15 分鐘（逾 10 名競投者）",
+            "裙長: 約 30 吋",
+            "製作工時: 兩名裁縫逾 60 小時（據報成本 900 英鎊）"
+          ],
+          "publishedAt": "2026-12-10T08:16:23Z"
+        },
+        {
+          "title": "Greubel Forsey Nano Foudroyante 鈦金屬版：37.9mm 錶殼、定價 CHF 490,000",
+          "originalTitle": "Introducing: Greubel Forsey’s Innovative Nano Foudroyante, Now In Titanium",
+          "url": "https://www.hodinkee.com/articles/greubel-forseys-innovative-nano-foudroyante-now-in-titanium",
+          "source": "Hodinkee",
+          "score": 8.0,
+          "blurb": "由白 K 金改為鈦金屬，針對想要 37.9mm 小錶徑的買家。",
+          "summary": "Greubel Forsey 為 Nano Foudroyante 推出鈦金屬版本，在 37.9mm 錶殼內裝配 60 秒 foudroyante 陀飛輪與飛返計時。此前，該技術先見於白 K 金與鉭金屬的 Experimental Watch Technology 版本，其後再用於白 K 金限量版；今次是首次改以鈦金屬製作外殼。手動上鏈機芯直徑 31.6mm、厚 9.4mm，在計時運行下動力儲備為 24 小時；錶殼厚 10.49mm，連拱形藍寶石水晶則為 14.34mm。定價 CHF 490,000（未稅），供應情況為「on request」，文章發表日為 2026 年 12 月 9 日。品牌稱此 foudroyante 機構只佔傳統做法約十分之一空間，動力消耗少 1,800 倍，並以 LIGA 製齒輪組帶動與擒縱輪同軸的輪系，而不是把 foudroyante 直接接上擒縱輪。此版本並非限量版，品牌預計每年交付約 10 至 12 隻。",
+          "dataPoints": [
+            "價格: CHF 490,000（未稅）",
+            "錶殼直徑: 37.9mm（含錶圈 38.3mm）",
+            "錶殼厚度: 10.49mm（連拱形藍寶石水晶 14.34mm）",
+            "機芯直徑／厚度: 31.6mm／9.4mm",
+            "動力儲備: 24 小時（計時運行時）",
+            "振頻: 21,600 vph（3Hz）",
+            "寶石數: 53",
+            "防水: 30 米",
+            "預計年產量: 10 至 12 隻（品牌預測）",
+            "發表日期: 2026 年 12 月 9 日"
+          ],
+          "publishedAt": "2026-12-09T20:00:00Z"
+        },
+        {
+          "title": "Rémy Cools Chronomètre d'Atelier：70,000 歐元、100 枚、38.7 毫米",
+          "originalTitle": "Hands-On: Rémy Cools' Chronomètre d'Atelier",
+          "url": "https://www.hodinkee.com/articles/remy-cools-montre-datelier",
+          "source": "Hodinkee",
+          "score": 8.0,
+          "blurb": "品牌第二款三針錶，100 枚分配數字未一致。",
+          "summary": "Rémy Cools 的第二款型號 Chronomètre d'Atelier 是一款 38.7 毫米三針錶，定價 70,000 歐元，於新加坡 IAMWATCH 展出。錶盤為品牌首款自製，機芯採法國古典風格、手工修飾，幾乎所有零件自家製造，動力儲存 72 小時，振頻 2.5 Hz。計劃產量 100 枚，錶殼分黃金、玫瑰金及鉑金；文章稱黃金或玫瑰金 25 枚、鉑金 50 枚，但未清楚說明 25 枚是每種金殼還是合計，與 100 枚總數的關係有歧義。Cools 表示希望送交 Besançon 天文臺測試，以正式取得 chronometer 認證；最終錶盤是否加印刻度尚未確定，文章亦未提及交付日期。",
+          "dataPoints": [
+            "價格: 70,000 歐元",
+            "產量: 100 枚（文章另稱黃金或玫瑰金 25 枚、鉑金 50 枚；25 枚是否每種金殼未明確）",
+            "直徑: 38.7 毫米",
+            "厚度: 11.8 毫米（含 3 毫米拱形錶鏡）",
+            "動力儲存: 72 小時",
+            "振頻: 2.5 Hz"
+          ],
+          "publishedAt": "2026-12-09T18:00:00Z"
+        },
+        {
+          "title": "Hublot 與 Jeff Koons 再合作：MP-14 Origin 藍寶石黃金唯一款，定價 120.5 萬美元",
+          "originalTitle": "Introducing: Hublot And Jeff Koons Team Up Again For The MP-14 Origin Pièce Unique",
+          "url": "https://www.hodinkee.com/articles/hublot-mp-14-jeff-koons-origin-piece-unique",
+          "source": "Hodinkee",
+          "score": 8.0,
+          "blurb": "原有藍寶石版本改配黃金鑽石鏈帶，只做一件。",
+          "summary": "Hublot 與 Jeff Koons 再度合作，推出 MP-14 Origin By Jeff Koons High Jewellery（ref. 914.VJ.0100.VX.9941），全球僅此一隻。此版本把原有 MP-14 Origin 的透明藍寶石配鈦金屬改為藍寶石配 18K 黃金，鏈帶鑲 304 顆長方形切割鑽石。錶徑 44mm、厚 20mm，內置 HUB9014 自動上鏈中央飛行陀飛輪，以周邊擺陀上鏈，振頻 3Hz，動力儲存 60 小時。品牌於邁阿密藝術週期間發表，定價 1,205,000 美元，只透過 Hublot 發售。此前的 MP-14 Origin 為 30 只藍寶石版本；Hublot 稱 MP 系列自 2011 年成立以來共有 18 款設計。",
+          "dataPoints": [
+            "價格: 1,205,000 美元",
+            "限量: 1 只（前作 MP-14 Origin 為 30 只）",
+            "錶徑: 44mm（厚 20mm）",
+            "鑽石: 304 顆長方形切割（鑲於 18K 黃金鏈帶）",
+            "機芯: HUB9014 自動上鏈（中央飛行陀飛輪、周邊擺陀）",
+            "振頻: 3Hz（21,600 vph）",
+            "動力儲存: 60 小時",
+            "防水: 30 米",
+            "MP 系列: 18 款（2011 年成立至今，據品牌）"
+          ],
+          "publishedAt": "2026-12-09T16:00:00Z"
+        },
+        {
+          "title": "Bentley 與 PICANTE 發表「Legacy in Motion」18 件系列及一輛訂製開篷車",
+          "originalTitle": "Bentley and PICANTE Reunite With a One-of-One Convertible and 18-Piece Capsule",
+          "url": "https://hypebeast.com/2026/12/bentley-picante-legacy-in-motion-collaboration-release-info",
+          "source": "Hypebeast",
+          "score": 8.0,
+          "blurb": "為兩品牌支持者：系列由七件增至十八件，另加一輛訂製開篷車。",
+          "summary": "Bentley 與倫敦品牌 PICANTE 推出「Legacy in Motion」，包括 18 件服裝系列及一輛 one-off Continental GT Speed Convertible，12 月 11 日於 Mayfair 的 Jack Barclay Bentley 亮相，服裝同日於 picante.shop 發售。這是雙方繼 2024 年「The Open Road」七件系列後的再度合作。訂製開篷車以 Midnight Emerald 車身配 Blackline 與 Carbon Fibre Styling 套件、黑色 22 吋 Speed 輪圈，車廂用 Beluga 皮革、Cumbrian Green Dinamica 及 Electric Blue II 儀錶圈。服裝主件為編號 1-of-20 的黑色皮革賽車外套，品牌稱它會隨穿着褪成深 Bentley 綠色；另有綠色 Cabriolet 羽絨外套、條紋針織欖球恤、連帽衛衣、運動褲、圖案 T 恤及羊毛配件。來源未公佈定價。",
+          "dataPoints": [
+            "服裝系列: 18 件（2024 年前作 7 件）",
+            "賽車皮褸: 20 件（編號發行）",
+            "特別版開篷車: 1 輛",
+            "輪圈: 22 吋",
+            "發售日期: 12 月 11 日"
+          ],
+          "publishedAt": "2026-12-10T08:01:04Z"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI 前沿",
+      "overview": "",
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "Tether AI 開源語音辨識模型 TranscribePsy2：0.6B 與 250M 兩個版本，Apache 2.0 授權，可跑手機亦可跑 GPU",
+          "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "score": 8.0,
+          "blurb": "免費開放權重，手機都跑得動，但只支援歐洲語言。",
+          "summary": "TranscribePsy2 是 Tether AI Research 推出的開源語音辨識模型系列，以 Apache 2.0 授權釋出，分 0.6B（覆蓋 25 種歐洲語言）與 250M-EU-sub（8 種歐洲語言）兩個版本。你可以用它把手機、手提電腦或工作站的錄音在本機轉成文字，例如會議記錄、字幕與聽寫。用法有兩條路：GGUF 量化檔配合 qvac-fabric-speech.cpp 在 CPU 或手機上跑，或在 NVIDIA GPU 上用 NeMo（PyTorch）或 TensorRT（fast-gpu-asr）跑。權重免費下載，自行架設沒有 API 收費，也沒有使用量上限。主要限制是語言只涵蓋歐洲語言，中文不在名單之內，而且只做整段批次轉錄、不支援即時串流；官方標明供研究及教育用途，準確度數字由官方自行評測、排行榜提交仍在進行中，並非獨立驗證。",
+          "dataPoints": [
+            "授權與費用: Apache 2.0 開放權重，免費下載（無 API 收費）",
+            "模型規模: 627M 參數（0.6B）／254M 參數（250M-EU-sub）",
+            "語言覆蓋: 25 種歐洲語言（0.6B）／8 種歐洲語言（250M-EU-sub）",
+            "GGUF 檔案大小: 411–715 MiB（0.6B）、180–291 MiB（250M-EU-sub），4-bit 至 8-bit 量化",
+            "英文 WER: 5.46（0.6B）、7.26（250M），Open ASR Leaderboard 協定、NeMo beam 4 解碼",
+            "GPU 吞吐: 13,750 RTFx（0.6B 英文，fast-gpu-asr，單張 H100）"
+          ],
+          "publishedAt": "2026-12-10T09:18:08Z"
+        },
+        {
+          "title": "CUGA 新增 Events 與 Channels：開源代理可定時喚醒並回報團隊聊天",
+          "originalTitle": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "score": 8.0,
+          "blurb": "開源代理可定時或由 webhook 喚醒並回報聊天室",
+          "summary": "CUGA 是 IBM 的開源代理框架（agent harness，即負責規劃、執行工具和檢查每一步的運行框架），新增 Events 與 Channels 兩個獨立周邊服務。你可以讓代理按 CRON 時間、webhook 或定期檢查自動醒來，再把結果貼到 Discord、Slack、Telegram、WhatsApp 或 CUGA 網頁聊天。使用方式是 pip install cuga，再按 Events 部署指南啟動服務，並以 YAML 宣告代理、工具和自動化；文章示範的 GitHub Watcher 只讀 GitHub，定時回報 PR、issue 和 star。文章只說它是開源，沒有提供定價或免費額度；示範把所有子代理接到 watsonx.ai 上的 gpt-oss-120b。主要限制是每個自動化目前只是一個觸發加一輪代理執行，未支援跨多個觸發的長流程，而且這是 IBM 的官方博客，沒有獨立評測。",
+          "dataPoints": [
+            "內建 PUSH 觸發器: 42 個（另可接任何 webhook）",
+            "支援聊天頻道: 5 個（Discord、Slack、Telegram、WhatsApp、CUGA web chat）",
+            "Webhook 回報時間: 約 1 分鐘（官方示例；輪詢約 30 分鐘）",
+            "無改動檢查: 少於 2 秒（官方示例，不呼叫模型）",
+            "示範模型: gpt-oss-120b（所有子代理共用，運行於 watsonx.ai）",
+            "安裝指令: pip install cuga（開源）"
+          ],
+          "publishedAt": "2026-12-09T17:04:49Z"
+        },
+        {
+          "title": "Anthropic 將 Messages API 的非同步工具（async tools）正式全面開放",
+          "originalTitle": "Anthropic Makes Async Tools Generally Available in the Messages API - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOW9NRGlPU1h5bkYwTXpnVS1OeXhxM1U3QnhiQzk2alkzR1VSZ2tFb1VhZWZJUThvUUxoTWVVbkhBWFpXR1VkeExoVG4zQTBUTW9DajU5anM2S0o4SEc3Y281MlZCZDIxUUJ1bWFmUGt5WmpBc2x6eGJOQnJNYXJqaUhRYi01S3JPVzZtU1FOMXZrNFk?oc=5",
+          "source": "Anthropic News (Google News)",
+          "score": 7.0,
+          "blurb": "API 工具呼叫支援非同步長時間任務",
+          "summary": "Anthropic 把 Messages API 中的「非同步工具」（async tools）由測試階段推進至正式全面可用（generally available），即開發者可在工具呼叫流程裡以非同步方式處理耗時較長的工具執行。對自行搭建 agent（會自己決定調用哪些工具的自動化流程）與工具呼叫工作流的獨立開發者來說，這是可直接跟進的 API 層更新。使用方式是經 Messages API 呼叫，在請求的工具設定中採用相關選項，並非另設獨立產品或應用程式。至於收費、免費額度、實際遷移步驟與範例，目前取得的來源只有標題與連結，未有交代，正式接入前應查閱官方文件確認相容性與計費。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-09T21:30:05Z"
+        },
+        {
+          "title": "Anthropic 在 Claude 加入 Explore 頁面，展示用戶自製 AI 應用",
+          "originalTitle": "Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps - Digital Trends",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkZZS3hVWEE4VjYzVzF2TmFFQ2dZYmRlYlJVQ1AwcnhZMGE2V1dUaWEyaWxUNEZFdUd3ZS13UjVyTlB0b3J6aUxIcGNqVkhMVG4zd19QUmFyN2tHUjZiUF9tS0trNTd1ZUgyV3ZzVzdOdlhGaFlSbnNuMmxDYmlCeVQ5UmZCMndMRHRnNTBldnNzbXhjTEtoU1phbWgtT1JjNEtaZkF5ek9Uak1SbWFZTExPdDdoRnhieEE?oc=5",
+          "source": "Anthropic News (Google News)",
+          "score": 6.0,
+          "blurb": "可瀏覽他人自製 Claude 應用，細節未明。",
+          "summary": "Anthropic 在 Claude（該公司的 AI 助理）內新增一個 Explore 頁面，用來展示用戶自行製作的 AI 應用，即用 Claude 搭建出來的小工具；消息由 Digital Trends 報道。對開發者來說，這類頁面的用途是觀摩別人的作品、找靈感，同時也可能成為自己作品被人發現的入口。使用方式應該是在 Claude 介面內直接瀏覽，毋須另裝工具，但報道沒有說明具體入口位置。收費、免費額度、地區可用範圍，以及開發者實際如何提交或發佈作品，目前全部未有交代。最大限制是資訊不足：能否上架、審核標準、是否另收費均未確認，現階段只宜當作「知道有這回事」，未足以據此規劃。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-10T05:24:10Z"
+        }
+      ]
+    },
+    {
+      "id": "natgas",
+      "name": "天然氣數據",
+      "overview": "",
+      "status": "ok",
+      "note": null,
+      "items": [
+        {
+          "title": "EIA：2027年美國LNG出口均值19.2 Bcf/d，按年增約8%",
+          "originalTitle": "US LNG Exports Seen Surging in 2027 as 3 New Terminals Add Feedgas Demand",
+          "url": "https://naturalgasintel.com/news/us-lng-exports-seen-surging-in-2027-as-3-new-terminals-add-feedgas-demand/",
+          "source": "Natural Gas Intelligence",
+          "score": 7.0,
+          "blurb": "LNG出口2027年均值19.2 Bcf/d，按年增約8%",
+          "summary": "EIA 12月短期能源展望預測，2027年美國LNG出口均值19.2 Bcf/d，較2026年增約8%，並於第四季升至21.5 Bcf/d的高位。增量主要來自三座墨西哥灣沿岸終端投產：NextDecade旗下Rio Grande首條生產線於第二季、Venture Global旗下CP2約7月、Sempra旗下Port Arthur於2027年底前後。EIA同時預測Henry Hub 2027年均價2.91美元/mmBtu，低於2026年的3.42美元/mmBtu，原因是美國產量增長壓低價格。上述數字均為預測，非實際數據。",
+          "dataPoints": [
+            "LNG出口均值: 19.2 Bcf/d（2027年，EIA預測）",
+            "出口增幅: 約 +8%（2027年對2026年）",
+            "LNG出口峯值: 21.5 Bcf/d（2027年第四季）",
+            "Henry Hub均價: 2.91 美元/mmBtu（2027年預測）",
+            "Henry Hub均價: 3.42 美元/mmBtu（2026年預測）",
+            "Rio Grande首條生產線: 2027年第二季開始生產（NextDecade）",
+            "CP2 LNG: 約2027年7月（Venture Global）",
+            "Port Arthur: 2027年底前後（Sempra）"
+          ],
+          "publishedAt": "2026-12-09T19:01:00Z"
+        },
+        {
+          "title": "NNG Carlton South 12 月 23 日增 0.05 Bcf/d 至 0.31；Ventura 2027 年 1 月溢價 1.528 美元/MMBtu",
+          "originalTitle": "NNG Capacity Restoration Critical as Ventura-Michigan Price Spread Signals Flow Risk",
+          "url": "https://naturalgasintel.com/news/nng-capacity-restoration-critical-as-ventura-michigan-price-spread-signals-flow-risk/",
+          "source": "Natural Gas Intelligence",
+          "score": 7.0,
+          "blurb": "Carlton South 產能增 0.05 至 0.31 Bcf/d，Ventura 1 月溢價 1.528",
+          "summary": "Northern Natural Gas（NNG）在最新 force majeure 通告中表示，Carlton 地區臨時壓縮設施預計於 12 月 23 日投運，Carlton South 接收容量將增加 0.05 Bcf/d，回復至正常水平 0.31 Bcf/d。定價方面，NGI Forward Look 顯示，截至週二交易日，2027 年 1 月 Northern Natural Ventura 合約較 Michigan Consolidated 溢價 1.528 美元/MMBtu。Entropic Analytics 於 11 月 17 日至 12 月 8 日的流量數據顯示，Carlton South 接收量只在 Ventura 現貨價高於 Michigan Consolidated 時才達到容量上限，反映流量受價差牽引。NGI 分析認為，復產量僅 0.05 Bcf/d，對整體供需平衡的影響有限，重點在於價差所反映的流量風險，而非總量收緊。",
+          "dataPoints": [
+            "Carlton South 接收容量: 0.31 Bcf/d（12 月 23 日恢復，增 0.05 Bcf/d）",
+            "Ventura 2027 年 1 月合約: 較 Michigan Consolidated 溢價 1.528 美元/MMBtu（NGI Forward Look）",
+            "Carlton South 流量: 11 月 17 日至 12 月 8 日僅在 Ventura 現貨價高於 Michigan Consolidated 時達容量（Entropic Analytics）",
+            "整體供應影響: NGI 分析指復產量小，影響有限"
+          ],
+          "publishedAt": "2026-12-09T14:30:00Z"
+        },
+        {
+          "title": "卡塔爾北田南、西液化項目延期，合計 32 Mt/y 產能時程未定",
+          "originalTitle": "Hormuz Constraints Delay Qatar’s North Field South, West LNG Expansion Projects",
+          "url": "https://naturalgasintel.com/news/hormuz-constraints-delay-qatars-north-field-south-west-lng-expansion-projects/",
+          "source": "Natural Gas Intelligence",
+          "score": 6.0,
+          "blurb": "北田南、西項目延期，合共 32 Mt/y 產能未定新時程",
+          "summary": "卡塔爾能源（QatarEnergy）的 North Field South（NFS）與 North Field West（NFW）液化項目延期，兩者合計設計產能 32 Mt/y；行政總裁 Saad Sherida Al-Kaabi 公佈上述消息，但未交代原定時間表、延期幅度或新的投產日期。North Field East（NFE）首條液化列車仍按計劃於明年上半年（即 2027 年上半年）投產。報道亦提到 Golden Pass 項目預計於 2027 年完成。由於來源未提供受影響產能的 Bcf/d 換算，亦未提供新增供應的逐季分佈，對全球 LNG 平衡的實際影響仍不確定。",
+          "dataPoints": [
+            "延期項目合計產能: 32 Mt/y（NFS 與 NFW 合計，新時程未公佈）",
+            "North Field East 首條液化列車: 2027 年上半年投產（按既定時間表，維持不變）",
+            "Golden Pass: 2027 年完成（QatarEnergy 預期）"
+          ],
+          "publishedAt": "2026-12-09T19:43:00Z"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "sources": [
+    {
+      "group": "fashion",
+      "name": "Hodinkee",
+      "url": "https://www.hodinkee.com/articles.rss"
+    },
+    {
+      "group": "fashion",
+      "name": "Hypebeast",
+      "url": "https://hypebeast.com/feed"
+    },
+    {
+      "group": "fashion",
+      "name": "Vogue",
+      "url": "https://www.vogue.com/feed/rss"
+    },
+    {
+      "group": "fashion",
+      "name": "GQ",
+      "url": "https://www.gq.com/feed/rss"
+    },
+    {
+      "group": "fashion",
+      "name": "WWD",
+      "url": "https://wwd.com/feed/"
+    },
+    {
+      "group": "fashion",
+      "name": "Monochrome Watches",
+      "url": "https://monochrome-watches.com/feed/"
+    },
+    {
+      "group": "fashion",
+      "name": "Fratello Watches",
+      "url": "https://www.fratellowatches.com/feed/"
+    },
+    {
+      "group": "fashion",
+      "name": "Revolution",
+      "url": "https://www.revolution.watch/feed/"
+    },
+    {
+      "group": "ai",
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "group": "ai",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "group": "ai",
+      "name": "Anthropic News (Google News)",
+      "url": "https://news.google.com/rss/search?q=Anthropic+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "group": "ai",
+      "name": "GitHub Trending",
+      "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+    },
+    {
+      "group": "natgas",
+      "name": "Natural Gas Intelligence",
+      "url": "https://www.naturalgasintel.com/feed/"
+    },
+    {
+      "group": "natgas",
+      "name": "OilPrice.com",
+      "url": "https://oilprice.com/rss/main"
+    },
+    {
+      "group": "natgas",
+      "name": "EIA Today in Energy",
+      "url": "https://www.eia.gov/rss/todayinenergy.xml"
+    },
+    {
+      "group": "natgas",
+      "name": "Natural Gas (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22natural+gas%22+Henry+Hub+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "group": "ai",
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "group": "ai",
+      "name": "vllm",
+      "url": "https://github.com"
+    },
+    {
+      "group": "ai",
+      "name": "sglang",
+      "url": "https://github.com"
+    }
+  ],
+  "usage": {
+    "input": 287144,
+    "output": 139176,
+    "total": 426320
+  }
+}
