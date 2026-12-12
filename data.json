@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T19:39:51+08:00",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T19:54:39+08:00",
+  "date": "2026-12-12",
   "language": "zh-Hant",
-  "totalFetched": 241,
-  "selected": 13,
+  "totalFetched": 210,
+  "selected": 9,
   "groups": [
     {
       "id": "fashion",
@@ -13,113 +13,100 @@
       "note": null,
       "items": [
         {
-          "title": "Chopard Mille Miglia 六地限量計時錶：美國版 50 枚，其餘各 100 枚",
-          "originalTitle": "Hands-On: Chopard's Worldwide Look At Racing, With The Mille Miglia Chronograph LE Series",
-          "url": "https://www.hodinkee.com/articles/chopards-worldwide-look-at-racing-with-the-mille-miglia-chronograph-le-series",
-          "source": "Hodinkee",
-          "score": 8.0,
-          "blurb": "各市場版以當地賽車色區分，美國版另加條紋。",
-          "summary": "Chopard 推出 Mille Miglia 六個市場限定計時錶，最新美國版「American Racing Stripes」於 10 月發布，藍色漆面主錶盤配白色賽車條紋及紅色計時指針。美國版用 40.5 毫米 Lucent Steel 錶殼，搭載 ETA 2894-2 自動計時機芯，動力儲存 54 小時，防水 50 米。美國版限量 50 枚，其餘五個市場版本各 100 枚；後者定價 11,500 至 12,000 美元，美國版價錢未在原文列出。其他版本自 2026 年 1 月 Retromobile 起推出，分別以英國綠、德國銀、意大利紅、日本白及法國藍為主題，品牌以各國早期賽車塗裝為設計依據。",
+          "title": "Dior 都柏林 2027 秋冬展、Abloh 回顧展與戴安娜禮服拍賣",
+          "originalTitle": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+          "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+          "source": "Hypebeast",
+          "score": 9.0,
+          "blurb": "Dior 秋冬聚焦愛爾蘭工藝，Diana 禮服拍賣創紀錄。",
+          "summary": "Dior 12 月 4 日在都柏林 Trinity College 發表 2027 秋冬系列，採用 Magee 1866 的 Donegal tweed、William Clark & Sons 的 beat-linen 等愛爾蘭面料，並以近 900 小時製作的愛爾蘭鉤織蕾絲為重點。戴安娜王妃的黑色絲質「Revenge Dress」12 月 9 日在紐約 Sotheby's 以 720 萬美元（550 萬英鎊）成交，為拍前高估價的 24 倍，並創下最貴時裝拍品及最貴戴安娜王妃穿著物品紀錄。Virgil Abloh: The Codes 回顧展在紐約 The Shed 開放至 2027 年 1 月 18 日，展出約 1,000 件衣物、物件及作品。Louis Vuitton 將於 12 月 12 日在香港 K11 MUSEA 開設全球最大店舖，內設 11 個房間的 Visionary Journeys Hong Kong 展覽。BEAMS PLUS 在洛杉磯 Arts District 開設首間美國永久店；2027 Met Gala 定於 5 月 3 日舉行，由 Jacob Elordi、Margot Robbie、Audra McDonald、Magic Johnson 與 Anna Wintour 共同主持。",
           "dataPoints": [
-            "錶殼直徑: 40.5 毫米（美國版）",
-            "錶殼厚度: 12.88 毫米（美國版）",
-            "防水深度: 50 米（美國版）",
-            "機芯: ETA 2894-2 自動上鏈（4 Hz）",
-            "動力儲存: 54 小時",
-            "美國版限量: 50 枚",
-            "其他市場限量: 100 枚（每個市場）",
-            "英國版定價: 12,000 美元",
-            "德國版定價: 11,800 美元",
-            "意大利版定價: 11,800 美元",
-            "日本版定價: 11,500 美元",
-            "法國版定價: 11,600 美元",
-            "美國版發布: 10 月（原文未標年份）",
-            "其他版本首發: 2026 年 1 月 Retromobile（法國巴黎）"
+            "Dior 2027 秋冬發表: 2026 年 12 月 4 日（都柏林 Trinity College）",
+            "鉤織蕾絲工序: 近 900 小時",
+            "戴安娜禮服成交價: 720 萬美元／550 萬英鎊（拍前高估價的 24 倍）",
+            "Abloh 回顧展展品: 約 1,000 件（較巴黎版多約 200-250 件）",
+            "Abloh 回顧展閉幕: 2027 年 1 月 18 日",
+            "Louis Vuitton 店舖開幕: 2026 年 12 月 12 日（香港 K11 MUSEA）",
+            "Louis Vuitton 展覽房間: 11 間",
+            "Met Gala 日期: 2027 年 5 月 3 日",
+            "BEAMS PLUS 店面面積: 約 200 平方米（洛杉磯 Arts District）"
           ],
-          "publishedAt": "2026-12-10T17:00:00Z"
+          "publishedAt": "2026-12-11T21:51:52Z"
         },
         {
-          "title": "Dennison 與 Worn & Wound 發表 Experimental Series 三款限量腕錶",
-          "originalTitle": "Introducing: Dennison x Worn & Wound Experimental Series",
-          "url": "https://www.hodinkee.com/articles/dennison-x-worn-and-wound-experimental-series",
+          "title": "Autodromo 推出 Barchetta：39mm 鋼殼配 Sellita SW200，1,900 美元起",
+          "originalTitle": "Introducing: Autodromo Barchetta",
+          "url": "https://www.hodinkee.com/articles/autodromo-barchetta",
           "source": "Hodinkee",
           "score": 8.0,
-          "blurb": "為喜愛 ALD Dual Time 的用家提供三款材質與紋理變奏。",
-          "summary": "Dennison 與 Worn & Wound 合作推出 Experimental Series，以 Dennison ALD Dual Time 為基礎，共三款。三款 Experiment 1 至 3 分別名為 Order/Chaos、Nature/Nurture 與 Density/Space，每款限量 50 枚，合共 150 枚。新作沿用 37 x 35.6 毫米拋光不鏽鋼長方形錶殼，厚 6.1 毫米，內置兩枚瑞士 Ronda 1032 石英機芯，透過 3 時與 9 時獨立錶冠設定雙時區，並配同色麂皮錶帶。三款以錶盤材質與紋理區分：Order/Chaos 用結晶鈦錶盤配籃織紋嵌飾；Nature/Nurture 用深綠色 zen-pattern 配白色大理石嵌飾；Density/Space 用赤陶紅釘頭紋錶盤，配品牌稱為蝸形紋的嵌飾錶盤及立體時標。定價每枚 950 美元，2026 年 12 月 10 日美東時間上午 10 時起於 Windup Watch Shop 發售。",
+          "blurb": "品牌首款 Swiss Made 型號，改用 Sellita 自動機芯。",
+          "summary": "Autodromo 推出 Barchetta，39mm 不鏽鋼正裝錶，是品牌首款標示 Swiss Made 的型號，搭載 Sellita SW200 自動機芯。錶殼厚 10.7mm、上下錶耳距 46.5mm，採角狀錶耳，防水 50 米，配皮帶，無夜光。設計靈感來自 1950 年代意大利賽車及車廂儀錶，錶盤為多層藍寶石結構；首發顏色包括 Cobalt Aventurine 與 Copper Aventurine 兩款砂金石錶盤，以及 Francorchamps Yellow 實色錶盤，實色款售 1,900 美元，砂金石款售 2,100 美元。據 2026 年 12 月 11 日的報道，手錶現已於 Autodromo 發售，並非限量，品牌表示 2027 年會陸續推出更多顏色。Hodinkee 評測提到錶冠偏細、操作時略為費力，砂金石錶盤亦會稍為掩蓋多層錶盤的立體效果。",
           "dataPoints": [
-            "定價: 950 美元（每款）",
-            "限量: 每款 50 枚（共 150 枚）",
-            "尺寸: 37 x 35.6 毫米（長方形錶殼）",
-            "厚度: 6.1 毫米",
-            "防水: 30 米",
-            "發布日期: 2026 年 12 月 10 日（美東時間上午 10 時）"
-          ],
-          "publishedAt": "2026-12-10T15:00:00Z"
-        },
-        {
-          "title": "Brew Metric Automatic 10 週年限量版：500 枚配 Miyota 8215，定價 US$525",
-          "originalTitle": "Introducing: Brew Metric 10th Anniversary (Live Pics)",
-          "url": "https://www.hodinkee.com/articles/brew-metric-10th-anniversary",
-          "source": "Hodinkee",
-          "score": 8.0,
-          "blurb": "500 枚限量，為買家換上 Miyota 8215 自動機芯。",
-          "summary": "Brew Watch Co. 為創立十週年推出 Metric Automatic 10th Anniversary，限量 500 枚、每枚獨立編號，每人限購一枚。有別於 Metric 系列常用的 mecha-quartz，新作改用 Miyota 8215 自動機芯，21,600 vph，動力儲存 42 小時。36 毫米墊形不鏽鋼錶殼厚 10.75 毫米，配藍綠色太陽放射紋錶盤、洋紅色棒棒糖秒針，錶面及錶底均用藍寶石水晶。定價 US$525，2026 年 12 月 10 日公佈時已在 Brew 及指定零售商發售。",
-          "dataPoints": [
-            "限量: 500 枚（每枚獨立編號，每人限購一枚）",
-            "定價: US$525",
-            "直徑: 36 毫米",
-            "厚度: 10.75 毫米",
-            "長度: 41.5 毫米",
-            "動力儲存: 42 小時（Miyota 8215）",
-            "振頻: 21,600 vph",
+            "直徑: 39mm",
+            "上下錶耳距: 46.5mm",
+            "厚度: 10.7mm",
+            "售價: 1,900 美元（實色錶盤）",
+            "售價: 2,100 美元（砂金石錶盤）",
+            "機芯: Sellita SW200 自動，26 石，非天文臺認證",
             "防水: 50 米",
-            "發布日期: 2026 年 12 月 10 日（即時發售）"
+            "發售: 2026 年 12 月已發售，非限量"
           ],
-          "publishedAt": "2026-12-10T14:00:00Z"
+          "publishedAt": "2026-12-11T19:00:00Z"
         },
         {
-          "title": "2026 年 194 枚腕錶拍賣成交逾 100 萬美元，F.P. Journe 佔 75 枚",
-          "originalTitle": "A Record-Shattering 194 Watches Sold for Over $1 Million at Auction This Year",
-          "url": "https://www.gq.com/story/record-breaking-million-dollar-watches-12-9-26",
-          "source": "GQ",
+          "title": "Engineered Garments 與 Paraboot 推出 William 雙扣帶翼紋 Derby",
+          "originalTitle": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby",
+          "url": "https://hypebeast.com/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+          "source": "Hypebeast",
           "score": 8.0,
-          "blurb": "收藏者轉向獨立製錶師，七位數成交倍增。",
-          "summary": "GQ 於 2026 年 12 月 10 日報道，截至紐約拍賣，2026 年共有 194 枚腕錶以逾 100 萬美元成交，較 2025 年的 81 枚多逾一倍；EveryWatch 數據顯示，2010 年代全期僅 147 枚。以品牌計，F.P. Journe 佔 75 枚，Patek Philippe 52 枚，Rolex 13 枚。紐約拍賣中，F.P. Journe Tourbillon Souverain「Sincere Fine Watches」以 6,049,000 美元成交，配珍珠母貝錶盤；Patek Philippe Ref. 2499 第二代粉紅金萬年曆計時以 5,565,000 美元成交。GQ 稱收藏品味正轉向可接觸的獨立製錶師，Rolex 專業款的價格則偏軟。",
+          "blurb": "為聯乘系列加入雙扣帶翼紋鞋面，鞋底沿用挪威式縫合。",
+          "summary": "Engineered Garments 與 Paraboot 推出 FW26 的 William，鞋面把雙扣帶與翼紋 Derby 的打孔雕花、翼形鞋頭併在一起。鞋底沿用雙方過往合作的挪威式縫合與橡膠齒紋大底。品牌稱設計起點是 Engineered Garments 一方設想：若從 Paraboot 內部出發會造出甚麼鞋。鞋款有 Bril Noir 黑色皮革與 Marron 棕色 Vel Congo 麂皮兩款，售價 740 美元，2026 年 12 月 12 日即日有售，發售點為 Nepenthes 與 Paraboot。",
           "dataPoints": [
-            "百萬美元以上成交: 194 枚（2025 年 81 枚；2010 年代全期 147 枚）",
-            "F.P. Journe 百萬美元以上成交: 75 枚（Patek Philippe 52 枚；Rolex 13 枚；Kari Voutilainen 12 枚）",
-            "F.P. Journe Tourbillon Souverain「Sincere Fine Watches」成交價: 6,049,000 美元（Phillips 紐約拍賣；珍珠母貝錶盤）",
-            "Patek Philippe Ref. 2499 第二代粉紅金成交價: 5,565,000 美元（已知 8 枚）",
-            "Patek Philippe Louis Cottier 雙時區成交價: 5,183,000 美元（僅製 7 枚，2 枚藏於 Patek 博物館）",
-            "Kari Voutilainen 鈦金屬世界時成交價: 3,292,000 美元（獨一無二；2024 年 Only Watch）",
-            "Patek Philippe 5260/355R-001 Aquanaut Luce「Rainbow」成交價: 1,792,000 美元（272 顆鑽石、52 顆彩色藍寶石）",
-            "F.P. Journe Chronomètre à Résonance 成交價: 1,024,000 美元（2020 年推出）"
+            "售價: 740 美元",
+            "發售日期: 2026 年 12 月 12 日（即日有售）",
+            "配色: 2 款（Bril Noir 黑色皮革、Marron 棕色 Vel Congo 麂皮）"
           ],
-          "publishedAt": "2026-12-10T14:00:00Z"
+          "publishedAt": "2026-12-12T10:00:13Z"
         },
         {
-          "title": "Malo 重返 Aspen 開設 800 平方呎期間限定店",
-          "originalTitle": "Malo Returns to Aspen With Experiential Pop-up Space",
-          "url": "https://wwd.com/business-news/retail/malo-returns-aspen-experiential-pop-up-space-1239485117/",
-          "source": "WWD",
+          "title": "Breguet Classique 7155 羊年限量版：翡翠拼貼面盤、限量 28 枚、定價 83,500 瑞士法郎",
+          "originalTitle": "Breguet Welcomes the Year of the Goat With a Jade and Mother-of-Pearl Classique 7155",
+          "url": "https://hypebeast.com/2026/12/breguet-classique-7155-year-of-the-goat-edition-lunar-new-year-chinese-new-year-2027-7155bh-55-996-08release-info",
+          "source": "Hypebeast",
           "score": 8.0,
-          "blurb": "新店為當地顧客提供羊絨基本款與 Cortina 限量針織。",
-          "summary": "Malo 將於 12 月 18 日重返 Aspen，開設以私人山居為概念、而非傳統零售店的 800 平方呎期間限定店，營業至 4 月 7 日；這是品牌自 2014 年後首次回到該地。店舖位於 230 East Hopkins Avenue，以米蘭 Via della Spiga 的 Malo House Milan 為藍本，另設 1,200 平方呎天台。貨品以羊絨基本款 Essentials 為主，佔 40%，另有 George Cortina 的 12 件限量針織膠囊、9 款 Origin Ski 系列及 Aspen 限定單品。行政總裁 Michelle Kessler-Sanders 稱，店內平均價約 1,300 至 1,400 美元，Essentials 約 800 美元，重磅針織 1,300 至 2,400 美元，雙面羊絨大衣逾 5,000 美元。品牌正重新拓展批發渠道，稱自 2025 年秋季以來在國際新增超過 45 個銷售點。",
+          "blurb": "為 2027 農曆年而製，28 枚，38mm 金殼配翡翠拼貼面盤。",
+          "summary": "Breguet 公佈 Classique 7155 羊年限量版，全球限量 28 枚並逐枚編號，面盤以綠色翡翠與白色珍珠母貝拼貼成山水紋理，中央為人手雕刻的 18K Breguet 金山羊貼飾，外圈配十二顆蛋面時標、Breguet 阿拉伯數字及開口式金針。錶殼直徑 38mm，用品牌自家 18K Breguet 金，錶圈與錶側經人手 guilloché 雕刻出水波紋，底蓋透視所見的自動盤亦採同一紋樣。機芯為自製 Calibre 502.3 自動上鏈，厚 2.4mm，品牌稱之為旗下最薄機芯之一。定價 83,500 瑞士法郎（約 97,684 美元），配綠色鱷魚皮帶與 18K 金針扣，錶底蓋刻有編號，隨錶附羊字標記的灰色 Alcantara 內襯錶盒。品牌於 2026 年 12 月公佈，時間上對應 2027 年農曆新年。",
           "dataPoints": [
-            "開幕日期: 2026 年 12 月 18 日（自 2014 年後首次重返 Aspen）",
-            "營業期: 至 2027 年 4 月 7 日",
-            "店面面積: 800 平方呎（另設 1,200 平方呎天台）",
-            "平均價: 1,300–1,400 美元（Aspen 店）",
-            "Essentials 平均價: 約 800 美元（Aspen 店）",
-            "重磅針織價: 1,300–2,400 美元（Aspen 店）",
-            "雙面羊絨大衣價: 逾 5,000 美元（店內最高）",
-            "George Cortina 膠囊: 12 件（限量針織）",
-            "Origin Ski 系列: 9 款（本季主題）",
-            "Essentials 佔比: 40%（Aspen 店貨品）",
-            "國際新增銷售點: 逾 45 個（自 2025 年秋季，品牌稱）",
-            "美國售價: 約高 25%（計入匯率及關稅，品牌稱）"
+            "限量: 28 枚（逐枚獨立編號，底蓋人手刻號）",
+            "價格: 83,500 瑞士法郎（約 97,684 美元）",
+            "錶徑: 38mm（18K Breguet 金殼）",
+            "機芯厚度: 2.4mm（Calibre 502.3 自動上鏈）",
+            "公佈時間: 2026 年 12 月（對應 2027 年農曆新年）"
           ],
-          "publishedAt": "2026-12-11T05:01:00Z"
+          "publishedAt": "2026-12-12T02:00:19Z"
+        },
+        {
+          "title": "Vacheron Constantin FiftySix Complete Calendar 鋼款換上雙色灰面",
+          "originalTitle": "Hands-on – The Vacheron Constantin FiftySix Complete Calendar in Steel Goes Grey",
+          "url": "https://monochrome-watches.com/2026-vacheron-constantin-fiftysix-complete-calendar-stainless-steel-two-tone-grey-dial-4000e-review-price/",
+          "source": "Monochrome Watches",
+          "score": 8.0,
+          "blurb": "鋼殼改用雙色灰面與拉絲修飾，針對日常佩戴者。",
+          "summary": "Vacheron Constantin 為 2018 年推出的 FiftySix Complete Calendar 鋼款更新外觀，這是系列推出 8 年後，鋼款在錶殼修飾與面盤配色上的主要改動。新面盤中央為灰色漸變配 opaline 質感，外圍時標環用銀色太陽放射紋，日期環則為黑色蝸紋；品牌同時把原本全拋光的鋼殼改為錶耳頂部縱向拉絲、錶側橫向拉絲，錶圈、錶冠與校正鈕維持拋光。新款維持 40 毫米直徑與 11.6 毫米厚度，搭載品牌稱具日內瓦印記的自製機芯，含 308 個零件、4Hz 振頻、40 小時動力儲存及 22k 金自動陀。品牌稱現已納入常設系列，定價為 33,600 歐元、29,500 瑞士法郎或 33,900 美元，配炭灰色 nubuck 小牛皮錶帶。",
+          "dataPoints": [
+            "定價（歐元）: 33,600 歐元（品牌公佈定價）",
+            "定價（瑞士法郎）: 29,500 瑞士法郎（品牌公佈定價）",
+            "定價（美元）: 33,900 美元（品牌公佈定價）",
+            "錶徑: 40 毫米（Complete Calendar）",
+            "厚度: 11.6 毫米（Complete Calendar）",
+            "厚度（Time-and-Date）: 9.6 毫米（同系列對照）",
+            "防水: 30 米（品牌規格）",
+            "機芯零件: 308 件（品牌稱日內瓦印記機芯）",
+            "振頻: 4 Hz（品牌規格）",
+            "動力儲存: 40 小時（品牌規格）",
+            "系列推出: 2018 年（FiftySix）"
+          ],
+          "publishedAt": "2026-12-11T17:30:49Z"
         }
       ]
     },
@@ -131,52 +118,50 @@
       "note": null,
       "items": [
         {
-          "title": "Gemini Transcribe 1：可分辨講者的語音轉文字 API",
-          "originalTitle": "Gemini Transcribe 1",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "title": "OpenAI 推出 GPT‑6.3 Astra：旗艦模型可直接理解聲音與影片",
+          "originalTitle": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI Blog",
+          "score": 8.0,
+          "blurb": "同一個模型睇片聽聲、寫前端，API 價格不變。",
+          "summary": "GPT‑6.3 Astra 是 OpenAI 的新旗艦模型，官方稱在編碼、前端設計、工程模擬與專業文件工作上更強，並且首次可直接處理聲音與影片，不必先轉錄語音或逐格抽片。它亦在 Codex 與 Responses API 加入「持久模式」（persistent mode），讓模型可以自行連續工作數小時甚至超過一日。使用方式是：ChatGPT 與 Codex 的 Plus、Pro、Business、Edu、Enterprise 用戶會逐步獲開放，開發者則透過 API 以 gpt-6.3-astra 呼叫；音訊與影片理解在 ChatGPT、Codex、Responses API 與 Agents API 都可用。API 每百萬 token 收費為輸入 8 美元、快取輸入 0.40 美元、輸出 40 美元，與 GPT‑6.2 Astra 相同；Plus/Pro/Business 的用量上限則提高到 3 倍。主要限制是官方公告未提及任何免費層，而大部分基準分數（包括 Terminal-Bench 4.1 與 Vals AI Code Migration 的 89.6%）都是 OpenAI 自行公佈，未經獨立驗證。",
+          "dataPoints": [
+            "API 價格（每百萬 token）: 輸入 8 美元、快取輸入 0.40 美元、輸出 40 美元（與 GPT‑6.2 Astra 相同）",
+            "ChatGPT 用量上限: Plus／Pro／Business 提高至 GPT‑6.2 Astra 的 3 倍",
+            "API 速度: 標準與快速模式均提升 25%",
+            "持久模式: Codex 及 Responses API 可連續工作最多 24 小時，需在 Codex 設定中自行開啟",
+            "Vals AI Code Migration: 89.6%（OpenAI 自行公佈）",
+            "Terminal-Bench 4.1: 官方稱高於 Gemini 4 Neon 與 Claude Fable 5.2，每任務成本為 Fable 的十分之一（未公佈具體分數）",
+            "推出日期: 2026 年 12 月 11 日"
+          ],
+          "publishedAt": "2026-12-11T19:00:00Z"
+        },
+        {
+          "title": "Crush v1.0：Charmbracelet 的開源終端 AI 編程代理正式版",
+          "originalTitle": "Crush v1.0",
+          "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
           "source": "hackernews",
-          "score": 7.0,
-          "blurb": "API 直接呼叫，可分辨多位講者做逐字稿",
-          "summary": "Gemini Transcribe 1 是 Google 新推出的語音轉文字模型，經 API 呼叫，內建講者分辨（diarization，即分辨錄音中哪句話由哪個人講）。開發者可以用它把會議、訪談或 Podcast 錄音轉成逐字稿，並標明每段話出自哪位講者。使用方式是透過 Google AI Studio／Gemini API 呼叫，不需要自己架設或微調模型。價錢方面，官方在現有資料中未公佈，有社羣留言按 token 單價估算，經 AI Studio 使用約每小時 0.19 美元（另有 Live 1 約每小時 0.38 美元）；免費額度則未見說明。主要限制是未見獨立準確度測試（例如 WER 錯誤率比較），上述價格只是社羣估算，而且留言指出自架的 Parakeet、Cohere 2 成本低一個數量級。",
+          "score": 8.0,
+          "blurb": "開源免費，終端即裝即用，代理工具多一個選擇。",
+          "summary": "Crush 是 Charmbracelet 開發的開源終端（TUI）AI 編程代理，v1.0.0 正式版已於 2026 年 12 月 11 日發布。它在終端機裡讓你用自然語言叫 AI 讀寫專案檔案、執行指令，等於多一個 harness（把模型接到你程式碼上的中介工具層）可以取代 Claude Code 或 OpenCode。用法是在終端機安裝並執行，屬於 CLI／TUI 工具，不綁定編輯器。它是免費開源，但這份來源只有 release 連結，沒有列出支援哪些模型與供應商，所以實際要不要自備 API key、成本多少，來源未交代。最大限制也在此：官方沒有具體說明模型支援與工作流程改進，而「比 OpenCode 更穩」這類評價只來自 Hacker News 留言，屬社羣意見，未經獨立評測。",
           "dataPoints": [
-            "每小時成本（Transcribe 1）：約 US$0.19（社羣留言按 AI Studio token 單價估算，非官方公佈）",
-            "每小時成本（Live 1）：約 US$0.38（同上，社羣估算）",
-            "講者分辨：最多 8 位（社羣留言提及）",
-            "獨立準確度基準：未提供（現有資料無 WER 等數據）"
+            "版本: v1.0.0（首個 1.0 正式版）",
+            "發布日期: 2026-12-11",
+            "費用: 開源免費（模型與供應商支援未在來源列明）",
+            "Hacker News 討論熱度: 243 分、143 則留言（社羣反應，非品質評測）"
           ],
-          "publishedAt": "2026-12-10T17:17:34Z"
+          "publishedAt": "2026-12-11T18:05:42Z"
         },
         {
-          "title": "Anthropic Claude Duet 工作代理結束研究預覽、取消等候名單",
-          "originalTitle": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+          "title": "Anthropic 將 Claude Duet 擴展至逾 150 個國家",
+          "originalTitle": "Anthropic opens Claude Duet to more than 150 countries - The Rundown AI",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5",
           "source": "Anthropic News (Google News)",
-          "score": 7.0,
-          "blurb": "工作用代理脫離預覽，取消排隊，可直接申請試用",
-          "summary": "Claude Duet 是 Anthropic 旗下、定位為「工作用」的 AI 代理（agent，即會自行執行多步任務而不只回覆文字的模型應用）。據 SiliconANGLE 報道，它已結束研究預覽（research preview，即限量試用階段）並取消等候名單，意味新用戶不必再排隊申請。報道只給出這項可用性變動，沒有交代實際功能、使用入口（桌面 App、編輯器插件還是 API）、收費或免費額度。因此目前只能確認「可以登記使用」，實際是否好用、每月要付多少，仍要等官方文件。主要限制是資料不足：是否支援香港地區、有無中文介面，來源均未提及。",
-          "dataPoints": [],
-          "publishedAt": "2026-12-10T22:50:00Z"
-        },
-        {
-          "title": "hf-s3ream：把 S3 上的大型資料集串流複製到 Hugging Face Buckets",
-          "originalTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "url": "https://huggingface.co/blog/hf-s3ream",
-          "source": "Hugging Face Blog",
           "score": 6.0,
-          "blurb": "開源工具，S3 大型資料集直接串流入 HF Bucket",
-          "summary": "hf-s3ream 是 Hugging Face 的開源工具，把 AWS S3 上的大型資料集複製到 Hugging Face Buckets；複製工作會分散到幾十個 HF Jobs 上平行執行，不會經過你自己的電腦或網絡。用法有兩種：一是安裝成 hf CLI 擴充（需 hf CLI 2.4 或以上），在終端機執行 `hf s3ream s3://… hf://buckets/…`；二是用官方 Space 網頁介面，免安裝，由瀏覽器直接呼叫 Hugging Face API。開始前兩者都會先顯示預估時間與費用的計畫；即使關掉終端機或瀏覽器分頁，複製仍會繼續，之後可用 `hf s3ream attach` 或重新打開同一網址跟進進度。費用按 HF Jobs 的分鐘數計算，帳戶需有正數 credit 餘額（預付 credit 或 PRO／Team／Enterprise 的月度 credit 均可）；官方稱在最大規模測試中，每 TiB 的 Jobs 成本低於 1 美元。限制方面：它只處理 S3 到 Bucket 這一個方向，幾百 GB 以下用 hf sync 加 mount-s3 或 rclone 更簡單；來源清單只在開始時列一次，複製期間新增的檔案需重跑並加上 `--skip-existing` 補上；它所用的 Hugging Face token 權限比複製實際所需更大。",
-          "dataPoints": [
-            "最大測試規模: 逾 1,000 TiB、1,170 萬個檔案，6 小時內完成（Hugging Face 自家測試）",
-            "Jobs 成本: 每 TiB 少於 1 美元（上述最大測試）",
-            "吞吐上限: 約 43 GiB/s，約 45 個 copier 之後不再加快（NOAA GOES 公開衛星影像實測）",
-            "單一 copier 增量: 每個約加 1.1 GiB/s，上限 64 個（同上實測）",
-            "檔案處理速率: 約 1,000 個檔案／秒（作者實測，計畫估算亦採用此數）",
-            "參考案例: 30.2 TiB、756,592 個檔案，17 分鐘完成（NOAA 公開資料）",
-            "網頁示範模式: 重播 32.9 TiB NOAA 複製，顯示成本非真實數字",
-            "前置要求: 帳戶需有正數 credit 餘額；hf CLI 2.4 或以上",
-            "S3 權限: 讀取只需 s3:ListBucket 與 s3:GetObject（公開 bucket 可免金鑰）"
-          ],
-          "publishedAt": "2026-12-11T00:00:00Z"
+          "blurb": "港區或可用，惟功能與收費未公佈",
+          "summary": "Claude Duet 是 Anthropic 旗下一款 AI 代理（agent，即會主動幫你執行多步任務的助理）。據 The Rundown AI 的標題報道，Anthropic 已把 Claude Duet 的可用地區擴展至超過 150 個國家，代表香港及亞洲其他地區的開發者可能終於可以開通使用。另一則 TechRadar 標題則指，Anthropic 取消了 Claude Duet 的等候名單，但部分用戶不滿它是以獨立應用程式形式推出，而不是整合在現有介面內。目前只有標題層面的資訊，官方並未公佈具體功能、定價、免費額度或申請步驟，也未確認香港是否在名單之內。實際用法（網頁、桌面 app 還是 API）同樣未有資料，因此現階段只宜當作「留意一下」的產品消息，未足以據此改動你的工作流程。",
+          "dataPoints": [],
+          "publishedAt": "2026-12-11T14:12:50Z"
         }
       ]
     },
@@ -188,89 +173,25 @@
       "note": null,
       "items": [
         {
-          "title": "KRGT Salt Lake 容量減 0.68 Bcf/d 至 2.32，SoCal Citygate 價格風險浮現",
-          "originalTitle": "SoCal Citygate Natural Gas Price Risk Builds as KRGT Capacity Tightens",
-          "url": "https://naturalgasintel.com/news/socal-citygate-natural-gas-price-risk-builds-as-krgt-capacity-tightens/",
-          "source": "Natural Gas Intelligence",
-          "score": 8.0,
-          "blurb": "KRGT 容量降至 2.32 Bcf/d，減 0.68",
-          "summary": "Kern River Gas Transmission（KRGT）Salt Lake 段因不可抗力，運作容量自週三起由 3.0 Bcf/d 降至 2.32 Bcf/d，減 0.68 Bcf/d（約 23%）。這是具名基準的具體管道減量，可能為 SoCal Citygate 帶來價格風險。不過報道指市場至今幾乎未見反應。來源未提供停運持續時間或價格變動數據。",
-          "dataPoints": [
-            "KRGT Salt Lake 運作容量: 2.32 Bcf/d（前值 3.0 Bcf/d）",
-            "容量減幅: 0.68 Bcf/d（約 23%）"
-          ],
-          "publishedAt": "2026-12-10T17:50:00Z"
-        },
-        {
-          "title": "俄 1-11 月 LNG 出口 3,187 萬噸，11 月歐盟採購按年減 9.7%",
-          "originalTitle": "Russia’s Largest LNG Producer Turns to China Ahead of EU Import Ban",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html",
-          "source": "OilPrice.com",
-          "score": 7.0,
-          "blurb": "俄1-11月LNG出口3187萬噸，11月歐盟採購減9.7%",
-          "summary": "俄羅斯 1-11 月出口液化天然氣 3,187 萬噸，中國佔出口增量的超過一半；但 11 月單月出口增速放緩至按年 1.2%，歐盟採購按年減 9.7%。歐盟 1-11 月吸納 Yamal LNG 達 80% 的產量，帳單 103 億歐元，儘管歐盟禁令將於 2027 年 1 月 1 日生效。據 Bloomberg 引述未具名消息，Novatek 正與中國企業洽談 10 年長約及 1 年短約，並以低於現貨價的折扣招攬買家，以在禁令前把流向由西向東轉移。據 Interfax 引述 Novatek 副行政總裁 Eduard Gudkov，公司已「幾乎完全」擬定把貨運轉往新市場的計劃，中國仍是俄羅斯 LNG 的主要目的地，同時亦著眼土耳其及印度。轉向亞洲在全年大部分時間受北極海航道冰封限制，貨船須繞行非洲，航程與成本均增加。",
-          "dataPoints": [
-            "俄羅斯 LNG 出口: 3,187 萬噸（1-11 月）",
-            "11 月出口增長: +1.2%（按年，增速較之前放緩）",
-            "歐盟 11 月採購: -9.7%（按年）",
-            "Yamal LNG 輸往歐盟比例: 80%（1-11 月）",
-            "歐盟採購額: 103 億歐元（1-11 月）",
-            "歐盟進口禁令生效: 2027 年 1 月 1 日"
-          ],
-          "publishedAt": "2026-12-11T08:00:00Z"
-        },
-        {
-          "title": "美國在建天然氣管道 4,000 億立方米，Kinder Morgan 項目儲備 144 億美元",
-          "originalTitle": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
-          "url": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html",
+          "title": "伊朗天然氣日缺約 250 MMCm；德國燃氣發電同比增 14% 至 80.2 TWh",
+          "originalTitle": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
           "source": "OilPrice.com",
           "score": 6.0,
-          "blurb": "美國在建管道 4,000 億立方米，涉 31 項目、4,000 英里",
-          "summary": "美國目前在建天然氣管道運能達 4,000 億立方米（約 400 bcm），分佈於 31 個項目、合共 4,000 英里新管道，其中 53% 將供應墨西哥灣沿岸的液化裝置（Global Energy Monitor）。Kinder Morgan 本週公佈 2027 年資本開支 44 億美元，項目儲備 144 億美元，當中 132 億美元屬天然氣項目，預計自 2029 年起每年帶來最高 25 億美元 EBITDA。公司在 10 月底第三季業績中已宣佈投資 47 億美元於合資管道項目，包括運能 2.6 Bcf/d 的 Southeast Connector，其出資份額 31 億美元，料 2030 年底投產。需求端方面，Goldman Sachs 預測 2028 年前最多 52 GW 新增數據中心容量可接入美國電網，並指年初至今數據中心電力容量與需求增近 30%，佔全國電力需求增長逾三分之一。全球今年 LNG 出口終端最終投資決定合共約 60 mtpa，為紀錄第二高。",
+          "blurb": "德國燃氣發電 80.2 TWh，同比增 14%",
+          "summary": "德黑蘭公佈天然氣短缺約 250 MMCm/d，是本期多條目能源簡報中最突出的供應數字，惟原文未給出比較基準或持續時間。德國 2026 年首 11 個月燃氣發電 80.2 TWh，同比增 14%，11 月燃氣在電力結構佔比升至 30% 以上。機制在風電：近六週德國風電較季節常態低 11%，一度觸及 16,820 MWh/h 的三年低位，令燃氣成為邊際定價電源；同期歐盟電力排放 1 至 11 月按年升 7% 至 5.46 億噸。價格端，輸往德國的 LNG 仍在約 24 美元/MMBtu，德國天然氣價格按年升 13%。油氣貿易方面，美國財政部以「Economic Outcast」行動新一輪制裁伊朗原油出口網絡（11 名個人、21 家公司），航運追蹤指自 8 月起伊朗原油出口為零，Kpler 指 11 月中國進口伊朗原油降至 22.5 萬桶/日。",
           "dataPoints": [
-            "在建天然氣管道運能: 4,000 億立方米（31 個項目、4,000 英里；53% 供應墨西哥灣液化裝置）",
-            "Kinder Morgan 2027 年資本開支: 44 億美元（項目儲備 144 億美元）",
-            "Kinder Morgan 天然氣項目儲備: 132 億美元（2029 年起年 EBITDA 最高 25 億美元）",
-            "Kinder Morgan 第三季公佈合資管道投資: 47 億美元",
-            "Southeast Connector 運能: 2.6 Bcf/d（Kinder Morgan 份額 31 億美元，料 2030 年底投產）",
-            "全球 LNG 出口終端 FID: 約 60 mtpa（今年，紀錄第二高；Global Energy Monitor）",
-            "數據中心新增接入電網容量: 最高 52 GW（Goldman Sachs 預測，2028 年前）",
-            "美國數據中心電力容量及需求: 年初至今增近 30%（佔全國電力需求增長逾三分之一；Goldman Sachs）"
+            "伊朗天然氣短缺: 約 250 MMCm/d（德黑蘭公佈，未提供基準）",
+            "德國燃氣發電: 80.2 TWh（2026 年 1-11 月，同比 +14%）",
+            "德國燃氣發電佔比: 逾 30%（11 月）",
+            "德國風電: 較季節常態低 11%（近六週），低見 16,820 MWh/h（三年低位）",
+            "德國到岸 LNG 價: 約 24 美元/MMBtu",
+            "德國天然氣價格: 同比 +13%",
+            "歐盟電力排放: 5.46 億噸（1-11 月，同比 +7%）",
+            "中國進口伊朗原油: 22.5 萬桶/日（11 月，Kpler）",
+            "烏克蘭前議員制裁名單: 11 人、21 家公司（美國財政部）"
           ],
-          "publishedAt": "2026-12-11T00:00:00Z"
-        },
-        {
-          "title": "EIA：2027 年美國 LNG 出口 19.2 Bcf/d、較 2025 年增 27%；業界警告成本或阻礙下一波擴張",
-          "originalTitle": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
-          "source": "OilPrice.com",
-          "score": 6.0,
-          "blurb": "美 LNG 出口 2027 年 19.2 Bcf/d，較 2025 增 27%",
-          "summary": "EIA 12 月短期能源展望（STEO）預測，美國 LNG 出口 2027 年達 19.2 Bcf/d，較 2025 年增 27%，主要因三座墨西哥灣沿岸出口設施預定明年投產。IEA 全球 LNG 產能追蹤（截至 12 月 7 日）則指，2025 至 2030 年間將有逾 335 bcm/年新增出口產能上線，全部來自 2025 年已達最終投資決定（FID）並在建的項目，規模為 LNG 市場史上任何可比期間最大。但擬建的 Gulfstream LNG 項目行政總裁 Vivek Chandra 在休斯敦 Reuters Energy LIVE 會議上警告，利率上升加上材料與服務通脹推高開發成本，新一波項目的液化成本與買家價格都須上調，而買家仍以舊資本開支（capex）水平要求長約；他未提供具體成本數字。他並指地理限制構成另一約束：只有德州與路易斯安那州具備足夠大塊土地及足夠深廣的航道，可容納大型 LNG 船。供應過剩預計 2030 年前、或早至 2028 年到來，前提是卡塔爾貨運最終恢復及該國擴建項目於十年末投產。",
-          "dataPoints": [
-            "美國 LNG 出口預測: 19.2 Bcf/d（2027 年；EIA 12 月 STEO，較 2025 年增 27%）",
-            "新增 LNG 出口產能: 逾 335 bcm/年（2025–2030 年；IEA 全球 LNG 產能追蹤，已達 FID 並在建項目）",
-            "Gulfstream LNG 設計規模: 3 條生產線、每條平均約 1.4 MTPA（公司資料）",
-            "Gulfstream LNG 時間表: FERC 批准 2027 年、首批生產 2031 年（公司預期）",
-            "供需格局: 供應緊張持續至 2027 年，過剩料 2030 年前、或早至 2028 年（文章引述多數現有估算）"
-          ],
-          "publishedAt": "2026-12-10T21:00:00Z"
-        },
-        {
-          "title": "NGF27 報 3.695 美元，LNG 創 19.8 Bcf/d 紀錄、庫存提取 27 BCF",
-          "originalTitle": "Natural Gas Futures Price Forecast — NGF27 ($3.695) $3.85 Upside Target on Record 19.8 Bcf/d LNG and 27 Bcf Draw - TradingNEWS",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVzBTYTU4WDYwRm5oVFV4TmViYVc1ajF5UHNzbDJ5RjR0TnJ3OGR1cDBlRnRraTB1RWJjVXNsX1lwVGlFdUNONlA4RlVQX1ZqaHNEeEpTVXZKVmhpNkN1TDhmVFpFS09YYmxPNGQyTUNpbkZTY2hCT09Rb2tHLUpKeFphRDU1eTRHU0VYYlRFWEdxSi1Ib3EyWkxpbjlxV05CYS0yZW9MWF9NREdUWi04bXlSOW5HUGNGUnhkR2NQUWlOREdERGVtbUtFNHc2QQ?oc=5",
-          "source": "Natural Gas (Google News)",
-          "score": 6.0,
-          "blurb": "NGF27 報 3.695 美元，目標價 3.85",
-          "summary": "TradingNEWS 的天然氣期貨展望以 NGF27 報 3.695 美元/mmBtu 為起點，給予 3.85 美元/mmBtu 的上行目標。支撐理據為 LNG 出口處於 19.8 Bcf/d 的紀錄水平，以及同期 27 BCF 的庫存提取。該 27 BCF 提取未附市場預期或五年均值比較，無法判斷相對偏緊程度。原文只有標題、並無正文，預測的時間範圍、結算基準及假設條件均未交代。上述目標屬來源文章的預測，並非實際成交價。",
-          "dataPoints": [
-            "NGF27 期貨: 3.695 美元/mmBtu",
-            "上行目標: 3.85 美元/mmBtu（來源預測）",
-            "LNG 出口: 19.8 Bcf/d（紀錄水平）",
-            "庫存變動: -27 BCF（無市場預期或五年均值比較）"
-          ],
-          "publishedAt": "2026-12-10T21:15:54Z"
+          "publishedAt": "2026-12-11T16:00:11Z"
         }
       ]
     }
@@ -374,8 +295,8 @@
     }
   ],
   "usage": {
-    "input": 301824,
-    "output": 146530,
-    "total": 448354
+    "input": 270505,
+    "output": 128647,
+    "total": 399152
   }
 }
